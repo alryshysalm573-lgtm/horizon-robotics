@@ -210,10 +210,31 @@ h3 {
   max-width: 340px;
 }
 
-.btn-whatsapp span {
+.btn-whatsapp span,
+.btn-social span {
   display: block;
   font-weight: 400;
   font-size: 0.9rem;
+}
+
+/* Instagram: white outline button, same size as the WhatsApp ones */
+.btn-social {
+  width: 100%;
+  max-width: 340px;
+}
+
+.btn-social:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.footer-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.footer-link:hover {
+  color: var(--text);
 }
 
 /* ----- Hero (first screen with moving stars) ----- */
@@ -1136,7 +1157,12 @@ figcaption {
 
   .contact-buttons {
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: center;
+  }
+
+  .contact-buttons .btn {
+    max-width: 300px;
   }
 
   .tagline {

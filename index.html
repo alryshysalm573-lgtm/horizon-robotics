@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 
@@ -35,7 +35,7 @@
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#robots">Robots</a></li>
+        <li hidden><a href="#robots">Robots</a></li> <!-- hidden until robot photos and details arrive -->
         <li><a href="#team">Team</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="#support" class="nav-cta">Support Us</a></li>
@@ -119,14 +119,15 @@
             <span class="badge">FTC</span>
             <h3>Participated in the FIRST Tech Challenge qualifier</h3>
             <p>We competed in the FTC qualifier, part of the global FIRST robotics program. Our qualification to the global stage was through MRC.</p>
-            <p class="placeholder">[Coming soon: FTC year, result and photos]</p>
+            <p class="placeholder" hidden>[Coming soon: FTC year, result and photos]</p>
           </div>
         </article>
       </div>
     </section>
 
     <!-- ===== 4. Our Robots ===== -->
-    <section id="robots" class="section">
+    <!-- Hidden until robot photos and details arrive: remove "hidden" to show it -->
+    <section id="robots" class="section" hidden>
       <div class="container">
         <header class="section-head">
           <p class="eyebrow">Built by the team</p>
@@ -259,7 +260,7 @@
           <p class="eyebrow">Get in touch</p>
           <h2 class="section-title">Contact Us</h2>
         </header>
-        <p>Want to sponsor us or learn more? Message us on WhatsApp.</p>
+        <p>Want to sponsor us or learn more? Message us on WhatsApp, or follow our journey on Instagram.</p>
         <div class="contact-buttons">
           <a href="https://wa.me/218926659462" class="btn btn-whatsapp" target="_blank" rel="noopener">
             WhatsApp: Team<span>0926659462</span>
@@ -267,9 +268,12 @@
           <a href="https://wa.me/218922534519" class="btn btn-whatsapp" target="_blank" rel="noopener">
             WhatsApp: Salem, Public Affairs<span>0922534519</span>
           </a>
+          <a href="https://www.instagram.com/horizon.robots/" class="btn btn-ghost btn-social" target="_blank" rel="noopener">
+            Instagram<span>@horizon.robots</span>
+          </a>
         </div>
-        <p class="placeholder">[Coming soon: team email]</p>
-        <p class="placeholder">[Coming soon: Instagram, Facebook and other social links]</p>
+        <p class="placeholder" hidden>[Coming soon: team email]</p>
+        <p class="placeholder" hidden>[Coming soon: Facebook and other social links]</p>
       </div>
     </section>
 
@@ -279,6 +283,7 @@
     <div class="container footer-inner">
       <p class="footer-brand">Horizon <em>Robotics</em></p>
       <p>&copy; 2026 Horizon Robotics &middot; Benghazi, Libya</p>
+      <p><a href="https://www.instagram.com/horizon.robots/" class="footer-link" target="_blank" rel="noopener">Instagram @horizon.robots</a></p>
       <p class="credit">Mascot by 100HZ</p>
     </div>
   </footer>
