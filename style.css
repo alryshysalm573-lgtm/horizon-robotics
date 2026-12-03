@@ -4,21 +4,22 @@
    @media (min-width: ...) adds desktop styles.
    ========================================= */
 
-/* ----- Colors and sizes (from the official logo) ----- */
+/* ----- Colors and sizes -----
+   "Pure night": black and white only, so the neon mascot is the one
+   colorful thing on the page. */
 :root {
-  /* "Neon navy": navy from the logo + neon from the mascot */
-  --bg-deep: #03041a;      /* almost black navy */
-  --bg-navy: #0b0f3a;      /* main navy */
-  --bg-blue: #3b1d8f;      /* violet glow at the bottom of the hero */
-  --ring: #1e3a8a;         /* mid blue */
-  --accent: #a78bfa;       /* neon violet (mascot) */
-  --accent-2: #67e8f9;     /* neon cyan (mascot) */
-  --accent-pink: #f9a8d4;  /* soft pink (mascot), small touches only */
-  --gradient: linear-gradient(90deg, var(--accent), var(--accent-2));
-  --text: #f1efff;
-  --text-muted: #b3b1d6;
-  --card: rgba(255, 255, 255, 0.05);
-  --card-border: rgba(167, 139, 250, 0.22);
+  --bg-deep: #05070d;      /* night black */
+  --bg-navy: #0b0e16;      /* a step lighter */
+  --bg-blue: #1a1f2b;      /* soft grey glow at the bottom of the hero */
+  --ring: #1c2230;
+  --accent: #ffffff;       /* white: buttons, highlights */
+  --accent-2: #c9ced8;     /* silver */
+  --accent-pink: #9aa3b5;  /* steel grey (kept name so old rules still work) */
+  --gradient: linear-gradient(90deg, #ffffff, #dfe3ea);
+  --text: #f5f6f8;
+  --text-muted: #9aa3b5;
+  --card: rgba(255, 255, 255, 0.04);
+  --card-border: rgba(255, 255, 255, 0.12);
   --whatsapp: #25d366;
   --radius: 16px;
   --max-width: 1100px;
@@ -89,7 +90,7 @@ h1, h2, h3, h4 {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(3, 4, 26, 0.85);
+  background: rgba(5, 7, 13, 0.85);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--card-border);
 }
@@ -531,7 +532,7 @@ h1, h2, h3, h4 {
 }
 
 .section-alt {
-  background: rgba(59, 29, 143, 0.12);
+  background: rgba(255, 255, 255, 0.025);
   border-top: 1px solid var(--card-border);
   border-bottom: 1px solid var(--card-border);
 }
@@ -751,7 +752,7 @@ figcaption {
   inset: -3px;               /* ring sits just outside the button */
   padding: 3px;              /* ring thickness */
   border-radius: inherit;
-  background: conic-gradient(from var(--angle), transparent 0 65%, #ffffff 76%, var(--accent-2) 84%, var(--accent-pink) 92%, transparent 100%);
+  background: conic-gradient(from var(--angle), transparent 0 65%, #ffffff 80%, var(--accent-pink) 90%, transparent 100%);
   /* show only the ring, not the middle */
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
@@ -761,7 +762,7 @@ figcaption {
 }
 
 .btn-primary {
-  box-shadow: 0 0 20px rgba(167, 139, 250, 0.5);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.18);
 }
 
 @keyframes spin-border {
@@ -772,7 +773,7 @@ figcaption {
    Idea from React Bits "Shiny Text", written in plain CSS. */
 .tagline,
 .highlight {
-  background: linear-gradient(110deg, var(--accent) 30%, #ffffff 50%, var(--accent-2) 70%);
+  background: linear-gradient(110deg, var(--accent-2) 30%, #ffffff 50%, var(--accent-2) 70%);
   background-size: 250% 100%;
   -webkit-background-clip: text;
   background-clip: text;
