@@ -2155,3 +2155,11 @@ h3 {
 .section-alt {
   background-color: rgba(255, 255, 255, 0.015);
 }
+
+/* No grid lines behind sections (they looked messy over the stars).
+   Alternate sections keep only a very faint tint, no border lines. */
+.section-alt {
+  background-image: none;
+  border-top: 0;
+  border-bottom: 0;
+}
