@@ -8,7 +8,7 @@
   <!-- Site icon (browser tab and phone home screen) -->
   <link rel="icon" type="image/png" href="images/icon.png">
   <link rel="apple-touch-icon" href="images/icon.png">
-  <meta name="theme-color" content="#020617">
+  <meta name="theme-color" content="#05070d">
 
   <!-- Link preview card (WhatsApp, Facebook, X, LinkedIn...) -->
   <meta property="og:type" content="website">
@@ -21,10 +21,36 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Horizon Robotics logo on a starry navy background">
   <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Help Google: the main address of this page, and facts about the team.
+       The JSON-LD block is data for search engines; it does not run. -->
+  <link rel="canonical" href="https://alryshysalm573-lgtm.github.io/horizon-robotics/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsTeam",
+    "name": "Horizon Robotics",
+    "sport": "Robotics",
+    "description": "Student robotics team from Benghazi, Libya. Won the MRC Libya 2025 qualifier and was invited to the MRC Global Olympiad.",
+    "url": "https://alryshysalm573-lgtm.github.io/horizon-robotics/",
+    "logo": "https://alryshysalm573-lgtm.github.io/horizon-robotics/images/logo-official.jpg",
+    "image": "https://alryshysalm573-lgtm.github.io/horizon-robotics/images/og-image.jpg",
+    "location": {
+      "@type": "Place",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Benghazi",
+        "addressCountry": "LY"
+      }
+    },
+    "sameAs": ["https://www.instagram.com/horizon.robots/"]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
 </head>
 <body>
 
@@ -40,6 +66,7 @@
         <li class="nav-close-item"><a href="#close-menu" class="nav-close" aria-label="Close menu">&#10005;</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#journey">Journey</a></li>
         <li hidden><a href="#robots">Robots</a></li> <!-- hidden until robot photos and details arrive -->
         <li><a href="#team">Team</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -100,6 +127,27 @@
           <h2 class="section-title">Achievements</h2>
         </header>
 
+        <!-- Stats strip: numbers count up when they scroll into view (script.js).
+             Without JavaScript the final numbers simply show. -->
+        <ul class="stats">
+          <li class="stat">
+            <span class="stat-num" data-count="1" data-suffix="st">1st</span>
+            <span class="stat-label">Place, MRC Libya 2025</span>
+          </li>
+          <li class="stat">
+            <span class="stat-num" data-count="6">6</span>
+            <span class="stat-label">Team members</span>
+          </li>
+          <li class="stat">
+            <span class="stat-num" data-count="4000" data-suffix="+">4,000+</span>
+            <span class="stat-label">Competitors at the Global Olympiad</span>
+          </li>
+          <li class="stat">
+            <span class="stat-num" data-count="40" data-suffix="+">40+</span>
+            <span class="stat-label">Countries at the Global Olympiad</span>
+          </li>
+        </ul>
+
         <article class="achievement card">
           <div class="achievement-text">
             <!-- Rotating badge: "MRC" stays, the words after it change -->
@@ -138,6 +186,44 @@
             <p class="placeholder" hidden>[Coming soon: FTC year, result and photos]</p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- ===== 3b. Our Journey (timeline) ===== -->
+    <section id="journey" class="section">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">The story so far</p>
+          <h2 class="section-title">Our Journey</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl-item tl-done">
+            <span class="tl-date">2025</span>
+            <h3>Won MRC Libya</h3>
+            <p>First place at the Minoan Robotsports Competition qualifier in Libya.</p>
+          </li>
+          <li class="tl-item tl-done">
+            <span class="tl-date">Dec 2025</span>
+            <h3>Invited to Crete</h3>
+            <p>Official invitation from HERO to the MRC Global Olympiad in Heraklion, Greece.</p>
+          </li>
+          <li class="tl-item tl-missed">
+            <span class="tl-date">Apr 2026</span>
+            <h3>We couldn't go</h3>
+            <p>The Global Olympiad took place on 3 to 6 April. Without funding for travel, our seat stayed empty.</p>
+          </li>
+          <li class="tl-item tl-now">
+            <span class="tl-date">2026</span>
+            <h3>Qualifying again</h3>
+            <p>We are preparing for the next MRC Libya qualifier to earn our place again.</p>
+          </li>
+          <li class="tl-item tl-next">
+            <span class="tl-date">Next</span>
+            <h3>The Global Olympiad</h3>
+            <p>This time, with your support, we get there. <a href="#support">See how you can help</a>.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -262,6 +348,29 @@
           </article>
         </div>
 
+        <!-- "Your logo here" strip (idea from React Bits "Logo Loop").
+             The list is written twice so the loop has no gap.
+             When sponsors join, replace the slots with their logos. -->
+        <div class="logo-loop" aria-label="Space for sponsor logos">
+          <p class="eyebrow logo-loop-title">Our future sponsors</p>
+          <div class="logo-track">
+            <ul class="logo-row">
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+            </ul>
+            <ul class="logo-row" aria-hidden="true">
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+              <li class="logo-slot">Your logo here</li>
+            </ul>
+          </div>
+        </div>
+
         <div class="sponsor-cta">
           <img src="images/mascot-star.png?v=3" alt="" class="mascot mascot-cta" width="300" height="300" loading="lazy">
           <a href="#contact" class="btn btn-primary">Become a Sponsor</a>
@@ -305,6 +414,6 @@
   </footer>
 
   <!-- Scroll reveal (small JavaScript, see script.js) -->
-  <script src="script.js?v=1" defer></script>
+  <script src="script.js?v=2" defer></script>
 </body>
 </html>

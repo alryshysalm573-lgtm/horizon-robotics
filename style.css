@@ -1513,3 +1513,253 @@ h3 {
     animation: none;   /* shows "Libya 2025" and stays still */
   }
 }
+
+/* =========================================
+   Stats strip (numbers count up, see script.js)
+   ========================================= */
+.stats {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;                         /* thin lines between the boxes */
+  background: var(--card-border);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 16px;
+  background: var(--bg-deep);
+}
+
+.stat-num {
+  font-family: "Doto", "Courier New", monospace;
+  font-weight: 900;
+  font-size: 2.4rem;
+  line-height: 1;
+  width: fit-content;
+  font-variant-numeric: tabular-nums;
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: var(--neon-glow);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* =========================================
+   Our Journey: a timeline with glowing points
+   ========================================= */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 28px;
+  max-width: 760px;
+  position: relative;
+}
+
+/* the line: solid neon for what happened, dashed for what is next */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(180deg, #67e8f9 0%, #c084fc 70%, rgba(255, 138, 216, 0.15) 100%);
+}
+
+.tl-item {
+  position: relative;
+  padding-bottom: 36px;
+}
+
+.tl-item:last-child {
+  padding-bottom: 0;
+}
+
+/* the point on the line */
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: -28px;
+  top: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--neon);
+  box-shadow: 0 0 8px var(--neon), 0 0 18px rgba(103, 232, 249, 0.5);
+}
+
+.tl-missed::before {
+  background: var(--bg-deep);
+  border: 2px solid #ff8ad8;
+  box-shadow: 0 0 8px rgba(255, 138, 216, 0.7);
+}
+
+.tl-now::before {
+  background: #c084fc;
+  box-shadow: 0 0 8px #c084fc, 0 0 20px rgba(192, 132, 252, 0.6);
+  animation: tl-pulse 1.8s ease-in-out infinite;
+}
+
+.tl-next::before {
+  background: var(--bg-deep);
+  border: 2px dashed var(--text-muted);
+  box-shadow: none;
+}
+
+@keyframes tl-pulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.35); }
+}
+
+.tl-date {
+  display: block;
+  margin-bottom: 4px;
+  font-family: "Doto", "Courier New", monospace;
+  font-weight: 900;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.tl-item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.tl-item p {
+  margin: 0;
+  color: var(--text-muted);
+  max-width: 60ch;
+}
+
+.tl-item p a {
+  color: var(--text);
+}
+
+/* =========================================
+   "Your logo here" strip (idea from React Bits "Logo Loop")
+   ========================================= */
+.logo-loop {
+  margin: 8px 0 40px;
+}
+
+.logo-loop-title {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.logo-track {
+  display: flex;
+  width: max-content;
+  animation: logo-scroll 32s linear infinite;
+}
+
+/* fade the strip at both ends */
+.logo-loop {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  overflow: hidden;
+}
+
+.logo-loop:hover .logo-track {
+  animation-play-state: paused;
+}
+
+.logo-row {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0 16px 0 0;
+}
+
+.logo-slot {
+  display: grid;
+  place-items: center;
+  width: 170px;
+  height: 72px;
+  border: 1px dashed rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  font-family: "Doto", "Courier New", monospace;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+@keyframes logo-scroll {
+  to { transform: translateX(-50%); }
+}
+
+/* =========================================
+   404 page: lost in space
+   ========================================= */
+.lost {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(ellipse at 70% 100%, var(--bg-blue) 0%, var(--bg-navy) 45%, var(--bg-deep) 100%);
+}
+
+.lost-content {
+  position: relative;
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+.lost-mascot {
+  width: min(220px, 55vw);
+  margin: 0 auto;
+}
+
+.lost-code {
+  font-size: 6rem;
+  margin: 0 auto 4px;
+  width: fit-content;
+}
+
+.lost-text {
+  color: var(--text-muted);
+  margin: 12px auto 28px;
+  max-width: 420px;
+}
+
+@media (min-width: 768px) {
+  .stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .stat-num {
+    font-size: 3rem;
+  }
+
+  .lost-code {
+    font-size: 9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-now::before,
+  .logo-track {
+    animation: none;
+  }
+}
