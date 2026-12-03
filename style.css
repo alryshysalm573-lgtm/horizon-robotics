@@ -1151,32 +1151,18 @@ figcaption {
 }
 
 /* ----- Scroll Reveal: parts of each section fade up as you scroll -----
-   Idea from React Bits "Scroll Reveal", written in plain CSS with
-   scroll-driven animations. Browsers that don't support it (and people
-   who turned on "reduce motion") just see the page normally. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .section-head,
-    .about-text,
-    .card,
-    .member,
-    .contact-buttons {
-      animation: reveal linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 60%;
-    }
-  }
+   Idea from React Bits "Scroll Reveal". script.js adds .reveal-item to
+   parts that start below the screen, then .visible when they scroll in.
+   Without JavaScript nothing is hidden. */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.7s ease, transform 0.7s ease, border-color 0.25s;
 }
 
-@keyframes reveal {
-  from {
-    opacity: 0;
-    transform: translateY(32px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.reveal-item.visible {
+  opacity: 1;
+  transform: none;
 }
 
 /* ----- Glare Hover: a glass shine passes over the documents -----
