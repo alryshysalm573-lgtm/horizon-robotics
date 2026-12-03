@@ -1558,23 +1558,24 @@ h3 {
 }
 
 /* =========================================
-   Our Journey: a timeline with glowing points
+   Our Journey: a timeline with status boxes
+   ✓ done · ✕ missed · ▶ now · ? next
    ========================================= */
 .timeline {
   list-style: none;
   margin: 0;
-  padding: 0 0 0 28px;
+  padding: 0 0 0 44px;
   max-width: 760px;
   position: relative;
 }
 
-/* the line: solid neon for what happened, dashed for what is next */
+/* the line behind the boxes */
 .timeline::before {
   content: "";
   position: absolute;
-  left: 6px;
-  top: 8px;
-  bottom: 8px;
+  left: 13px;
+  top: 14px;
+  bottom: 14px;
   width: 2px;
   background: linear-gradient(180deg, #67e8f9 0%, #c084fc 70%, rgba(255, 138, 216, 0.15) 100%);
 }
@@ -1588,40 +1589,57 @@ h3 {
   padding-bottom: 0;
 }
 
-/* the point on the line */
+/* the status box on the line */
 .tl-item::before {
-  content: "";
   position: absolute;
-  left: -28px;
-  top: 2px;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--neon);
-  box-shadow: 0 0 8px var(--neon), 0 0 18px rgba(103, 232, 249, 0.5);
+  left: -44px;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--neon);
+  border-radius: 6px;
+  background: var(--bg-deep);       /* hides the line behind the box */
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--neon);
+  box-shadow: 0 0 10px rgba(103, 232, 249, 0.35);
+}
+
+/* \FE0E keeps phones from drawing the symbols as emoji */
+.tl-done::before {
+  content: "\2713\FE0E";            /* ✓ */
 }
 
 .tl-missed::before {
-  background: var(--bg-deep);
-  border: 2px solid #ff8ad8;
-  box-shadow: 0 0 8px rgba(255, 138, 216, 0.7);
+  content: "\2715\FE0E";            /* ✕ */
+  border-color: #ff8ad8;
+  color: #ff8ad8;
+  box-shadow: 0 0 10px rgba(255, 138, 216, 0.4);
 }
 
 .tl-now::before {
-  background: #c084fc;
-  box-shadow: 0 0 8px #c084fc, 0 0 20px rgba(192, 132, 252, 0.6);
-  animation: tl-pulse 1.8s ease-in-out infinite;
+  content: "\25B6\FE0E";            /* ▶ */
+  font-size: 0.7rem;
+  border-color: #c084fc;
+  color: #c084fc;
+  animation: tl-glow 1.8s ease-in-out infinite;
 }
 
 .tl-next::before {
-  background: var(--bg-deep);
-  border: 2px dashed var(--text-muted);
+  content: "?";
+  border-style: dashed;
+  border-color: var(--text-muted);
+  color: var(--text-muted);
   box-shadow: none;
 }
 
-@keyframes tl-pulse {
-  0%, 100% { transform: scale(1); }
-  50%      { transform: scale(1.35); }
+@keyframes tl-glow {
+  0%, 100% { box-shadow: 0 0 6px rgba(192, 132, 252, 0.4); }
+  50%      { box-shadow: 0 0 18px rgba(192, 132, 252, 0.9); }
 }
 
 .tl-date {
