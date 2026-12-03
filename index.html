@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -54,7 +54,11 @@
         <div class="shooting-star"></div>
       </div>
       <div class="hero-content container">
-        <img src="images/logo.png" alt="Horizon Robotics logo" class="hero-logo" width="648" height="602">
+        <!-- Logo in two layers so the star can glow more than the ring -->
+        <div class="hero-logo" role="img" aria-label="Horizon Robotics logo">
+          <img src="images/logo-base.png?v=1" alt="" class="logo-base" width="648" height="602">
+          <img src="images/logo-star.png?v=1" alt="" class="logo-star" width="648" height="602">
+        </div>
         <p class="tagline">The horizon keeps moving, so do we.</p>
         <p class="hero-sub">A student robotics team from Benghazi, Libya. Qualified for the MRC Global Olympiad.</p>
         <div class="hero-buttons">
@@ -198,7 +202,7 @@
         </header>
         <p class="lead">Help us qualify again at MRC Libya 2026 and finally reach the Global Olympiad.</p>
 
-        <div class="grid grid-2">
+        <div class="grid">
           <article class="card">
             <span class="badge">MRC</span>
             <h3>Minoan Robotsports Competition</h3>
@@ -217,13 +221,6 @@
                 <p class="note">Accommodation, local transport and meals during the event are covered by the organizer (HERO).</p>
               </li>
             </ol>
-          </article>
-
-          <article class="card">
-            <span class="badge">FTC</span>
-            <h3>FIRST Tech Challenge</h3>
-            <p>Costs vary depending on the robot design and competition requirements.</p>
-            <p>Contact us for details.</p>
           </article>
         </div>
 

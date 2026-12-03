@@ -234,8 +234,54 @@ h3 {
 }
 
 .hero-logo {
+  position: relative;
   width: min(320px, 75vw);
   margin: 0 auto 24px;
+}
+
+/* Neon logo: the ring and wordmark glow softly in white,
+   the star glows stronger in cyan and pulses, so it stands out. */
+.logo-base,
+.logo-star {
+  display: block;
+  width: 100%;
+}
+
+.logo-base {
+  filter:
+    drop-shadow(0 0 3px rgba(255, 255, 255, 0.6))
+    drop-shadow(0 0 12px rgba(255, 255, 255, 0.25));
+}
+
+.logo-star {
+  position: absolute;
+  inset: 0;
+  filter:
+    drop-shadow(0 0 4px #ffffff)
+    drop-shadow(0 0 12px #67e8f9)
+    drop-shadow(0 0 28px rgba(103, 232, 249, 0.8));
+  animation: star-pulse 3s ease-in-out infinite;
+}
+
+@keyframes star-pulse {
+  0%, 100% {
+    filter:
+      drop-shadow(0 0 4px #ffffff)
+      drop-shadow(0 0 12px #67e8f9)
+      drop-shadow(0 0 28px rgba(103, 232, 249, 0.8));
+  }
+  50% {
+    filter:
+      drop-shadow(0 0 6px #ffffff)
+      drop-shadow(0 0 20px #67e8f9)
+      drop-shadow(0 0 48px rgba(103, 232, 249, 0.95));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-star {
+    animation: none;
+  }
 }
 
 .tagline {
