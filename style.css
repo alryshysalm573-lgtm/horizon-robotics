@@ -728,10 +728,8 @@ figcaption {
 }
 
 /* ----- Mascot (neon cat by 100HZ) -----
-   The images have a black background. "screen" blending makes black
-   disappear on our dark page, so only the glowing cat shows. */
+   The PNG files have a transparent background, so only the glowing cat shows. */
 .mascot {
-  mix-blend-mode: screen;
   animation: float 5s ease-in-out infinite;
 }
 
@@ -749,7 +747,7 @@ figcaption {
 }
 
 .mascot-about {
-  width: min(240px, 70vw);
+  width: 150px; /* small on phones */
   margin: 0 auto;
 }
 
@@ -761,7 +759,7 @@ figcaption {
 }
 
 .mascot-cta {
-  width: 170px;
+  width: 120px; /* small on phones */
 }
 
 @keyframes float {
@@ -826,6 +824,10 @@ figcaption {
 
   .mascot-about {
     width: 280px;
+  }
+
+  .mascot-cta {
+    width: 170px;
   }
 }
 
