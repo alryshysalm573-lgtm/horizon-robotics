@@ -1426,3 +1426,76 @@ h3 {
     text-transform: none;
   }
 }
+
+/* =========================================
+   Badges as LED labels (MRC LIBYA 2025, MRC, FTC)
+   No rounded pill: a glowing status dot and LED letters,
+   like a label on a scoreboard.
+   ========================================= */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  font-family: "Doto", "Courier New", monospace;
+  font-size: 0.85rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.badge::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--neon);
+  box-shadow: 0 0 6px var(--neon), 0 0 14px rgba(103, 232, 249, 0.6);
+  animation: badge-blink 2.4s ease-in-out infinite;
+}
+
+@keyframes badge-blink {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.35; }
+}
+
+/* =========================================
+   Contact buttons: dark glass with a neon gradient border,
+   instead of bright WhatsApp green (it broke the night look).
+   ========================================= */
+.btn-whatsapp,
+.btn-social {
+  background:
+    linear-gradient(var(--bg-navy), var(--bg-navy)) padding-box,
+    var(--neon-gradient) border-box;
+  border: 1px solid transparent;
+  color: var(--text);
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.18);
+  transition: transform 0.2s, box-shadow 0.25s;
+}
+
+.btn-whatsapp span,
+.btn-social span {
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-whatsapp:hover,
+.btn-social:hover {
+  background:
+    linear-gradient(var(--bg-navy), var(--bg-navy)) padding-box,
+    var(--neon-gradient) border-box;
+  box-shadow: 0 0 26px rgba(168, 85, 247, 0.4), 0 0 10px rgba(103, 232, 249, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge::before {
+    animation: none;
+  }
+}
