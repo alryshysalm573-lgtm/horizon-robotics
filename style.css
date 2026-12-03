@@ -1790,3 +1790,145 @@ h3 {
   color: transparent;
   filter: var(--neon-glow);
 }
+
+/* =========================================
+   Language switch (EN | عربي): a link to the other page
+   ========================================= */
+.nav-links .lang-switch {
+  border: 1px solid var(--card-border);
+  color: var(--text);
+}
+
+.nav-links .lang-switch:hover {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.nav-links .lang-switch:lang(ar) {
+  font-family: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+}
+
+/* =========================================
+   Arabic page (ar.html, dir="rtl")
+   Doto has no Arabic letters, so Arabic titles use Reem Kufi (a
+   geometric Kufi with a technical feel) in the same neon gradient,
+   and Arabic text uses IBM Plex Sans Arabic.
+   Arabic letters must not be spaced apart, so letter-spacing is 0.
+   ========================================= */
+[dir="rtl"] body {
+  font-family: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+  line-height: 1.8;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] .tagline,
+[dir="rtl"] .highlight,
+[dir="rtl"] .badge,
+[dir="rtl"] .tl-date,
+[dir="rtl"] .logo-slot {
+  font-family: "Reem Kufi", "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: 1.35;
+}
+
+[dir="rtl"] .eyebrow,
+[dir="rtl"] h4 {
+  letter-spacing: 0;
+}
+
+/* the English team name keeps the LED font */
+[dir="rtl"] .nav-brand,
+[dir="rtl"] .footer-brand {
+  font-family: "Doto", "Courier New", monospace;
+}
+
+/* lists and side lines move to the right */
+[dir="rtl"] .list {
+  padding-left: 0;
+  padding-right: 20px;
+}
+
+[dir="rtl"] .story,
+[dir="rtl"] .note {
+  border-left: 0;
+  padding-left: 0;
+  border-right: 3px solid var(--accent);
+  padding-right: 12px;
+}
+
+[dir="rtl"] .phases {
+  border-left: 0;
+  margin-left: 0;
+  border-right: 1px solid var(--card-border);
+  margin-right: 6px;
+}
+
+[dir="rtl"] .phase {
+  padding: 20px 24px 8px 0;
+}
+
+[dir="rtl"] .phase::before {
+  left: auto;
+  right: -6px;
+}
+
+[dir="rtl"] .timeline {
+  padding: 0 44px 0 0;
+}
+
+[dir="rtl"] .timeline::before {
+  left: auto;
+  right: 13px;
+}
+
+[dir="rtl"] .tl-item::before {
+  left: auto;
+  right: -44px;
+}
+
+/* ▶ points the right way in Arabic (toward the left) */
+[dir="rtl"] .tl-now::before {
+  content: "\25C0\FE0E";   /* ◀ */
+}
+
+[dir="rtl"] .lead {
+  text-align: right;
+}
+
+/* rotating badge: the Arabic line is a little taller */
+[dir="rtl"] .rot-window,
+[dir="rtl"] .rot-list span {
+  height: 1.6em;
+  line-height: 1.6em;
+}
+
+[dir="rtl"] .rot-list {
+  animation-name: badge-rotate-ar;
+}
+
+@keyframes badge-rotate-ar {
+  0%, 27%   { transform: translateY(0); }
+  33%, 60%  { transform: translateY(-1.6em); }
+  66%, 94%  { transform: translateY(-3.2em); }
+  100%      { transform: translateY(-4.8em); }
+}
+
+[dir="rtl"] .nav-close-item {
+  right: auto;
+  left: 16px;
+}
+
+@media (max-width: 767px) {
+  [dir="rtl"] .nav-links:target a {
+    font-family: "Reem Kufi", "IBM Plex Sans Arabic", sans-serif;
+    font-weight: 700;
+  }
+
+  [dir="rtl"] .nav-links:target .lang-switch {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 1.2rem;
+  }
+}
