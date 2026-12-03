@@ -727,7 +727,61 @@ figcaption {
   font-size: 0.9rem;
 }
 
+/* ----- Mascot (neon cat by 100HZ) -----
+   The images have a black background. "screen" blending makes black
+   disappear on our dark page, so only the glowing cat shows. */
+.mascot {
+  mix-blend-mode: screen;
+  animation: float 5s ease-in-out infinite;
+}
+
+.about-layout {
+  display: grid;
+  gap: 24px;
+  align-items: center;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.about-text {
+  max-width: 640px;
+  min-width: 0;
+}
+
+.mascot-about {
+  width: min(240px, 70vw);
+  margin: 0 auto;
+}
+
+.sponsor-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.mascot-cta {
+  width: 170px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mascot {
+    animation: none;
+  }
+}
+
 /* ----- Footer ----- */
+.credit {
+  font-size: 0.8rem;
+  margin-top: 0;
+  opacity: 0.8;
+}
+
 .site-footer {
   padding: 24px 0;
   color: var(--text-muted);
@@ -764,6 +818,14 @@ figcaption {
 
   .section-title {
     font-size: 2.2rem;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr 280px;
+  }
+
+  .mascot-about {
+    width: 280px;
   }
 }
 
