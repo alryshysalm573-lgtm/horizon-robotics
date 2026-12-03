@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Doto:wght@600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20">
+  <link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 
@@ -102,7 +102,18 @@
 
         <article class="achievement card">
           <div class="achievement-text">
-            <span class="badge">MRC Libya 2025</span>
+            <!-- Rotating badge: "MRC" stays, the words after it change -->
+            <span class="badge badge-rotate" role="text" aria-label="MRC Libya 2025, 1st place, qualified">
+              <span class="badge-lead" aria-hidden="true">MRC</span>
+              <span class="rot-window" aria-hidden="true">
+                <span class="rot-list">
+                  <span>Libya 2025</span>
+                  <span>1st place</span>
+                  <span>Qualified</span>
+                  <span>Libya 2025</span>
+                </span>
+              </span>
+            </span>
             <h3>Qualified for the MRC Global Olympiad</h3>
             <p>We won the Minoan Robotsports Competition (MRC) qualifier in Libya, hosted by Al Nabigha Al Sagheer International School, and received an official invitation from the Hellenic Educational Robotics Organization (HERO) to the MRC Global Olympiad in Heraklion, Crete (April 2026).</p>
             <p class="story">We couldn't make the trip due to lack of funding. <strong>With your support, we won't miss it again.</strong></p>

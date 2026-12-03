@@ -1415,8 +1415,9 @@ h3 {
 
 /* =========================================
    Badges as LED labels (MRC LIBYA 2025, MRC, FTC)
-   No rounded pill: a glowing status dot and LED letters,
-   like a label on a scoreboard.
+   No rounded pill: LED letters in the mascot gradient, like a label
+   on a scoreboard. The MRC achievement badge rotates its words
+   (idea from React Bits "Rotating Text", plain CSS).
    ========================================= */
 .badge {
   display: inline-flex;
@@ -1435,20 +1436,47 @@ h3 {
   color: transparent;
 }
 
-.badge::before {
-  content: "";
-  flex: none;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--neon);
-  box-shadow: 0 0 6px var(--neon), 0 0 14px rgba(103, 232, 249, 0.6);
-  animation: badge-blink 2.4s ease-in-out infinite;
+/* Rotating badge: each word paints its own gradient, because the
+   moving words sit inside a clipped window */
+.badge-rotate {
+  background: none;
+  color: inherit;
+  gap: 0.6em;
 }
 
-@keyframes badge-blink {
-  0%, 100% { opacity: 1; }
-  50%      { opacity: 0.35; }
+.badge-lead,
+.rot-list span {
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rot-window {
+  display: inline-block;
+  height: 1.3em;
+  line-height: 1.3em;
+  overflow: hidden;
+}
+
+.rot-list {
+  display: flex;
+  flex-direction: column;
+  animation: badge-rotate 7.5s ease-in-out infinite;
+}
+
+.rot-list span {
+  display: block;
+  height: 1.3em;
+  white-space: nowrap;
+}
+
+/* 3 words + a copy of the first, so the loop jumps back invisibly */
+@keyframes badge-rotate {
+  0%, 27%   { transform: translateY(0); }
+  33%, 60%  { transform: translateY(-1.3em); }
+  66%, 94%  { transform: translateY(-2.6em); }
+  100%      { transform: translateY(-3.9em); }
 }
 
 /* =========================================
@@ -1481,7 +1509,7 @@ h3 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .badge::before {
-    animation: none;
+  .rot-list {
+    animation: none;   /* shows "Libya 2025" and stays still */
   }
 }
