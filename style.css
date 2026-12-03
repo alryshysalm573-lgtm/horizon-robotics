@@ -727,6 +727,67 @@ figcaption {
   font-size: 0.9rem;
 }
 
+/* ----- Star Border: a light that runs around the main buttons -----
+   Idea from React Bits "Star Border", written in plain CSS.
+   --angle is animated so the bright part of the gradient spins. */
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.btn-primary {
+  position: relative;
+}
+
+.btn-primary::before {
+  content: "";
+  position: absolute;
+  inset: -3px;               /* ring sits just outside the button */
+  padding: 3px;              /* ring thickness */
+  border-radius: inherit;
+  background: conic-gradient(from var(--angle), transparent 0 65%, #ffffff 78%, var(--accent) 86%, transparent 100%);
+  /* show only the ring, not the middle */
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: spin-border 3s linear infinite;
+  pointer-events: none;
+}
+
+.btn-primary {
+  box-shadow: 0 0 18px rgba(143, 168, 255, 0.35);
+}
+
+@keyframes spin-border {
+  to { --angle: 360deg; }
+}
+
+/* ----- Shiny Text: a shine that passes over the tagline -----
+   Idea from React Bits "Shiny Text", written in plain CSS. */
+.tagline,
+.highlight {
+  background: linear-gradient(110deg, var(--accent) 35%, #ffffff 50%, var(--accent) 65%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  from { background-position: 100% 0; }
+  to   { background-position: -150% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary::before,
+  .tagline,
+  .highlight {
+    animation: none;
+  }
+}
+
 /* ----- Mascot (neon cat by 100HZ) -----
    The PNG files have a transparent background, so only the glowing cat shows. */
 .mascot {
