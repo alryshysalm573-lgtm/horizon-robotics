@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -67,7 +67,10 @@
     <!-- ===== 2. Who We Are ===== -->
     <section id="about" class="section">
       <div class="container">
-        <h2 class="section-title">Who We Are</h2>
+        <header class="section-head">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">Who We Are</h2>
+        </header>
         <div class="about-layout">
         <div class="about-text">
         <p>We are Horizon, a group of passionate students from Benghazi, combining engineering, programming, and teamwork to build robots that compete in local and international competitions.</p>
@@ -83,7 +86,10 @@
     <!-- ===== 3. Achievements ===== -->
     <section id="achievements" class="section section-alt">
       <div class="container">
-        <h2 class="section-title">Achievements</h2>
+        <header class="section-head">
+          <p class="eyebrow">Competitions</p>
+          <h2 class="section-title">Achievements</h2>
+        </header>
 
         <article class="achievement card">
           <div class="achievement-text">
@@ -118,7 +124,10 @@
     <!-- ===== 4. Our Robots ===== -->
     <section id="robots" class="section">
       <div class="container">
-        <h2 class="section-title">Our Robots</h2>
+        <header class="section-head">
+          <p class="eyebrow">Built by the team</p>
+          <h2 class="section-title">Our Robots</h2>
+        </header>
         <div class="grid grid-2">
           <article class="card robot">
             <div class="photo-placeholder">Photo coming soon</div>
@@ -141,7 +150,10 @@
     <!-- ===== 5. Team ===== -->
     <section id="team" class="section section-alt">
       <div class="container">
-        <h2 class="section-title">Meet the Team</h2>
+        <header class="section-head">
+          <p class="eyebrow">Six members</p>
+          <h2 class="section-title">Meet the Team</h2>
+        </header>
         <ul class="team-grid">
           <li class="member">
             <img src="images/member-yousef.jpg" alt="Yousef Dakhil" loading="lazy" width="400" height="400">
@@ -180,24 +192,31 @@
     <!-- ===== 6. Support Us ===== -->
     <section id="support" class="section support">
       <div class="container">
-        <h2 class="section-title">Support Us</h2>
-        <p class="lead center">Help us qualify again at MRC Libya 2026 and finally reach the Global Olympiad.</p>
+        <header class="section-head">
+          <p class="eyebrow">Sponsorship</p>
+          <h2 class="section-title">Support Us</h2>
+        </header>
+        <p class="lead">Help us qualify again at MRC Libya 2026 and finally reach the Global Olympiad.</p>
 
         <div class="grid grid-2">
           <article class="card">
             <span class="badge">MRC</span>
             <h3>Minoan Robotsports Competition</h3>
-            <h4>Phase 1: Qualifiers</h4>
-            <ul class="list">
-              <li>Robot build cost: <strong>~500 LYD</strong></li>
-            </ul>
-            <h4>Phase 2: If we qualify</h4>
-            <ul class="list">
-              <li>Flight tickets</li>
-              <li>Visa fees</li>
-              <li>Travel insurance</li>
-            </ul>
-            <p class="note">Accommodation, local transport and meals during the event are covered by the organizer (HERO).</p>
+            <ol class="phases">
+              <li class="phase">
+                <h4>Phase 1 &middot; Qualifiers</h4>
+                <p>Robot build cost: <strong>~500 LYD</strong></p>
+              </li>
+              <li class="phase phase-next">
+                <h4>Phase 2 &middot; If we qualify</h4>
+                <ul class="list">
+                  <li>Flight tickets</li>
+                  <li>Visa fees</li>
+                  <li>Travel insurance</li>
+                </ul>
+                <p class="note">Accommodation, local transport and meals during the event are covered by the organizer (HERO).</p>
+              </li>
+            </ol>
           </article>
 
           <article class="card">
@@ -239,7 +258,10 @@
     <!-- ===== 7. Contact ===== -->
     <section id="contact" class="section section-alt">
       <div class="container narrow center">
-        <h2 class="section-title">Contact Us</h2>
+        <header class="section-head">
+          <p class="eyebrow">Get in touch</p>
+          <h2 class="section-title">Contact Us</h2>
+        </header>
         <p>Want to sponsor us or learn more? Message us on WhatsApp.</p>
         <div class="contact-buttons">
           <a href="https://wa.me/218926659462" class="btn btn-whatsapp" target="_blank" rel="noopener">
@@ -257,7 +279,8 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container center">
+    <div class="container footer-inner">
+      <p class="footer-brand">Horizon <em>Robotics</em></p>
       <p>&copy; 2026 Horizon Robotics &middot; Benghazi, Libya</p>
       <p class="credit">Mascot by 100HZ</p>
     </div>

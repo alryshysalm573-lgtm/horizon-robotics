@@ -50,8 +50,13 @@ body {
     radial-gradient(1px 1px at 70% 35%, rgba(255, 255, 255, 0.4), transparent),
     radial-gradient(1px 1px at 40% 80%, rgba(255, 255, 255, 0.4), transparent),
     radial-gradient(1px 1px at 85% 75%, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1.5px 1.5px at 25% 55%, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 55% 10%, rgba(255, 255, 255, 0.35), transparent),
+    radial-gradient(1.5px 1.5px at 92% 40%, rgba(255, 255, 255, 0.45), transparent),
+    radial-gradient(1px 1px at 5% 90%, rgba(255, 255, 255, 0.4), transparent),
     linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-navy) 50%, var(--bg-deep) 100%);
-  background-size: 400px 400px, 400px 400px, 400px 400px, 400px 400px, 100% 100%;
+  background-size: 400px 400px, 400px 400px, 400px 400px, 400px 400px,
+    560px 560px, 560px 560px, 560px 560px, 560px 560px, 100% 100%;
 }
 
 img {
@@ -871,6 +876,146 @@ figcaption {
   color: var(--text-muted);
   font-size: 0.9rem;
   border-top: 1px solid var(--card-border);
+}
+
+/* =========================================
+   Sections redesign (all sections, not only the hero)
+   ========================================= */
+
+/* Section header: small label above a big left-aligned serif title */
+.section-head {
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.section-title {
+  text-align: left;
+  margin: 0;
+}
+
+.section-title::after {
+  display: none;   /* old centered underline */
+}
+
+/* Contact stays centered */
+.center .section-head {
+  text-align: center;
+}
+
+.center .section-title {
+  text-align: center;
+}
+
+.lead {
+  margin: -16px 0 32px;
+  text-align: left;
+}
+
+/* Alternate sections get a faint engineering grid */
+.section-alt {
+  background-color: rgba(255, 255, 255, 0.02);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Cards: no grey fill, thin line, brighter on hover */
+.card {
+  background: rgba(5, 7, 13, 0.6);
+  border-radius: 12px;
+  transition: border-color 0.25s;
+}
+
+.card:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Support: Phase 1 -> Phase 2 as steps on a line */
+.phases {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  border-left: 1px solid var(--card-border);
+  margin-left: 6px;
+}
+
+.phase {
+  position: relative;
+  padding: 20px 0 8px 24px;
+}
+
+.phase::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 22px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.phase-next::before {
+  background: var(--bg-deep);
+  border: 1px solid var(--accent);
+}
+
+.phase h4 {
+  margin-top: 0;
+}
+
+/* About text lines up with the left-aligned title */
+.about-layout {
+  margin: 0;
+  max-width: none;
+}
+
+.phase p {
+  margin: 0 0 8px;
+}
+
+/* Team: black and white photos that turn to color on hover */
+.member img {
+  filter: grayscale(1) contrast(1.05);
+  transition: filter 0.4s;
+}
+
+.member:hover img {
+  filter: none;
+}
+
+/* Footer */
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-brand {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 2rem;
+  color: var(--text);
+}
+
+.footer-brand em {
+  color: var(--text-muted);
 }
 
 /* =========================================
