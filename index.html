@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -32,7 +32,12 @@
   <header class="site-header">
     <nav class="nav container">
       <a href="#top" class="nav-brand">Horizon<span>Robotics</span></a>
-      <ul class="nav-links">
+      <!-- Phone menu without JavaScript: the ☰ link goes to #menu, and
+           CSS shows the list while it is the page's :target. Tapping any
+           menu link goes somewhere else, so the menu closes by itself. -->
+      <a href="#menu" class="nav-burger" aria-label="Open menu">&#9776;</a>
+      <ul class="nav-links" id="menu">
+        <li class="nav-close-item"><a href="#close-menu" class="nav-close" aria-label="Close menu">&#10005;</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#achievements">Achievements</a></li>
         <li hidden><a href="#robots">Robots</a></li> <!-- hidden until robot photos and details arrive -->

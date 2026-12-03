@@ -100,7 +100,7 @@ h3 {
   text-align: center;
 }
 
-/* ----- Navigation (sticky, scrolls sideways on phones) ----- */
+/* ----- Navigation (sticky; ☰ menu on phones) ----- */
 .site-header {
   position: sticky;
   top: 0;
@@ -112,10 +112,37 @@ h3 {
 
 .nav {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
   gap: 4px;
   padding-top: 10px;
   padding-bottom: 10px;
+}
+
+/* ☰ button (phones only) */
+.nav-burger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 1.5rem;
+  color: var(--text);
+  text-decoration: none;
+  border: 1px solid var(--card-border);
+  border-radius: 999px;
+}
+
+.nav-close-item {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+}
+
+.nav-links .nav-close {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1.4rem;
+  padding: 6px 14px;
 }
 
 .nav-brand {
@@ -137,14 +164,52 @@ h3 {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: flex;
+  display: none;             /* phones: hidden until ☰ is tapped */
   gap: 4px;
-  overflow-x: auto;          /* swipe sideways on small phones */
-  scrollbar-width: none;
 }
 
-.nav-links::-webkit-scrollbar {
-  display: none;
+/* Opening the menu must not scroll the page: cancel the 72px
+   scroll-padding of <html> for this one element */
+#menu {
+  scroll-margin-top: -72px;
+}
+
+/* Phones: the open menu fills the screen */
+.nav-links:target {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  z-index: 20;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(5, 7, 13, 0.97);
+}
+
+.nav-links:target a {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-size: 2.2rem;
+  color: var(--text);
+  padding: 4px 20px;
+}
+
+.nav-links:target .nav-cta {
+  margin-top: 16px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1rem;
+  color: var(--bg-deep);
+  padding: 12px 28px;
+}
+
+.nav-links:target .nav-close {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1.4rem;
+  padding: 6px 14px;
 }
 
 .nav-links a {
@@ -1145,6 +1210,35 @@ figcaption {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+  }
+
+  /* Desktop: normal menu in the bar, no ☰ */
+  .nav-burger,
+  .nav-close-item {
+    display: none;
+  }
+
+  .nav-links,
+  .nav-links:target {
+    display: flex;
+    position: static;
+    width: auto;
+    height: auto;
+    flex-direction: row;
+    gap: 4px;
+    background: none;
+  }
+
+  .nav-links:target a {
+    font-family: "Inter", system-ui, sans-serif;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    padding: 6px 10px;
+  }
+
+  .nav-links:target .nav-cta {
+    margin-top: 0;
+    color: var(--bg-deep);
   }
 
   .grid-2 {
