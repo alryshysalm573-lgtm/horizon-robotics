@@ -1763,3 +1763,12 @@ h3 {
     animation: none;
   }
 }
+
+/* 404 number in the same neon gradient as the titles */
+.lost-code {
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: var(--neon-glow);
+}
