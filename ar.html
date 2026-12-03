@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@600;800;900&family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
 
@@ -210,24 +210,36 @@
         </header>
         <ul class="team-grid">
           <li class="member">
-            <img src="images/member-yousef.webp" alt="يوسف دخيل" loading="lazy" width="240" height="240">
-            <h3>يوسف دخيل</h3>
-            <p>قائد الفريق</p>
+            <a href="#p-yousef" class="member-link">
+              <img src="images/member-yousef.webp" alt="يوسف دخيل" loading="lazy" width="240" height="240">
+              <h3>يوسف دخيل</h3>
+              <p>قائد الفريق</p>
+              <span class="member-more">عرض الملف</span>
+            </a>
           </li>
           <li class="member">
-            <img src="images/member-salem.webp" alt="سالم" loading="lazy" width="240" height="240">
-            <h3>سالم</h3>
-            <p>نائب القائد ومسؤول الشؤون العامة</p>
+            <a href="#p-salem" class="member-link">
+              <img src="images/member-salem.webp" alt="سالم" loading="lazy" width="240" height="240">
+              <h3>سالم</h3>
+              <p>نائب القائد ومسؤول الشؤون العامة</p>
+              <span class="member-more">عرض الملف</span>
+            </a>
           </li>
           <li class="member">
-            <img src="images/member-faraj.webp" alt="فرج" loading="lazy" width="240" height="240">
-            <h3>فرج</h3>
-            <p>مبرمج</p>
+            <a href="#p-faraj" class="member-link">
+              <img src="images/member-faraj.webp" alt="فرج" loading="lazy" width="240" height="240">
+              <h3>فرج</h3>
+              <p>مبرمج</p>
+              <span class="member-more">عرض الملف</span>
+            </a>
           </li>
           <li class="member">
-            <img src="images/member-abdulaziz.webp" alt="عبد العزيز" loading="lazy" width="240" height="240">
-            <h3>عبد العزيز</h3>
-            <p>مسؤول بناء الروبوت</p>
+            <a href="#p-abdulaziz" class="member-link">
+              <img src="images/member-abdulaziz.webp" alt="عبد العزيز" loading="lazy" width="240" height="240">
+              <h3>عبد العزيز</h3>
+              <p>مسؤول بناء الروبوت</p>
+              <span class="member-more">عرض الملف</span>
+            </a>
           </li>
           <li class="member">
             <img src="images/member-ayoub.webp" alt="أيوب" loading="lazy" width="240" height="240">
@@ -235,11 +247,141 @@
             <p>مدرّب</p>
           </li>
           <li class="member">
-            <img src="images/member-shahad.webp" alt="شهد" loading="lazy" width="240" height="240">
-            <h3>شهد</h3>
-            <p>مسؤولة الإعلام</p>
+            <a href="#p-shahad" class="member-link">
+              <img src="images/member-shahad.webp" alt="شهد" loading="lazy" width="240" height="240">
+              <h3>شهد</h3>
+              <p>مسؤولة الإعلام</p>
+              <span class="member-more">عرض الملف</span>
+            </a>
           </li>
         </ul>
+
+        <!-- Profile pop-ups: each opens when its #p-name is the page's :target (no JavaScript).
+             The ✕ and the dark backdrop link to #team-close, which does not exist, so the page stays put. -->
+      <div class="profile" id="p-yousef" role="dialog" aria-label="يوسف دخيل">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-yousef.webp" alt="" width="240" height="240">
+            <div>
+              <h3>يوسف دخيل</h3>
+              <p class="profile-role">قائد الفريق</p>
+              <p class="profile-study">طالب قانون (السنة الثانية)، جامعة بنغازي</p>
+            </div>
+          </header>
+          <p class="profile-bio">قائد فريق Horizon Robotics، قاد الفريق للمركز الأول في تصفيات MRC ليبيا.</p>
+          <h4>الخبرات</h4>
+          <ul class="list">
+            <li>قائد فريق Horizon Robotics</li>
+            <li>الفوز في تصفيات MRC ليبيا 2025</li>
+            <li>المشاركة في تصفيات FTC</li>
+            <li>عضو نادي المناظرة، ومثّل جامعة بنغازي في بطولة الجامعات للمناظرة</li>
+            <li>منتسب لجمعية بيوت الشباب الليبية</li>
+            <li>حاصل على دورة إعداد المدربين (TOT)</li>
+            <li>قدّم مبادرات عن استخدام الذكاء الاصطناعي في تحسين البيئة</li>
+          </ul>
+          <h4>المهارات</h4>
+          <ul class="chips"><li>القيادة</li><li>المناظرة</li><li>الخطابة</li><li>التدريب</li></ul>
+        </article>
+      </div>
+      <div class="profile" id="p-salem" role="dialog" aria-label="سالم">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-salem.webp" alt="" width="240" height="240">
+            <div>
+              <h3>سالم</h3>
+              <p class="profile-role">نائب القائد ومسؤول الشؤون العامة</p>
+              <p class="profile-study">طالب هندسة ميكانيكية، جامعة بنغازي</p>
+            </div>
+          </header>
+          <p class="profile-bio">مدرّب شباب معتمد ومتحدث، يتولّى العلاقة مع شركاء الفريق ورعاته.</p>
+          <h4>الخبرات</h4>
+          <ul class="list">
+            <li>مدرّب معتمد، جمعية بيوت الشباب الليبية (منذ مايو 2025)</li>
+            <li>مقدّم توعوي، مبادرة «بداية وعي» (منذ يناير 2026)</li>
+            <li>عضو فريق القيادة، معسكر «طموح» ضمن مبادرة «إعداد 1000 قائد» (2026)</li>
+            <li>مشرف مبيعات، شركة البرج الفضي للإلكترونيات (2025)</li>
+          </ul>
+          <h4>المهارات</h4>
+          <ul class="chips"><li>الخطابة</li><li>العرض والتقديم</li><li>العمل ضمن فريق</li><li>حل المشكلات</li><li>العربية والإنجليزية (B2)</li></ul>
+        </article>
+      </div>
+      <div class="profile" id="p-faraj" role="dialog" aria-label="فرج">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-faraj.webp" alt="" width="240" height="240">
+            <div>
+              <h3>فرج</h3>
+              <p class="profile-role">مبرمج</p>
+              <p class="profile-study">بكالوريوس علوم الحاسب، جامعة بنغازي (معدل 3.82 من 4)</p>
+            </div>
+          </header>
+          <p class="profile-bio">مبرمج الفريق، يبني برامج تستخدمها شركات حقيقية كل يوم.</p>
+          <h4>الخبرات</h4>
+          <ul class="list">
+            <li>مطوّر مستقل: أربعة أنظمة أعمال مستخدمة يوميًا (ميدان رماية، ومنتجع، وجمعية خيرية، ومكتب حكومي)</li>
+            <li>أنظمة نشر آلي (CI/CD) بـ GitHub Actions توصل التحديثات تلقائيًا</li>
+            <li>متدرب ذكاء اصطناعي، Samsung Innovation Campus ليبيا (2026)، ومشروعه للتنبؤ بأعطال محوّلات الكهرباء</li>
+            <li>مشارك في كتابة بحث عن كشف الصور المزوّرة بالتعلم العميق (دقة 89%)</li>
+          </ul>
+          <h4>المهارات</h4>
+          <ul class="chips"><li>Python</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>Linux</li><li>GitHub Actions</li><li>TensorFlow</li></ul>
+            <p class="profile-links"><a href="https://www.linkedin.com/in/faraj-aldurouqi" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/FarajAldroqy" target="_blank" rel="noopener">GitHub</a></p>
+        </article>
+      </div>
+      <div class="profile" id="p-abdulaziz" role="dialog" aria-label="عبد العزيز">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-abdulaziz.webp" alt="" width="240" height="240">
+            <div>
+              <h3>عبد العزيز</h3>
+              <p class="profile-role">مسؤول بناء الروبوت</p>
+              <p class="profile-study">طالب علوم حاسب، كلية تقنية المعلومات</p>
+            </div>
+          </header>
+          <p class="profile-bio">يبني روبوتات الفريق، ويعمل حَكَمًا في مسابقات الروبوتات.</p>
+          <h4>الخبرات</h4>
+          <ul class="list">
+            <li>حَكَم في مسابقات الروبوتات، مع مسؤوليات تقنية</li>
+            <li>عضو مؤسسة صنّاع الأمل</li>
+            <li>عضو منظمة القادة للتنمية المستدامة</li>
+            <li>شهادة تخصصية في الحجامة والطب البديل</li>
+          </ul>
+          <h4>المهارات</h4>
+          <ul class="chips"><li>بناء الروبوتات</li><li>تحكيم المسابقات</li><li>العمل ضمن فريق</li></ul>
+        </article>
+      </div>
+      <div class="profile" id="p-shahad" role="dialog" aria-label="شهد">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-shahad.webp" alt="" width="240" height="240">
+            <div>
+              <h3>شهد</h3>
+              <p class="profile-role">مسؤولة الإعلام</p>
+              <p class="profile-study">طالبة قانون (السنة الثالثة)، جامعة بنغازي الأهلية</p>
+            </div>
+          </header>
+          <p class="profile-bio">مصوّرة فعاليات ومسؤولة إعلام الفريق، تحكي قصة Horizon بالصور.</p>
+          <h4>الخبرات</h4>
+          <ul class="list">
+            <li>مصوّرة ومنسّقة في شركة بلاتينيوم لتنظيم المعارض والمؤتمرات، ضمن فريق التصوير الأساسي</li>
+            <li>تغطية معارض Mena Food وأهلًا رمضان وليبيا بيلد</li>
+            <li>فريق التصوير الأساسي لمؤتمر الغذاء والعلاج</li>
+            <li>التنظيم والتصوير في اليوم العالمي لطب الأسنان ومعرض الطب والتجميل</li>
+          </ul>
+          <h4>المهارات</h4>
+          <ul class="chips"><li>التصوير</li><li>المونتاج</li><li>أدوات الذكاء الاصطناعي</li><li>تنسيق الفعاليات</li></ul>
+        </article>
+      </div>
       </div>
     </section>
 

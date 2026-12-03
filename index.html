@@ -52,7 +52,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="style.css?v=26">
 </head>
 <body>
 
@@ -266,24 +266,36 @@
         </header>
         <ul class="team-grid">
           <li class="member">
-            <img src="images/member-yousef.webp" alt="Yousef Dakhil" loading="lazy" width="240" height="240">
-            <h3>Yousef Dakhil</h3>
-            <p>Team Captain</p>
+            <a href="#p-yousef" class="member-link">
+              <img src="images/member-yousef.webp" alt="Yousef Dakhil" loading="lazy" width="240" height="240">
+              <h3>Yousef Dakhil</h3>
+              <p>Team Captain</p>
+              <span class="member-more">View profile</span>
+            </a>
           </li>
           <li class="member">
-            <img src="images/member-salem.webp" alt="Salem" loading="lazy" width="240" height="240">
-            <h3>Salem</h3>
-            <p>Vice Captain &amp; Public Affairs Lead</p>
+            <a href="#p-salem" class="member-link">
+              <img src="images/member-salem.webp" alt="Salem" loading="lazy" width="240" height="240">
+              <h3>Salem</h3>
+              <p>Vice Captain &amp; Public Affairs Lead</p>
+              <span class="member-more">View profile</span>
+            </a>
           </li>
           <li class="member">
-            <img src="images/member-faraj.webp" alt="Faraj" loading="lazy" width="240" height="240">
-            <h3>Faraj</h3>
-            <p>Programmer</p>
+            <a href="#p-faraj" class="member-link">
+              <img src="images/member-faraj.webp" alt="Faraj" loading="lazy" width="240" height="240">
+              <h3>Faraj</h3>
+              <p>Programmer</p>
+              <span class="member-more">View profile</span>
+            </a>
           </li>
           <li class="member">
-            <img src="images/member-abdulaziz.webp" alt="Abdulaziz" loading="lazy" width="240" height="240">
-            <h3>Abdulaziz</h3>
-            <p>Build Lead</p>
+            <a href="#p-abdulaziz" class="member-link">
+              <img src="images/member-abdulaziz.webp" alt="Abdulaziz" loading="lazy" width="240" height="240">
+              <h3>Abdulaziz</h3>
+              <p>Build Lead</p>
+              <span class="member-more">View profile</span>
+            </a>
           </li>
           <li class="member">
             <img src="images/member-ayoub.webp" alt="Ayoub" loading="lazy" width="240" height="240">
@@ -291,11 +303,141 @@
             <p>Coach</p>
           </li>
           <li class="member">
-            <img src="images/member-shahad.webp" alt="Shahad" loading="lazy" width="240" height="240">
-            <h3>Shahad</h3>
-            <p>Media Lead</p>
+            <a href="#p-shahad" class="member-link">
+              <img src="images/member-shahad.webp" alt="Shahad" loading="lazy" width="240" height="240">
+              <h3>Shahad</h3>
+              <p>Media Lead</p>
+              <span class="member-more">View profile</span>
+            </a>
           </li>
         </ul>
+
+        <!-- Profile pop-ups: each opens when its #p-name is the page's :target (no JavaScript).
+             The ✕ and the dark backdrop link to #team-close, which does not exist, so the page stays put. -->
+      <div class="profile" id="p-yousef" role="dialog" aria-label="Yousef Dakhil">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-yousef.webp" alt="" width="240" height="240">
+            <div>
+              <h3>Yousef Dakhil</h3>
+              <p class="profile-role">Team Captain</p>
+              <p class="profile-study">Law student (2nd year), University of Benghazi</p>
+            </div>
+          </header>
+          <p class="profile-bio">Captain of Horizon Robotics. He led the team to first place at the MRC Libya qualifier.</p>
+          <h4>Experience</h4>
+          <ul class="list">
+            <li>Captain, Horizon Robotics</li>
+            <li>Won the MRC Libya 2025 qualifier</li>
+            <li>Took part in the FTC qualifier</li>
+            <li>Debate club member; represented the University of Benghazi at the universities debate championship</li>
+            <li>Member, Libyan Youth Hostels Association</li>
+            <li>Training of Trainers (TOT) certificate</li>
+            <li>Ran initiatives on using AI to improve the environment</li>
+          </ul>
+          <h4>Skills</h4>
+          <ul class="chips"><li>Leadership</li><li>Debate</li><li>Public speaking</li><li>Training</li></ul>
+        </article>
+      </div>
+      <div class="profile" id="p-salem" role="dialog" aria-label="Salem">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-salem.webp" alt="" width="240" height="240">
+            <div>
+              <h3>Salem</h3>
+              <p class="profile-role">Vice Captain &amp; Public Affairs Lead</p>
+              <p class="profile-study">Mechanical engineering student, University of Benghazi</p>
+            </div>
+          </header>
+          <p class="profile-bio">Certified youth trainer and public speaker. He looks after the team’s partners and sponsors.</p>
+          <h4>Experience</h4>
+          <ul class="list">
+            <li>Certified trainer, Libyan Youth Hostels Association (since May 2025)</li>
+            <li>Awareness speaker, “Bidayat Wa’i” initiative (since January 2026)</li>
+            <li>Leadership team, “Tumouh” camp, part of the “1,000 Leaders” initiative (2026)</li>
+            <li>Sales supervisor, Silver Tower Electronics (2025)</li>
+          </ul>
+          <h4>Skills</h4>
+          <ul class="chips"><li>Public speaking</li><li>Presentation</li><li>Teamwork</li><li>Problem solving</li><li>Arabic and English (B2)</li></ul>
+        </article>
+      </div>
+      <div class="profile" id="p-faraj" role="dialog" aria-label="Faraj">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-faraj.webp" alt="" width="240" height="240">
+            <div>
+              <h3>Faraj</h3>
+              <p class="profile-role">Programmer</p>
+              <p class="profile-study">BSc Computer Science, University of Benghazi (GPA 3.82/4.00)</p>
+            </div>
+          </header>
+          <p class="profile-bio">The team’s programmer. He builds software that real businesses use every day.</p>
+          <h4>Experience</h4>
+          <ul class="list">
+            <li>Freelance developer: four business systems in daily use (a shooting range, a resort, a charity and a government office)</li>
+            <li>CI/CD pipelines with GitHub Actions that ship app updates automatically</li>
+            <li>AI trainee, Samsung Innovation Campus Libya (2026); capstone on predicting electrical transformer failures</li>
+            <li>Co-author of a deep learning paper on detecting forged images (89% accuracy)</li>
+          </ul>
+          <h4>Skills</h4>
+          <ul class="chips"><li>Python</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>Linux</li><li>GitHub Actions</li><li>TensorFlow</li></ul>
+            <p class="profile-links"><a href="https://www.linkedin.com/in/faraj-aldurouqi" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/FarajAldroqy" target="_blank" rel="noopener">GitHub</a></p>
+        </article>
+      </div>
+      <div class="profile" id="p-abdulaziz" role="dialog" aria-label="Abdulaziz">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-abdulaziz.webp" alt="" width="240" height="240">
+            <div>
+              <h3>Abdulaziz</h3>
+              <p class="profile-role">Build Lead</p>
+              <p class="profile-study">Computer science student, Faculty of Information Technology</p>
+            </div>
+          </header>
+          <p class="profile-bio">He builds the team’s robots and judges robotics competitions.</p>
+          <h4>Experience</h4>
+          <ul class="list">
+            <li>Judge at robotics competitions, with technical responsibilities</li>
+            <li>Member, Hope Makers Foundation</li>
+            <li>Member, Leaders Organization for Sustainable Development</li>
+            <li>Certificate in cupping (hijama) and alternative medicine</li>
+          </ul>
+          <h4>Skills</h4>
+          <ul class="chips"><li>Robot building</li><li>Competition judging</li><li>Teamwork</li></ul>
+        </article>
+      </div>
+      <div class="profile" id="p-shahad" role="dialog" aria-label="Shahad">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-shahad.webp" alt="" width="240" height="240">
+            <div>
+              <h3>Shahad</h3>
+              <p class="profile-role">Media Lead</p>
+              <p class="profile-study">Law student (3rd year), Benghazi Ahlia University</p>
+            </div>
+          </header>
+          <p class="profile-bio">Event photographer and the team’s media lead. She tells Horizon’s story in pictures.</p>
+          <h4>Experience</h4>
+          <ul class="list">
+            <li>Photographer and coordinator, Platinum (exhibitions and conferences), core photo team</li>
+            <li>Covered the Mena Food, Ahlan Ramadan and Libya Build exhibitions</li>
+            <li>Core photography team, Food and Treatment conference</li>
+            <li>Organizing and photography, World Dental Day and the Medicine and Beauty exhibition</li>
+          </ul>
+          <h4>Skills</h4>
+          <ul class="chips"><li>Photography</li><li>Video editing</li><li>AI tools</li><li>Event coordination</li></ul>
+        </article>
+      </div>
       </div>
     </section>
 
