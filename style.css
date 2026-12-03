@@ -1290,3 +1290,101 @@ figcaption {
     width: 380px;
   }
 }
+
+/* =========================================
+   "LED scoreboard" titles
+   Doto is a dot-matrix font, like the light boards in a stadium.
+   Every LED title glows neon cyan, the same cyan as the mascot and
+   the logo star. To go back, delete this block and the Doto font link.
+   ========================================= */
+:root {
+  --neon: #67e8f9;
+  --neon-glow: 0 0 6px rgba(103, 232, 249, 0.8), 0 0 18px rgba(103, 232, 249, 0.45), 0 0 36px rgba(103, 232, 249, 0.2);
+  --neon-glow-soft: 0 0 6px rgba(103, 232, 249, 0.6), 0 0 14px rgba(103, 232, 249, 0.25);
+}
+h1, h2, h3,
+.nav-brand,
+.tagline,
+.highlight,
+.footer-brand {
+  font-family: "Doto", "Courier New", monospace;
+  font-weight: 900;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+}
+
+/* Big LED titles: full neon glow.
+   The shine animation paints text with a background, so it is
+   switched off for the LED look. */
+.section-title,
+.footer-brand,
+.tagline,
+.highlight {
+  background: none;
+  color: var(--neon);
+  animation: none;
+  text-shadow: var(--neon-glow);
+}
+
+/* Smaller LED text (card titles, names, top bar): softer glow */
+h3,
+.nav-brand {
+  color: var(--neon);
+  text-shadow: var(--neon-glow-soft);
+}
+
+.nav-brand span,
+.footer-brand em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--neon);
+  opacity: 0.7;
+}
+
+h3 {
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.member h3 {
+  font-size: 1.3rem;
+}
+
+.tagline {
+  font-size: 1.7rem;
+}
+
+@media (min-width: 768px) {
+  .tagline {
+    font-size: 2.4rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .nav-links:target a {
+    font-family: "Doto", "Courier New", monospace;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: var(--neon);
+    text-shadow: var(--neon-glow-soft);
+  }
+
+  .nav-links:target .nav-close {
+    color: var(--text);
+    text-shadow: none;
+  }
+
+  .nav-links:target .nav-cta {
+    color: var(--bg-deep);
+    text-shadow: none;
+  }
+
+  .nav-links:target .nav-cta,
+  .nav-links:target .nav-close {
+    font-family: "Inter", system-ui, sans-serif;
+    font-weight: 600;
+    text-transform: none;
+  }
+}
