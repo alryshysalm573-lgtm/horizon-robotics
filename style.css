@@ -1294,13 +1294,16 @@ figcaption {
 /* =========================================
    "LED scoreboard" titles
    Doto is a dot-matrix font, like the light boards in a stadium.
-   Every LED title glows neon cyan, the same cyan as the mascot and
-   the logo star. To go back, delete this block and the Doto font link.
+   Every LED title uses the mascot's neon: cyan outline, periwinkle
+   body, purple glow and a pink tip, as a gradient across the letters,
+   with a purple-cyan glow around them.
+   To go back, delete this block and the Doto font link.
    ========================================= */
 :root {
   --neon: #67e8f9;
-  --neon-glow: 0 0 6px rgba(103, 232, 249, 0.8), 0 0 18px rgba(103, 232, 249, 0.45), 0 0 36px rgba(103, 232, 249, 0.2);
-  --neon-glow-soft: 0 0 6px rgba(103, 232, 249, 0.6), 0 0 14px rgba(103, 232, 249, 0.25);
+  --neon-gradient: linear-gradient(90deg, #67e8f9 0%, #a5b4fc 40%, #c084fc 72%, #ff8ad8 100%);
+  --neon-glow: drop-shadow(0 0 6px rgba(168, 85, 247, 0.75)) drop-shadow(0 0 18px rgba(103, 232, 249, 0.35));
+  --neon-glow-soft: drop-shadow(0 0 5px rgba(168, 85, 247, 0.6));
 }
 h1, h2, h3,
 .nav-brand,
@@ -1321,26 +1324,45 @@ h1, h2, h3,
 .section-title,
 .footer-brand,
 .tagline,
-.highlight {
-  background: none;
-  color: var(--neon);
+.highlight,
+h3,
+.nav-brand {
+  /* gradient painted inside the letters; the glow is a filter
+     (text-shadow would show through the transparent letters) */
+  background: var(--neon-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
   animation: none;
-  text-shadow: var(--neon-glow);
+  text-shadow: none;
+  filter: var(--neon-glow);
 }
 
 /* Smaller LED text (card titles, names, top bar): softer glow */
 h3,
 .nav-brand {
-  color: var(--neon);
-  text-shadow: var(--neon-glow-soft);
+  filter: var(--neon-glow-soft);
+}
+
+/* Short lines need the gradient to fit the text, not the full width */
+.section-title,
+.tagline,
+.highlight,
+h3 {
+  width: fit-content;
+}
+
+.tagline,
+.member h3 {
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .nav-brand span,
 .footer-brand em {
   font-style: normal;
   font-weight: 600;
-  color: var(--neon);
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 h3 {
@@ -1367,19 +1389,35 @@ h3 {
     font-family: "Doto", "Courier New", monospace;
     font-weight: 900;
     text-transform: uppercase;
-    color: var(--neon);
-    text-shadow: var(--neon-glow-soft);
+    background: var(--neon-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: var(--neon-glow-soft);
   }
 
   .nav-links:target .nav-close {
+    background: none;
     color: var(--text);
-    text-shadow: none;
+    filter: none;
   }
 
   .nav-links:target .nav-cta {
+    background: var(--gradient);
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
     color: var(--bg-deep);
-    text-shadow: none;
+    filter: none;
   }
+}
+
+/* Contact title stays centered */
+.center .section-title {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 767px) {
 
   .nav-links:target .nav-cta,
   .nav-links:target .nav-close {
