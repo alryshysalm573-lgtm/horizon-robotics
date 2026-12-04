@@ -2204,3 +2204,107 @@ h3 {
   height: auto;
   pointer-events: none;
 }
+
+/* =========================================
+   One continuous background: no bands, no divider lines
+   Every section now sits on the same night sky. The lighter tint of
+   the alternate sections, the line under each section title and the
+   line above the footer are switched off.
+   ========================================= */
+.section,
+.section-alt {
+  background: transparent;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.section-head {
+  border-bottom: 0;
+}
+
+.site-footer {
+  border-top: 0;
+}
+
+/* Where a sponsor's logo goes: vest and banner mockups (mascot art by 100HZ) */
+.mockup { margin: 56px 0 40px; text-align: center; }
+.mockup h3 { margin: 6px 0 24px; }
+.mockup-grid { display: grid; gap: 24px; }
+.mock {
+  margin: 0;
+  padding: 24px 16px 20px;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.mock-stage { position: relative; margin: 0 auto; direction: ltr; }
+.mock-stage > img { display: block; width: 100%; height: auto; }
+.mock-vest { max-width: 520px; margin-top: 18px; }
+.mock-banner { width: 190px; }
+.mock figcaption { margin-top: 18px; text-align: start; }
+.mock figcaption h4 { margin: 0 0 8px; font-size: 1rem; }
+.mock ol { margin: 0; padding-inline-start: 22px; color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; }
+
+.mk { position: absolute; display: block; transform: translate(-50%, -50%); }
+.mk img { display: block; width: 100%; height: auto; }
+.mk-n {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #fff;
+  color: #05070d;
+  font: 700 10px/1 "Inter", sans-serif;
+}
+.mk-slot {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px dashed rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+  color: var(--text-muted);
+  text-align: center;
+}
+.mk-slot i { font-style: normal; font-size: 8px; line-height: 1.1; }
+.mk-strip { aspect-ratio: 5 / 1; }
+.mk-side {
+  position: absolute;
+  top: -18px;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.mk-side-front { left: 23.7%; }
+.mk-side-back { left: 77%; }
+
+/* Banner: a dark print placed over the white panel of the stand */
+.banner-art {
+  position: absolute;
+  inset: 3.6% 7.2% 5.9% 6.8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 6% 6%;
+  background: var(--bg-deep);
+  border-radius: 2px;
+}
+.banner-art .mk { position: relative; transform: none; }
+.banner-art .mk-logo { width: 80%; }
+.banner-art .mk-mascot { width: 44%; }
+.banner-art .banner-main { width: 82%; aspect-ratio: 2.2 / 1; }
+.banner-art .banner-small { display: flex; gap: 4%; width: 88%; }
+.banner-art .banner-small .mk-slot { flex: 1; aspect-ratio: 1.3; border-radius: 4px; }
+
+.mockup-note { margin: 20px 0 0; font-size: 0.85rem; color: var(--text-muted); }
+
+@media (min-width: 760px) {
+  .mockup-grid { grid-template-columns: 1.6fr 1fr; align-items: start; }
+  .mock-banner { width: 220px; }
+}
