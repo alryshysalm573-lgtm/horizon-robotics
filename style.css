@@ -2220,10 +2220,22 @@ h3 {
 /* Where a sponsor's logo goes: vest and banner mockups (mascot art by 100HZ) */
 .mockup { margin: 56px 0 40px; text-align: center; }
 .mockup h3 { margin: 6px 0 24px; }
-.mockup-grid { display: grid; gap: 24px; }
+/* Phones: each group is a row you swipe sideways, so the section stays short */
+.mockup-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 88%;
+  align-items: start;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  padding-bottom: 10px;
+}
+.mockup-grid > .mock { scroll-snap-align: center; }
 .mock {
   margin: 0;
-  padding: 24px 16px 20px;
+  padding: 20px 12px 16px;
   border: 1px solid var(--card-border);
   border-radius: var(--radius);
   background: var(--card);
@@ -2295,12 +2307,7 @@ h3 {
 
 .mockup-note { margin: 20px 0 0; font-size: 0.85rem; color: var(--text-muted); }
 
-@media (min-width: 760px) {
-  .mockup-grid { grid-template-columns: repeat(2, 1fr); align-items: start; }
-  .mock-banner { width: 220px; }
-}
-
-/* More mockups: groups, panel on the table cover, narrow stages */
+/* Group labels: "Clothing" and "At the competition and in print" */
 .mockup-group {
   margin: 36px 0 14px;
   text-align: start;
@@ -2309,26 +2316,39 @@ h3 {
   text-transform: uppercase;
   color: var(--text-muted);
 }
-.mockup-group:first-of-type { margin-top: 8px; }
+.mockup h3 + .mockup-group { margin-top: 8px; }
+/* Phones only: a small hint that the row scrolls sideways */
+.mockup-group::after { content: " · swipe →"; text-transform: none; }
+[dir="rtl"] .mockup-group::after { content: " · اسحب ←"; }
 [dir="rtl"] .mockup-group,
 [dir="rtl"] .mk-side { letter-spacing: 0; text-transform: none; }
-.mock-table { max-width: 420px; }
+/* Table photo: already darkened in the image file, logos sit straight on the cloth */
+.mock-table { max-width: 460px; }
 .mock-table > img, .mock-cards > img { border-radius: 8px; }
 .mock-cards { max-width: 360px; }
-.mk-panel {
-  position: absolute;
-  transform: translate(-50%, -50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-evenly;
-  background: var(--bg-deep);
-  border-radius: 3px;
-}
-.mk-panel .mk { position: relative; transform: none; }
-.mk-panel .mk-logo { width: 34%; }
-.mk-panel .mk-strip { width: 55%; }
 
-@media (min-width: 960px) {
+@media (min-width: 768px) {
+  .mockup-grid {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+    gap: 24px;
+    overflow: visible;
+    scroll-snap-type: none;
+    padding-bottom: 0;
+  }
+  .mock { padding: 24px 16px 20px; }
+  .mock-banner { width: 220px; }
+  .mockup-group::after { content: none; }
+}
+
+@media (min-width: 1000px) {
   .mockup-grid-3 { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Team: when the last row has only one member, put that member in the middle */
+.member:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 768px) {
+  .member:last-child:nth-child(odd) { grid-column: auto; }
+  .member:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
 }
