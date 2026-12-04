@@ -2179,3 +2179,28 @@ h3 {
 [dir="rtl"] .founded {
   letter-spacing: 0;
 }
+
+/* Mascot cat in Contact (art by 100HZ, background removed) */
+.cat-contact {
+  display: block;
+  width: 72px;
+  height: auto;
+  margin: 32px 0 0;
+  margin-inline-start: auto; /* pushes it to the right corner (left on the Arabic page) */
+  pointer-events: none;
+}
+
+/* Mascot cats on two timeline steps (art by 100HZ, backgrounds removed) */
+.tl-missed,
+.tl-next {
+  padding-inline-end: 76px;
+}
+
+.tl-cat {
+  position: absolute;
+  top: 0;
+  inset-inline-end: 0;
+  width: 60px;
+  height: auto;
+  pointer-events: none;
+}

@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@600;800;900&family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=29">
+  <link rel="stylesheet" href="style.css?v=31">
 </head>
 <body>
 
@@ -189,6 +189,7 @@
             <p>دعوة رسمية من HERO لأولمبياد MRC العالمي في هيراكليون، اليونان.</p>
           </li>
           <li class="tl-item tl-missed">
+            <img src="images/cat-missed.webp" alt="" class="tl-cat" width="200" height="372" loading="lazy">
             <span class="tl-date">أبريل 2026</span>
             <h3>لم نتمكّن من السفر</h3>
             <p>أُقيم الأولمبياد العالمي من 3 إلى 6 أبريل. ومن دون تمويل للسفر، بقي مكاننا فارغًا.</p>
@@ -199,6 +200,7 @@
             <p>نستعد لتصفيات MRC ليبيا القادمة لنستعيد مكاننا.</p>
           </li>
           <li class="tl-item tl-next">
+            <img src="images/cat-next.webp" alt="" class="tl-cat" width="220" height="231" loading="lazy">
             <span class="tl-date">القادم</span>
             <h3>الأولمبياد العالمي</h3>
             <p>هذه المرة، وبدعمكم، سنصل. <a href="#support">اعرف كيف تساعدنا</a>.</p>
@@ -261,9 +263,12 @@
             </a>
           </li>
           <li class="member">
-            <img src="images/member-musa.webp" alt="موسى" loading="lazy" width="240" height="240">
-            <h3>موسى</h3>
-            <p>مونتير (محرر فيديو)</p>
+            <a href="#p-musa" class="member-link">
+              <img src="images/member-musa.webp" alt="موسى" loading="lazy" width="240" height="240">
+              <h3>موسى</h3>
+              <p>مونتير (محرر فيديو)</p>
+              <span class="member-more">عرض الملف</span>
+            </a>
           </li>
         </ul>
 
@@ -398,6 +403,29 @@
           <ul class="chips"><li>التصوير</li><li>المونتاج</li><li>أدوات الذكاء الاصطناعي</li><li>تنسيق الفعاليات</li></ul>
         </article>
       </div>
+      <div class="profile" id="p-musa" role="dialog" aria-label="موسى">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-musa.webp" alt="" width="240" height="240">
+            <div>
+              <h3>موسى</h3>
+              <p class="profile-role">مونتير (محرر فيديو)</p>
+              <p class="profile-study">مونتير لدى شركة النخبة</p>
+            </div>
+          </header>
+          <p class="profile-bio">مونتير الفريق وصانع محتوى على يوتيوب وتيك توك.</p>
+          <h4>الخبرات</h4>
+          <ul class="list">
+            <li>مونتير لدى شركة النخبة</li>
+            <li>خبرة 4 سنوات في المونتاج والتصميم على تطبيقات أدوبي</li>
+            <li>صانع محتوى على يوتيوب وتيك توك</li>
+          </ul>
+          <h4>المهارات</h4>
+          <ul class="chips"><li>المونتاج</li><li>التصميم</li><li>تطبيقات أدوبي</li><li>صناعة المحتوى</li></ul>
+        </article>
+      </div>
       </div>
     </section>
 
@@ -502,6 +530,8 @@
             إنستغرام<span dir="ltr">@horizon.robots</span>
           </a>
         </div>
+        <!-- Mascot art by 100HZ (background removed), small in the corner -->
+        <img src="images/cat-rainbow.webp" alt="" class="cat-contact" width="300" height="406" loading="lazy">
       </div>
     </section>
 

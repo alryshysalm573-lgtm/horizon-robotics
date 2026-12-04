@@ -53,7 +53,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=29">
+  <link rel="stylesheet" href="style.css?v=31">
 </head>
 <body>
 
@@ -219,6 +219,7 @@
             <p>Official invitation from HERO to the MRC Global Olympiad in Heraklion, Greece.</p>
           </li>
           <li class="tl-item tl-missed">
+            <img src="images/cat-missed.webp" alt="" class="tl-cat" width="200" height="372" loading="lazy">
             <span class="tl-date">Apr 2026</span>
             <h3>We couldn't go</h3>
             <p>The Global Olympiad took place on 3 to 6 April. Without funding for travel, our seat stayed empty.</p>
@@ -229,6 +230,7 @@
             <p>We are preparing for the next MRC Libya qualifier to earn our place again.</p>
           </li>
           <li class="tl-item tl-next">
+            <img src="images/cat-next.webp" alt="" class="tl-cat" width="220" height="231" loading="lazy">
             <span class="tl-date">Next</span>
             <h3>The Global Olympiad</h3>
             <p>This time, with your support, we get there. <a href="#support">See how you can help</a>.</p>
@@ -318,9 +320,12 @@
             </a>
           </li>
           <li class="member">
-            <img src="images/member-musa.webp" alt="Musa" loading="lazy" width="240" height="240">
-            <h3>Musa</h3>
-            <p>Video Editor</p>
+            <a href="#p-musa" class="member-link">
+              <img src="images/member-musa.webp" alt="Musa" loading="lazy" width="240" height="240">
+              <h3>Musa</h3>
+              <p>Video Editor</p>
+              <span class="member-more">View profile</span>
+            </a>
           </li>
         </ul>
 
@@ -455,6 +460,29 @@
           <ul class="chips"><li>Photography</li><li>Video editing</li><li>AI tools</li><li>Event coordination</li></ul>
         </article>
       </div>
+      <div class="profile" id="p-musa" role="dialog" aria-label="Musa">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <header class="profile-head">
+            <img src="images/member-musa.webp" alt="" width="240" height="240">
+            <div>
+              <h3>Musa</h3>
+              <p class="profile-role">Video Editor</p>
+              <p class="profile-study">Video editor at Al Nokhba Company</p>
+            </div>
+          </header>
+          <p class="profile-bio">The team’s video editor and a content creator on YouTube and TikTok.</p>
+          <h4>Experience</h4>
+          <ul class="list">
+            <li>Video editor, Al Nokhba Company</li>
+            <li>4 years of experience in editing and design on Adobe applications</li>
+            <li>Content creator on YouTube and TikTok</li>
+          </ul>
+          <h4>Skills</h4>
+          <ul class="chips"><li>Video editing</li><li>Design</li><li>Adobe applications</li><li>Content creation</li></ul>
+        </article>
+      </div>
       </div>
     </section>
 
@@ -564,6 +592,8 @@
         </div>
         <p class="placeholder" hidden>[Coming soon: team email]</p>
         <p class="placeholder" hidden>[Coming soon: Facebook and other social links]</p>
+        <!-- Mascot art by 100HZ (background removed), small in the corner -->
+        <img src="images/cat-rainbow.webp" alt="" class="cat-contact" width="300" height="406" loading="lazy">
       </div>
     </section>
 
