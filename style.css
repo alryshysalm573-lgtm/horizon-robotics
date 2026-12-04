@@ -69,11 +69,8 @@ a {
   color: var(--accent);
 }
 
-/* Editorial type: Instrument Serif for headings, Inter for text.
-   Instrument Serif has one weight (400), so headings get their
-   strength from size, not boldness. */
+/* Heading base: size and spacing. The font itself is set further down (Doto, Inter, Arabic fonts). */
 h1, h2, h3, h4 {
-  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
   font-weight: 400;
   line-height: 1.1;
   letter-spacing: -0.01em;
@@ -146,7 +143,6 @@ h3 {
 }
 
 .nav-brand {
-  font-family: "Instrument Serif", Georgia, serif;
   font-weight: 400;
   font-size: 1.5rem;
   color: var(--text);
@@ -192,7 +188,6 @@ h3 {
 }
 
 .nav-links:target a {
-  font-family: "Instrument Serif", Georgia, serif;
   font-size: 2.2rem;
   color: var(--text);
   padding: 4px 20px;
@@ -371,7 +366,6 @@ h3 {
 }
 
 .tagline {
-  font-family: "Instrument Serif", Georgia, serif;
   font-style: italic;
   font-size: 2rem;
   font-weight: 400;
@@ -703,7 +697,6 @@ h3 {
 }
 
 .highlight {
-  font-family: "Instrument Serif", Georgia, serif;
   font-style: italic;
   font-weight: 400;
   color: var(--accent);
@@ -846,7 +839,6 @@ figcaption {
 .avatar-placeholder {
   display: grid;
   place-items: center;
-  font-family: "Instrument Serif", Georgia, serif;
   font-size: 2.2rem;
   color: var(--accent);
   background: var(--card);
@@ -1141,7 +1133,6 @@ figcaption {
 }
 
 .footer-brand {
-  font-family: "Instrument Serif", Georgia, serif;
   font-size: 2rem;
   color: var(--text);
 }
