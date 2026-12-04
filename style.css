@@ -2296,6 +2296,39 @@ h3 {
 .mockup-note { margin: 20px 0 0; font-size: 0.85rem; color: var(--text-muted); }
 
 @media (min-width: 760px) {
-  .mockup-grid { grid-template-columns: 1.6fr 1fr; align-items: start; }
+  .mockup-grid { grid-template-columns: repeat(2, 1fr); align-items: start; }
   .mock-banner { width: 220px; }
+}
+
+/* More mockups: groups, panel on the table cover, narrow stages */
+.mockup-group {
+  margin: 36px 0 14px;
+  text-align: start;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.mockup-group:first-of-type { margin-top: 8px; }
+[dir="rtl"] .mockup-group,
+[dir="rtl"] .mk-side { letter-spacing: 0; text-transform: none; }
+.mock-table { max-width: 420px; }
+.mock-table > img, .mock-cards > img { border-radius: 8px; }
+.mock-cards { max-width: 360px; }
+.mk-panel {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  background: var(--bg-deep);
+  border-radius: 3px;
+}
+.mk-panel .mk { position: relative; transform: none; }
+.mk-panel .mk-logo { width: 34%; }
+.mk-panel .mk-strip { width: 55%; }
+
+@media (min-width: 960px) {
+  .mockup-grid-3 { grid-template-columns: repeat(3, 1fr); }
 }
