@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Horizon Robotics | Benghazi, Libya</title>
-  <meta name="description" content="Horizon Robotics is a student robotics team from Benghazi, Libya. We qualified for the MRC Global Olympiad and are looking for sponsors.">
+  <meta name="description" content="Horizon Robotics is a student robotics team from Benghazi, Libya. First place at MRC Libya in December 2026, our second win. Qualified for the MRC Global Olympiad and looking for travel sponsors.">
   <!-- Site icon (browser tab and phone home screen) -->
-  <link rel="icon" type="image/png" href="images/icon.png">
-  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="icon" type="image/png" href="images/icon-2026.png">
+  <link rel="apple-touch-icon" href="images/icon-2026.png">
   <meta name="theme-color" content="#05070d">
 
   <!-- Link preview card (WhatsApp, Facebook, X, LinkedIn...) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Horizon Robotics">
   <meta property="og:title" content="Horizon Robotics | Benghazi, Libya">
-  <meta property="og:description" content="Student robotics team from Benghazi. Qualified for the MRC Global Olympiad. Help us get there.">
+  <meta property="og:description" content="First place at MRC Libya again, December 2026. A student team from Benghazi, qualified for the MRC Global Olympiad. Help us make the trip.">
   <meta property="og:url" content="https://alryshysalm573-lgtm.github.io/horizon-robotics/">
-  <meta property="og:image" content="https://alryshysalm573-lgtm.github.io/horizon-robotics/images/og-image.jpg?v=2">
+  <meta property="og:image" content="https://alryshysalm573-lgtm.github.io/horizon-robotics/images/og-2026-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Horizon Robotics logo on a starry navy background">
+  <meta property="og:image:alt" content="Horizon Robotics with the cup and medals, beside the logo and the words: First place, again">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Help Google: the main address of this page, and facts about the team.
@@ -34,10 +34,10 @@
     "name": "Horizon Robotics",
     "sport": "Robotics",
     "foundingDate": "2025-11-05",
-    "description": "Student robotics team from Benghazi, Libya. Won the MRC Libya 2025 qualifier and was invited to the MRC Global Olympiad.",
+    "description": "Student robotics team from Benghazi, Libya. Won the MRC Libya qualifiers in 2025 and in December 2026 (season 2026-2027), and qualified for the MRC Global Olympiad.",
     "url": "https://alryshysalm573-lgtm.github.io/horizon-robotics/",
     "logo": "https://alryshysalm573-lgtm.github.io/horizon-robotics/images/logo-official.jpg",
-    "image": "https://alryshysalm573-lgtm.github.io/horizon-robotics/images/og-image.jpg",
+    "image": "https://alryshysalm573-lgtm.github.io/horizon-robotics/images/og-2026-en.jpg",
     "location": {
       "@type": "Place",
       "address": {
@@ -53,224 +53,230 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="style.css?v=48">
+  <link rel="stylesheet" href="robot/table.css?v=5">
+  <link rel="preload" as="image" href="images/raouf-eyes.webp" fetchpriority="high">
+  <!-- keeps the first screen unseen until the logo starts to move (at most 1.2 s, see .wait in style.css) -->
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches && /^(#top)?$/.test(location.hash)) document.documentElement.classList.add("wait")</script>
 </head>
 <body>
 
   <!-- ===== Navigation ===== -->
   <header class="site-header">
     <nav class="nav container">
-      <a href="#top" class="nav-brand">Horizon<span>Robotics</span></a>
-      <!-- Phone menu without JavaScript: the ☰ link goes to #menu, and
+      <a href="#top" class="nav-brand" aria-label="Horizon Robotics">
+        <svg class="nav-sign" viewBox="71 8 520 400" aria-hidden="true"><path d="M190.79 375.27A171.10 84.88 -41.79 1 1 411.06 177.96A217.08 107.56 -41.81 1 0 190.79 375.27ZM451.81 26.67A171.13 85.02 -48.19 1 1 254.64 247.74A217.08 107.63 -48.21 1 0 451.81 26.67ZM257.42 206.50C265.12 207.03 303.63 207.87 306.86 208.67C314.47 210.57 324.30 220.89 325.80 228.68C326.24 231.01 326.19 236.74 326.32 239.47C326.84 251.12 326.99 262.57 327.50 274.16C327.54 273.94 328.12 272.46 328.22 271.66C328.29 271.13 328.39 270.60 328.46 270.07C329.51 262.61 329.24 244.55 329.68 235.48C329.80 233.07 329.77 228.96 330.29 226.76C332.02 219.49 342.26 209.71 349.76 208.39C352.64 207.89 363.74 207.98 367.50 207.87C377.66 207.59 388.45 207.19 398.56 206.50C389.30 205.81 378.80 205.28 369.50 205.06C365.02 204.95 355.69 205.18 351.77 204.58C343.11 203.25 332.16 193.57 330.25 185.28C328.46 177.47 329.67 153.30 328.57 143.63C328.33 141.52 327.87 140.43 327.56 138.50C326.93 150.20 326.85 162.50 326.32 174.50C326.23 176.73 326.19 182.58 325.84 184.36C324.30 192.35 314.53 202.07 306.61 204.13C302.78 205.12 265.63 205.90 257.42 206.50Z"/></svg>
+        <img src="images/wordmark-horizon.svg" alt="" class="nav-word" width="851" height="209">
+      </a>
+      <!-- Phone menu without JavaScript: the menu link goes to #menu, and
            CSS shows the list while it is the page's :target. Tapping any
            menu link goes somewhere else, so the menu closes by itself. -->
-      <a href="#menu" class="nav-burger" aria-label="Open menu">&#9776;</a>
-      <ul class="nav-links" id="menu">
-        <li class="nav-close-item"><a href="#close-menu" class="nav-close" aria-label="Close menu">&#10005;</a></li>
+      <a href="#menu" class="nav-burger" aria-label="Open menu"><span class="ln ic" aria-hidden="true"><i></i></span></a>
+      <ul class="nav-links" id="menu" data-label="Menu">
+        <li class="nav-close-item"><a href="#close-menu" class="nav-close" aria-label="Close menu"><span class="ln ic" aria-hidden="true"><i></i></span></a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#robots">Robot</a></li>
         <li><a href="#journey">Journey</a></li>
-        <li hidden><a href="#robots">Robots</a></li> <!-- hidden until robot photos and details arrive -->
         <li><a href="#team">Team</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="ar.html" class="lang-switch" lang="ar" hreflang="ar">عربي</a></li>
-        <li><a href="#support" class="nav-cta">Support Us</a></li>
+        <li class="lang"><a href="ar.html" lang="ar" hreflang="ar">عربي</a><span lang="en" aria-current="true">English</span></li>
+        <li class="menu-phone"><a href="#support" class="btn btn-give"><span class="btn-t">Support us</span><span class="btn-h"><span class="go" aria-hidden="true"><i></i></span></span></a></li>
+        <li class="rail" role="presentation" aria-hidden="true"><b></b><i></i></li>
       </ul>
+      <span class="rail nav-rail" aria-hidden="true"><b></b><i></i></span>
     </nav>
   </header>
 
   <main id="top">
 
-    <!-- ===== 1. Hero ===== -->
-    <section class="hero">
-      <div class="sky" aria-hidden="true">
-        <div class="stars stars-small"></div>
-        <div class="stars stars-medium"></div>
-        <div class="stars stars-big"></div>
-        <div class="shooting-star"></div>
-      </div>
-      <div class="hero-content container">
-        <!-- Logo in two layers so the star can glow more than the ring -->
-        <div class="hero-logo" role="img" aria-label="Horizon Robotics logo">
-          <img src="images/logo-base.webp?v=2" alt="" class="logo-base" width="648" height="602">
-          <img src="images/logo-star.webp?v=2" alt="" class="logo-star" width="648" height="602">
+    <div class="sky" aria-hidden="true">
+      <div class="stars stars-small"></div>
+      <div class="stars stars-medium"></div>
+      <div class="stars stars-big"></div>
+    </div>
+
+    <!-- ===== 1. The gate: the headline stands inside the logo. hero.js plays the entrance; without it the screen is complete ===== -->
+    <section class="gate">
+      <div class="gate-view">
+        <img src="images/raouf-eyes.webp" alt="The eyes of Raouf, the team's robot, seen through the logo" class="gate-eyes" width="728" height="728" fetchpriority="high">
+        <div class="gate-plate">
+          <div class="sign" role="img" aria-label="Horizon Robotics logo">
+            <span class="sign-ring">
+              <svg class="sign-a" viewBox="71 8 520 400" aria-hidden="true"><path d="M190.79 375.27A171.10 84.88 -41.79 1 1 411.06 177.96A217.08 107.56 -41.81 1 0 190.79 375.27Z"/></svg>
+              <svg class="sign-b" viewBox="71 8 520 400" aria-hidden="true"><path d="M451.81 26.67A171.13 85.02 -48.19 1 1 254.64 247.74A217.08 107.63 -48.21 1 0 451.81 26.67Z"/></svg>
+            </span>
+            <svg class="sign-star" viewBox="71 8 520 400" aria-hidden="true"><path d="M257.42 206.50C265.12 207.03 303.63 207.87 306.86 208.67C314.47 210.57 324.30 220.89 325.80 228.68C326.24 231.01 326.19 236.74 326.32 239.47C326.84 251.12 326.99 262.57 327.50 274.16C327.54 273.94 328.12 272.46 328.22 271.66C328.29 271.13 328.39 270.60 328.46 270.07C329.51 262.61 329.24 244.55 329.68 235.48C329.80 233.07 329.77 228.96 330.29 226.76C332.02 219.49 342.26 209.71 349.76 208.39C352.64 207.89 363.74 207.98 367.50 207.87C377.66 207.59 388.45 207.19 398.56 206.50C389.30 205.81 378.80 205.28 369.50 205.06C365.02 204.95 355.69 205.18 351.77 204.58C343.11 203.25 332.16 193.57 330.25 185.28C328.46 177.47 329.67 153.30 328.57 143.63C328.33 141.52 327.87 140.43 327.56 138.50C326.93 150.20 326.85 162.50 326.32 174.50C326.23 176.73 326.19 182.58 325.84 184.36C324.30 192.35 314.53 202.07 306.61 204.13C302.78 205.12 265.63 205.90 257.42 206.50Z"/></svg>
+          </div>
+          <h1>First place, <br>again</h1>
         </div>
-        <p class="tagline">The horizon keeps moving, so do we.</p>
-        <p class="hero-sub">A student robotics team from Benghazi, Libya. Qualified for the MRC Global Olympiad.</p>
-        <div class="hero-buttons">
-          <a href="#support" class="btn btn-primary">Support Us</a>
-          <a href="#achievements" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="gate-foot">
+        <p class="container">We won the MRC Libya qualifiers on 25 and 26 December 2026 and earned our place at the Global Olympiad in April 2027. We are a student robotics team from Benghazi.</p>
+        <div class="gate-links">
+          <a href="#achievements" class="on"><span>Achievements</span><span class="cup" aria-hidden="true"></span></a>
+          <a href="#robots"><span>Meet Raouf</span><span class="bot" aria-hidden="true"></span></a>
         </div>
       </div>
     </section>
+    <script src="hero.js?v=1"></script>
 
     <!-- ===== 2. Who We Are ===== -->
     <section id="about" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">About</p>
           <h2 class="section-title">Who We Are</h2>
         </header>
         <div class="about-layout">
+        <figure class="about-photo">
+          <img src="images/team-win-2026.webp" srcset="images/team-win-2026-560.webp 560w, images/team-win-2026.webp 834w" sizes="(min-width: 1000px) 640px, 100vw" alt="Group photo of Horizon Robotics and guests with a cup and gold medals" width="834" height="536" loading="lazy">
+          <figcaption>The team with the cup and medals</figcaption>
+        </figure>
         <div class="about-text">
-        <p>We are Horizon, a group of passionate students from Benghazi, combining engineering, programming, and teamwork to build robots that compete in local and international competitions.</p>
-        <p>We are committed to growing our skills in innovation and problem-solving, spreading STEM culture among young people, and inspiring a new generation who believe they can excel in robotics.</p>
-        <p>Through everything we do, we aim to represent Benghazi and Libya with pride.</p>
-        <p class="founded">Founded on 5 November 2025 in Benghazi.</p>
-        <p class="highlight">The horizon keeps moving, so do we.</p>
+          <p class="about-lead">We are ten members from Benghazi who bring engineering, programming and media together to build a robot that competes. The team was founded on 5 November 2025 and has won the MRC Libya qualifiers twice.</p>
+          <p>We want to represent Benghazi and Libya on the world stage, and to bring science and technology (STEM) closer to young people.</p>
+          <div class="about-end">
+            <p class="highlight">The horizon keeps moving, so do we.</p>
+            <img src="images/mascot-orbit.webp?v=4" alt="Horizon's mascot, a neon cat floating in orbit" class="mascot-about" width="420" height="420" loading="lazy">
+          </div>
         </div>
-        <img src="images/mascot-orbit.webp?v=4" alt="Horizon's mascot, a neon cat floating in orbit" class="mascot mascot-about" width="420" height="420" loading="lazy">
         </div>
       </div>
     </section>
 
-    <!-- ===== 3. Achievements ===== -->
-    <section id="achievements" class="section section-alt">
+    <!-- ===== 3. Achievements: a scoreboard, newest win first ===== -->
+    <section id="achievements" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">Competitions</p>
           <h2 class="section-title">Achievements</h2>
         </header>
-
-        <!-- Stats strip: numbers count up when they scroll into view (script.js).
-             Without JavaScript the final numbers simply show. -->
-        <ul class="stats">
-          <li class="stat">
-            <span class="stat-num" data-count="1" data-suffix="st">1st</span>
-            <span class="stat-label">Place, MRC Libya 2025</span>
+        <ol class="wins">
+          <li class="win win-new">
+            <p class="win-year" lang="en" dir="ltr">2026</p>
+            <div class="win-text">
+              <h3>First place, and qualified</h3>
+              <p class="win-meta">MRC Libya qualifiers · 25 and 26 December 2026 · Season <span class="nowrap">2026-2027</span></p>
+              <p>This is our second win. We qualified for the MRC Global Olympiad in April 2027 and are preparing now. The Olympiad brings together more than 4,000 competitors from more than 40 countries.</p>
+            </div>
           </li>
-          <li class="stat">
-            <span class="stat-num" data-count="7">7</span>
-            <span class="stat-label">Team members</span>
-          </li>
-          <li class="stat">
-            <span class="stat-num" data-count="4000" data-suffix="+">4,000+</span>
-            <span class="stat-label">Competitors at the Global Olympiad</span>
-          </li>
-          <li class="stat">
-            <span class="stat-num" data-count="40" data-suffix="+">40+</span>
-            <span class="stat-label">Countries at the Global Olympiad</span>
-          </li>
-        </ul>
-
-        <article class="achievement card">
-          <div class="achievement-text">
-            <!-- Rotating badge: "MRC" stays, the words after it change -->
-            <span class="badge badge-rotate" role="text" aria-label="MRC Libya 2025, 1st place, qualified">
-              <span class="badge-lead" aria-hidden="true">MRC</span>
-              <span class="rot-window" aria-hidden="true">
-                <span class="rot-list">
-                  <span>Libya 2025</span>
-                  <span>1st place</span>
-                  <span>Qualified</span>
-                  <span>Libya 2025</span>
-                </span>
-              </span>
-            </span>
-            <h3>Qualified for the MRC Global Olympiad</h3>
-            <p>We won the Minoan Robotsports Competition (MRC) qualifier in Libya, hosted by Al Nabigha Al Sagheer International School, and received an official invitation from the Hellenic Educational Robotics Organization (HERO) to the MRC Global Olympiad in Heraklion, Crete (April 2026).</p>
-            <p class="story">We couldn't make the trip due to lack of funding. <strong>With your support, we won't miss it again.</strong></p>
-          </div>
-          <div class="achievement-images">
-            <figure>
-              <img src="images/mrc-libya-certificate.webp" alt="MRC Libya certificate and first place medal" loading="lazy" width="600" height="800">
-              <figcaption>MRC Libya certificate and medal</figcaption>
-            </figure>
-            <figure>
-              <img src="images/mrc-invitation-redacted.webp" alt="Official invitation letter to the MRC Global Olympiad 2026 (personal details hidden)" loading="lazy" width="600" height="785">
-              <figcaption>Official invitation to the Global Olympiad</figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <article class="achievement card">
-          <div class="achievement-text">
-            <span class="badge">FTC</span>
-            <h3>Participated in the FIRST Tech Challenge qualifier</h3>
-            <p>We competed in the FTC qualifier, part of the global FIRST robotics program. Our qualification to the global stage was through MRC.</p>
-            <p class="placeholder" hidden>[Coming soon: FTC year, result and photos]</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===== 3b. Our Journey (timeline) ===== -->
-    <section id="journey" class="section">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">The story so far</p>
-          <h2 class="section-title">Our Journey</h2>
-        </header>
-
-        <ol class="timeline">
-          <li class="tl-item tl-done">
-            <span class="tl-date">5 Nov 2025</span>
-            <h3>Team founded</h3>
-            <p>Horizon Robotics was founded in Benghazi.</p>
-          </li>
-          <li class="tl-item tl-done">
-            <span class="tl-date">2025</span>
-            <h3>Won MRC Libya</h3>
-            <p>First place at the Minoan Robotsports Competition qualifier in Libya.</p>
-          </li>
-          <li class="tl-item tl-done">
-            <span class="tl-date">Dec 2025</span>
-            <h3>Invited to Crete</h3>
-            <p>Official invitation from HERO to the MRC Global Olympiad in Heraklion, Greece.</p>
-          </li>
-          <li class="tl-item tl-missed">
-            <img src="images/cat-missed.webp" alt="" class="tl-cat" width="200" height="372" loading="lazy">
-            <span class="tl-date">Apr 2026</span>
-            <h3>We couldn't go</h3>
-            <p>The Global Olympiad took place on 3 to 6 April. Without funding for travel, our seat stayed empty.</p>
-          </li>
-          <li class="tl-item tl-now">
-            <span class="tl-date">2026</span>
-            <h3>Qualifying again</h3>
-            <p>We are preparing for the next MRC Libya qualifier to earn our place again.</p>
-          </li>
-          <li class="tl-item tl-next">
-            <img src="images/cat-next.webp" alt="" class="tl-cat" width="220" height="231" loading="lazy">
-            <span class="tl-date">Next</span>
-            <h3>The Global Olympiad</h3>
-            <p>This time, with your support, we get there. <a href="#support">See how you can help</a>.</p>
+          <li class="win win-old">
+            <p class="win-year" lang="en" dir="ltr">2025</p>
+            <div class="win-text">
+              <h3>First place, and an invitation to Crete</h3>
+              <p class="win-meta">MRC Libya qualifiers · Our first win</p>
+              <p>We won the Libyan qualifier of the Minoan Robotsports Competition (MRC), hosted by Al Nabigha Al Sagheer International School. The Hellenic Educational Robotics Organization (HERO) then officially invited us to the Global Olympiad in Heraklion, Crete, in April 2026. We could not make the trip because of a lack of funding.</p>
+            </div>
+            <div class="achievement-images">
+              <figure>
+                <img src="images/mrc-libya-certificate.webp" alt="MRC Libya certificate and first place medal" loading="lazy" width="600" height="800">
+                <figcaption>MRC Libya certificate and medal</figcaption>
+              </figure>
+              <figure>
+                <img src="images/mrc-invitation-redacted.webp" alt="Official invitation letter to the MRC Global Olympiad 2026 (personal details hidden)" loading="lazy" width="600" height="785">
+                <figcaption>Official invitation to the Global Olympiad</figcaption>
+              </figure>
+            </div>
           </li>
         </ol>
+        <p class="also">We also competed in the FIRST Tech Challenge (FTC) qualifier, part of the global FIRST robotics program.</p>
       </div>
     </section>
 
     <!-- ===== 4. Our Robots ===== -->
-    <!-- Hidden until robot photos and details arrive: remove "hidden" to show it -->
-    <section id="robots" class="section" hidden>
+    <section id="robots" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">Built by the team</p>
-          <h2 class="section-title">Our Robots</h2>
+          <h2 class="section-title">Our Robot</h2>
         </header>
-        <div class="grid grid-2">
-          <article class="card robot">
-            <div class="photo-placeholder">Photo coming soon</div>
-            <span class="badge">MRC</span>
-            <h3 class="placeholder-text">[Robot name]</h3>
-            <p class="placeholder">[Coming soon: what the robot does, in one sentence]</p>
-            <p class="placeholder">[Coming soon: tech used: controller, programming language, sensors, motors]</p>
-          </article>
-          <article class="card robot">
-            <div class="photo-placeholder">Photo coming soon</div>
-            <span class="badge">FTC</span>
-            <h3 class="placeholder-text">[Robot name]</h3>
-            <p class="placeholder">[Coming soon: what the robot does, in one sentence]</p>
-            <p class="placeholder">[Coming soon: tech used: controller, programming language, sensors, motors]</p>
-          </article>
+        <div class="raouf">
+          <div class="raouf-photo">
+            <img src="images/robot-raouf.webp" srcset="images/robot-raouf-600.webp 600w, images/robot-raouf.webp 1000w" sizes="(min-width: 900px) 520px, 92vw" alt="Raouf, the team’s robot: a four-wheeled car with a clear body, wires on top and sensors at the front. Behind it, a team member in a Horizon vest" width="1000" height="1333" loading="lazy">
+            <b class="raouf-pin" style="left:38%;top:31%" aria-hidden="true">1</b>
+            <b class="raouf-pin" style="left:17%;top:52%" aria-hidden="true">2</b>
+            <b class="raouf-pin" style="left:43%;top:81%" aria-hidden="true">3</b>
+            <b class="raouf-pin" style="left:80%;top:73%" aria-hidden="true">4</b>
+          </div>
+          <div class="raouf-text">
+            <h3>Raouf</h3>
+            <p>Raouf is the team’s robot. These are the parts you can see in the photo:</p>
+            <ol><li>Distance sensor at the front</li><li>MG90S servo motor that carries the sensor</li><li>A row of sensors close to the ground</li><li>Four wheels</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3b. Our Journey (timeline) ===== -->
+    <section id="journey" class="section cut cut--table">
+      <div class="container cut__in">
+        <header class="section-head">
+          <h2 class="section-title">Our Journey</h2>
+        </header>
+        <div class="cut__stage">
+          <div class="cut__view" data-marks="[[&quot;Benghazi&quot;, &quot;November 2025&quot;], [&quot;First place&quot;, &quot;Libya 2025&quot;], [&quot;Invited&quot;, &quot;December 2025&quot;], [&quot;Crete&quot;, &quot;April 2026&quot;], [&quot;First place&quot;, &quot;December 2026&quot;]]" data-next="[&quot;Global&quot;, &quot;Olympiad&quot;, &quot;April 2027&quot;]" data-layers="[&quot;Flight tickets&quot;, &quot;Visa fees&quot;, &quot;Travel insurance&quot;, &quot;Stay, transport and meals&quot;]">
+            <img class="cut__still cut__still--open" src="robot/img/table-en-open.webp" alt="Illustration: a black competition table with a white line. A small robot stands on the station marked First place, December 2026. Beyond a gap in the table, an empty chair stands under a lamp" width="1600" height="1000" loading="lazy" decoding="async" draggable="false">
+            <img class="cut__still cut__still--shut" src="robot/img/table-en-shut.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async" draggable="false">
+          </div>
+          <label class="cut__bar"><span class="vh">The robot’s place on the line</span><input type="range" min="0" max="100" step="1" value="0" disabled></label>
+        </div>
+        <div class="cut__tx">
+          <p class="cut__how">This is a competition table, and its line is our journey. Drag the robot along it.</p>
+          <ol class="cut__rooms">
+            <li data-stop>
+              <time>5 November 2025</time>
+              <h3><button type="button" disabled>Team founded</button></h3>
+              <p>Horizon Robotics was founded in Benghazi.</p>
+            </li>
+            <li data-stop>
+              <time>2025</time>
+              <h3><button type="button" disabled>Won MRC Libya</button></h3>
+              <p>First place at the Minoan Robotsports Competition qualifier in Libya.</p>
+            </li>
+            <li data-stop>
+              <time>December 2025</time>
+              <h3><button type="button" disabled>Invited to Crete</button></h3>
+              <p>Official invitation from HERO to the MRC Global Olympiad in Heraklion, Greece.</p>
+            </li>
+            <li data-stop class="is-empty">
+              <img src="images/cat-missed.webp" alt="" class="cut__cat" width="200" height="372" loading="lazy">
+              <time>April 2026</time>
+              <h3><button type="button" disabled>We couldn't go</button></h3>
+              <p>The Global Olympiad took place on 3 to 6 April. Without funding for travel, our seat stayed empty.</p>
+            </li>
+            <li data-stop class="is-win">
+              <time>25 and 26 December 2026</time>
+              <h3><button type="button" disabled>First place, again</button></h3>
+              <p>We won the MRC Libya qualifiers for the <span class="nowrap">2026-2027</span> season and qualified for the Global Olympiad.</p>
+            </li>
+            <li data-ahead class="is-ahead">
+              <time>April 2027</time>
+              <h3><button type="button" disabled>The Global Olympiad</button></h3>
+              <p>This is the next stop, and preparations are under way now.</p>
+            </li>
+          </ol>
+          <div class="tb__piece">
+            <h3>The missing piece</h3>
+            <p>We earned our place twice. What was missing the first time was travel funding. This time, with your support, we get there.</p>
+            <div class="btn-row tb__go">
+              <a class="btn btn-give" href="#support"><span class="btn-t">Support us</span><span class="btn-h"><span class="go" aria-hidden="true"><i></i></span></span></a>
+              <button class="btn btn-ghost" type="button" aria-pressed="false" data-lift="Take it away" disabled><span class="btn-t">Place the piece</span><span class="ln" aria-hidden="true"><b></b><b></b><i></i></span></button>
+            </div>
+          </div>
+          <h3 class="tb__sub">What we still need for the trip</h3>
+          <ol class="cut__rooms">
+            <li data-role><h4><button type="button" disabled>Flight tickets</button></h4></li>
+            <li data-role><h4><button type="button" disabled>Visa fees</button></h4></li>
+            <li data-role><h4><button type="button" disabled>Travel insurance</button></h4></li>
+            <li data-role><h4><button type="button" disabled>Stay, transport and meals</button></h4></li>
+          </ol>
+          <p class="cut__note">The table and the robot are an illustration, not a picture of our robot. <a href="#robots">Meet our real robot, Raouf</a></p>
         </div>
       </div>
     </section>
 
     <!-- ===== 5. Team ===== -->
-    <section id="team" class="section section-alt">
+    <section id="team" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">Seven members</p>
           <h2 class="section-title">Meet the Team</h2>
         </header>
         <ul class="team-grid">
@@ -279,7 +285,7 @@
               <img src="images/member-yousef.webp" alt="Yousef Dakhil" loading="lazy" width="240" height="240">
               <h3>Yousef Dakhil</h3>
               <p>Team Captain</p>
-              <span class="member-more">View profile</span>
+              <span class="member-more">View profile<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -287,7 +293,7 @@
               <img src="images/member-salem.webp" alt="Salem" loading="lazy" width="240" height="240">
               <h3>Salem</h3>
               <p>Vice Captain &amp; Public Affairs Lead</p>
-              <span class="member-more">View profile</span>
+              <span class="member-more">View profile<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -295,7 +301,7 @@
               <img src="images/member-faraj.webp" alt="Faraj" loading="lazy" width="240" height="240">
               <h3>Faraj</h3>
               <p>Programmer</p>
-              <span class="member-more">View profile</span>
+              <span class="member-more">View profile<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -303,7 +309,7 @@
               <img src="images/member-abdulaziz.webp" alt="Abdulaziz" loading="lazy" width="240" height="240">
               <h3>Abdulaziz</h3>
               <p>Build Lead</p>
-              <span class="member-more">View profile</span>
+              <span class="member-more">View profile<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -316,7 +322,7 @@
               <img src="images/member-shahad.webp" alt="Shahad" loading="lazy" width="240" height="240">
               <h3>Shahad</h3>
               <p>Media Lead</p>
-              <span class="member-more">View profile</span>
+              <span class="member-more">View profile<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -324,17 +330,35 @@
               <img src="images/member-musa.webp" alt="Musa" loading="lazy" width="240" height="240">
               <h3>Musa</h3>
               <p>Video Editor</p>
-              <span class="member-more">View profile</span>
+              <span class="member-more">View profile<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
+          </li>
+          <li class="member">
+            <a href="#p-muetaz" class="member-link">
+              <img src="images/member-muetaz.webp" alt="Muetaz" loading="lazy" width="240" height="240">
+              <h3>Muetaz</h3>
+              <p>Media Representative &amp; Public Relations</p>
+              <span class="member-more">View profile<span class="go" aria-hidden="true"><i></i></span></span>
+            </a>
+          </li>
+          <li class="member">
+            <img src="images/member-mohammed.webp" alt="Mohammed" loading="lazy" width="240" height="240">
+            <h3>Mohammed</h3>
+            <p>Photographer</p>
+          </li>
+          <li class="member">
+            <div class="avatar-placeholder avatar-star" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 14 56 44 86 50 56 56 50 86 44 56 14 50 44 44Z"/></svg></div>
+            <h3>Balqis</h3>
+            <p>Team member</p>
           </li>
         </ul>
 
         <!-- Profile pop-ups: each opens when its #p-name is the page's :target (no JavaScript).
-             The ✕ and the dark backdrop link to #team-close, which does not exist, so the page stays put. -->
+             The close button and the dark backdrop link to #team-close, which does not exist, so the page stays put. -->
       <div class="profile" id="p-yousef" role="dialog" aria-label="Yousef Dakhil">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="Close profile"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-yousef.webp" alt="" width="240" height="240">
             <div>
@@ -361,7 +385,7 @@
       <div class="profile" id="p-salem" role="dialog" aria-label="Salem">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="Close profile"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-salem.webp" alt="" width="240" height="240">
             <div>
@@ -390,7 +414,7 @@
       <div class="profile" id="p-faraj" role="dialog" aria-label="Faraj">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="Close profile"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-faraj.webp" alt="" width="240" height="240">
             <div>
@@ -415,7 +439,7 @@
       <div class="profile" id="p-abdulaziz" role="dialog" aria-label="Abdulaziz">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="Close profile"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-abdulaziz.webp" alt="" width="240" height="240">
             <div>
@@ -439,7 +463,7 @@
       <div class="profile" id="p-shahad" role="dialog" aria-label="Shahad">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="Close profile"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-shahad.webp" alt="" width="240" height="240">
             <div>
@@ -463,7 +487,7 @@
       <div class="profile" id="p-musa" role="dialog" aria-label="Musa">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="Close profile">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="Close profile"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-musa.webp" alt="" width="240" height="240">
             <div>
@@ -483,45 +507,48 @@
           <ul class="chips"><li>Video editing</li><li>Design</li><li>Adobe applications</li><li>Content creation</li></ul>
         </article>
       </div>
+      <div class="profile" id="p-muetaz" role="dialog" aria-label="Muetaz">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="Close profile"><span class="ln ic" aria-hidden="true"><i></i></span></a>
+          <header class="profile-head">
+            <img src="images/member-muetaz.webp" alt="" width="240" height="240">
+            <div>
+              <h3>Muetaz</h3>
+              <p class="profile-role">Media Representative &amp; Public Relations</p>
+              <p class="profile-study">Political science student, Al Afdal International University</p>
+            </div>
+          </header>
+          <p class="profile-bio">Youth worker, trainer, independent journalist and content creator. He volunteers in community, environmental and relief work.</p>
+          <h4>Experience</h4>
+          <ul class="list">
+            <li>Membership affairs officer, Libyan Youth Hostels Association, Benghazi (since February 2021)</li>
+            <li>Outstanding Young Person Award 2023, Ministry of Youth</li>
+            <li>TOT and TOMT trainer certificates</li>
+            <li>Leader and organizer at the “Tumouh” youth camps since 2022, and a trainer there in 2026</li>
+            <li>One of 50 young people at the Local Conference of Youth on Climate, LCOY Libya 2025</li>
+            <li>Relief volunteer in Derna after the flood, for about a month</li>
+            <li>Public relations officer, Benghazi Volunteer Work Organization</li>
+            <li>Cultural exchange programme in Germany</li>
+          </ul>
+          <h4>Skills</h4>
+          <ul class="chips"><li>Training</li><li>Public speaking</li><li>Event organization</li><li>Journalism</li><li>Content creation</li><li>Arabic and English (B2)</li></ul>
+        </article>
+      </div>
       </div>
     </section>
 
-    <!-- ===== 6. Support Us ===== -->
-    <section id="support" class="section support">
+    <!-- ===== 6. Support Us: the ask, then what a sponsor gets ===== -->
+    <section id="support" class="section">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">Sponsorship</p>
-          <h2 class="section-title">Support Us</h2>
-        </header>
-        <p class="lead">Help us qualify again at MRC Libya 2026 and finally reach the Global Olympiad.</p>
-
-        <div class="grid">
-          <article class="card">
-            <span class="badge">MRC</span>
-            <h3>Minoan Robotsports Competition</h3>
-            <ol class="phases">
-              <li class="phase">
-                <h4>Phase 1 &middot; Qualifiers</h4>
-                <p>Robot parts: <strong>1,000 LYD</strong></p>
-              </li>
-              <li class="phase phase-next">
-                <h4>Phase 2 &middot; If we qualify</h4>
-                <ul class="list">
-                  <li>Flight tickets</li>
-                  <li>Visa fees</li>
-                  <li>Travel insurance</li>
-                  <li>Accommodation</li>
-                  <li>Local transport</li>
-                  <li>Meals</li>
-                </ul>
-                <p class="note">The team covers every trip cost itself, so every bit of support counts.</p>
-              </li>
-            </ol>
-          </article>
-        </div>
-
-        <div class="grid grid-2 support-extra">
-          <article class="card">
+        <div class="ask">
+          <div class="ask-main">
+            <h2 class="section-title">Support Us</h2>
+            <p class="ask-lead">We earned our place at the Global Olympiad, April 2027. The trip is not funded yet, from tickets, visas and insurance to accommodation, local transport and meals. Every bit of support counts.</p>
+            <a href="https://wa.me/218922534519?text=Hello%20Salem%2C%20I%20would%20like%20to%20know%20how%20I%20can%20support%20Horizon%20Robotics." class="btn btn-give btn-dark" data-done="WhatsApp is open" target="_blank" rel="noopener"><span class="btn-t">Message Salem on WhatsApp</span><span class="btn-h"><span class="go out" aria-hidden="true"><i></i></span></span></a>
+            <p class="ask-who">Salem, Vice Captain and Public Affairs Lead</p>
+          </div>
+          <div class="ask-get">
             <h3>What sponsors get</h3>
             <ul class="list">
               <li>Your logo on our team uniform, robot and competition materials</li>
@@ -529,32 +556,52 @@
               <li>An official certificate of appreciation</li>
               <li>A real contribution to Libyan youth in science and technology</li>
             </ul>
-          </article>
-          <article class="card">
-            <h3>Ways to support</h3>
-            <ul class="list">
-              <li>Financial support</li>
-              <li>In-kind support: equipment, parts and tools</li>
-              <li>Logistic or administrative support</li>
-              <li>Sponsoring a single budget item</li>
-            </ul>
-          </article>
+            <a href="#logo-places" class="ask-link">Where does your logo go?<span class="go" aria-hidden="true"><i></i></span></a>
+          </div>
         </div>
 
-        <!-- Where a sponsor's logo goes (flat mockups). Mascot art by 100HZ.
-             The vest sketch is a drawing; the logos sit on top of it with CSS. -->
-        <div class="mockup">
-          <p class="eyebrow">Where your logo goes</p>
-          <h3>See your logo on our team gear</h3>
-          <p class="mockup-group">Clothing</p>
-          <div class="mockup-grid">
+        <div class="ways">
+          <h3>Ways to support</h3>
+        <ul>
+          <li>Financial support</li>
+          <li>In-kind support: equipment, parts and tools</li>
+          <li>Logistic or administrative support</li>
+          <li>Sponsoring a single budget item</li>
+        </ul>
+        </div>
+
+        <!-- Supporters: a slow loop of the two logos, in white on the night background -->
+        <div class="supporters">
+          <h3>Our supporters</h3>
+          <p>Thank you to our two supporters, who covered the robot parts, the promotional materials, the participation fees and other expenses.</p>
+          <div class="sp-loop" data-pause="Pause motion" data-play="Play motion"><div class="sp-track">
+            <ul>
+              <li><img src="images/supporter-international-group.webp" alt="International Group for Industrial &amp; Electrical Solutions" class="sp-ig" width="720" height="377"></li>
+              <li><img src="images/supporter-hd.svg" alt="HD للدعاية والإعلان" lang="ar" class="sp-hd" width="800" height="338"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-international-group.webp" alt="" class="sp-ig" width="720" height="377"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-hd.svg" alt="" class="sp-hd" width="800" height="338"></li>
+            </ul>
+            <ul aria-hidden="true">
+              <li><img src="images/supporter-international-group.webp" alt="" class="sp-ig" width="720" height="377"></li>
+              <li><img src="images/supporter-hd.svg" alt="" class="sp-hd" width="800" height="338"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-international-group.webp" alt="" class="sp-ig" width="720" height="377"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-hd.svg" alt="" class="sp-hd" width="800" height="338"></li>
+            </ul>
+          </div></div>
+        </div>
+
+        <!-- Where a sponsor's logo goes (flat mockups). Mascot art by 100HZ. -->
+        <div class="mockup" id="logo-places">
+          <h3>Where your logo goes</h3>
+          <p class="mockup-note">These are examples. The final design is agreed with each sponsor. The dashed spaces are for sponsors.</p>
+          <div class="gallery" data-prev="Previous example" data-next="Next example"><div class="gallery-row" role="region" aria-label="Examples of logo places" tabindex="0">
             <figure class="mock">
               <div class="mock-stage mock-vest">
                 <img src="images/vest-sketch.webp" alt="Sketch of the team vest, front and back" width="900" height="575" loading="lazy">
                 <span class="mk mk-mascot" style="left:35%;top:45%;width:10%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
-                <span class="mk mk-slot" style="left:12.4%;top:45%;width:10%"><i>Your logo</i><b class="mk-n">4</b></span>
-                <span class="mk mk-logo" style="left:77%;top:30%;width:23%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:77%;top:55%;width:20%"><i>Your logo</i><b class="mk-n">2</b></span>
+                <span class="mk mk-slot" style="left:12.4%;top:45%;width:10%"><b class="mk-n">4</b></span>
+                <span class="mk mk-logo" style="left:77%;top:30%;width:23%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:77%;top:55%;width:20%"><b class="mk-n">2</b></span>
                 <span class="mk-side mk-side-front">Front</span>
                 <span class="mk-side mk-side-back">Back</span>
               </div>
@@ -568,74 +615,11 @@
                 </ol>
               </figcaption>
             </figure>
-
-            <figure class="mock">
-              <div class="mock-stage mock-vest">
-                <img src="images/polo-sketch.webp" alt="Sketch of the team polo shirt, front and back" width="900" height="444" loading="lazy">
-                <span class="mk mk-mascot" style="left:35%;top:45.6%;width:9.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
-                <span class="mk mk-slot" style="left:17.5%;top:45.6%;width:9.5%"><i>Your logo</i><b class="mk-n">4</b></span>
-                <span class="mk mk-logo" style="left:74.2%;top:50.7%;width:19%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:74.2%;top:74.3%;width:17%"><i>Your logo</i><b class="mk-n">2</b></span>
-                <span class="mk-side" style="left:26%">Front</span>
-                <span class="mk-side" style="left:74%">Back</span>
-              </div>
-              <figcaption>
-                <h4>Polo shirt</h4>
-                <ol>
-                  <li>Horizon logo, centre of the back</li>
-                  <li>Main sponsor, under our logo on the back</li>
-                  <li>Our mascot, on the chest</li>
-                  <li>Sponsor, on the other side of the chest</li>
-                </ol>
-              </figcaption>
-            </figure>
-
-            <figure class="mock">
-              <div class="mock-stage mock-vest">
-                <img src="images/hoodie-sketch.webp" alt="Sketch of the team hoodie, front and back" width="800" height="470" loading="lazy">
-                <span class="mk mk-mascot" style="left:31.5%;top:46%;width:8.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
-                <span class="mk mk-slot" style="left:19.5%;top:46%;width:8.5%"><i>Your logo</i><b class="mk-n">4</b></span>
-                <span class="mk mk-logo" style="left:74.4%;top:44%;width:16%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:74.4%;top:64.8%;width:14%"><i>Your logo</i><b class="mk-n">2</b></span>
-                <span class="mk-side" style="left:25.5%">Front</span>
-                <span class="mk-side" style="left:74.4%">Back</span>
-              </div>
-              <figcaption>
-                <h4>Hoodie</h4>
-                <ol>
-                  <li>Horizon logo, centre of the back</li>
-                  <li>Main sponsor, under our logo on the back</li>
-                  <li>Our mascot, on the chest</li>
-                  <li>Sponsor, on the other side of the chest</li>
-                </ol>
-              </figcaption>
-            </figure>
-
-            <figure class="mock">
-              <div class="mock-stage mock-vest">
-                <img src="images/cap-sketch.webp" alt="Sketch of the team cap from the side, front and back" width="800" height="523" loading="lazy">
-                <span class="mk mk-logo" style="left:30.4%;top:60%;width:12.5%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot" style="left:31.7%;top:17.9%;width:7.5%"><i>Your logo</i><b class="mk-n">2</b></span>
-                <span class="mk mk-mascot" style="left:67.5%;top:56%;width:7.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
-              </div>
-              <figcaption>
-                <h4>Cap</h4>
-                <ol>
-                  <li>Horizon logo, on the front</li>
-                  <li>Sponsor, on the side</li>
-                  <li>Our mascot, on the back above the strap</li>
-                </ol>
-              </figcaption>
-            </figure>
-          </div>
-
-          <p class="mockup-group">At the competition and in print</p>
-          <div class="mockup-grid mockup-grid-3">
             <figure class="mock">
               <div class="mock-stage mock-banner">
                 <img src="images/banner-stand.webp" alt="Roll-up banner stand" width="235" height="505" loading="lazy">
                 <div class="banner-art">
-                  <span class="mk mk-logo"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
+                  <span class="mk mk-logo"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
                   <span class="mk mk-mascot"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">2</b></span>
                   <span class="mk mk-slot banner-main"><i>Your logo</i><b class="mk-n">3</b></span>
                   <span class="mk banner-small"><span class="mk-slot"></span><span class="mk-slot"></span><span class="mk-slot"></span><b class="mk-n">4</b></span>
@@ -651,13 +635,68 @@
                 </ol>
               </figcaption>
             </figure>
-
+            <figure class="mock">
+              <div class="mock-stage mock-vest">
+                <img src="images/polo-sketch.webp" alt="Sketch of the team polo shirt, front and back" width="900" height="444" loading="lazy">
+                <span class="mk mk-mascot" style="left:35%;top:45.6%;width:9.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
+                <span class="mk mk-slot" style="left:17.5%;top:45.6%;width:9.5%"><b class="mk-n">4</b></span>
+                <span class="mk mk-logo" style="left:74.2%;top:50.7%;width:19%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:74.2%;top:74.3%;width:17%"><b class="mk-n">2</b></span>
+                <span class="mk-side" style="left:26%">Front</span>
+                <span class="mk-side" style="left:74%">Back</span>
+              </div>
+              <figcaption>
+                <h4>Polo shirt</h4>
+                <ol>
+                  <li>Horizon logo, centre of the back</li>
+                  <li>Main sponsor, under our logo on the back</li>
+                  <li>Our mascot, on the chest</li>
+                  <li>Sponsor, on the other side of the chest</li>
+                </ol>
+              </figcaption>
+            </figure>
+            <figure class="mock">
+              <div class="mock-stage mock-vest">
+                <img src="images/hoodie-sketch.webp" alt="Sketch of the team hoodie, front and back" width="800" height="470" loading="lazy">
+                <span class="mk mk-mascot" style="left:31.5%;top:46%;width:8.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
+                <span class="mk mk-slot" style="left:19.5%;top:46%;width:8.5%"><b class="mk-n">4</b></span>
+                <span class="mk mk-logo" style="left:74.4%;top:44%;width:16%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:74.4%;top:64.8%;width:14%"><b class="mk-n">2</b></span>
+                <span class="mk-side" style="left:25.5%">Front</span>
+                <span class="mk-side" style="left:74.4%">Back</span>
+              </div>
+              <figcaption>
+                <h4>Hoodie</h4>
+                <ol>
+                  <li>Horizon logo, centre of the back</li>
+                  <li>Main sponsor, under our logo on the back</li>
+                  <li>Our mascot, on the chest</li>
+                  <li>Sponsor, on the other side of the chest</li>
+                </ol>
+              </figcaption>
+            </figure>
+            <figure class="mock">
+              <div class="mock-stage mock-vest">
+                <img src="images/cap-sketch.webp" alt="Sketch of the team cap from the side, front and back" width="800" height="523" loading="lazy">
+                <span class="mk mk-logo" style="left:30.4%;top:60%;width:12.5%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot" style="left:31.7%;top:17.9%;width:7.5%"><b class="mk-n">2</b></span>
+                <span class="mk mk-mascot" style="left:67.5%;top:56%;width:7.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
+              </div>
+              <figcaption>
+                <h4>Cap</h4>
+                <ol>
+                  <li>Horizon logo, on the front</li>
+                  <li>Sponsor, on the side</li>
+                  <li>Our mascot, on the back above the strap</li>
+                </ol>
+              </figcaption>
+            </figure>
             <figure class="mock">
               <div class="mock-stage mock-table">
                 <img src="images/table-cover.webp" alt="Dark table cover on a pit table" width="640" height="359" loading="lazy">
-                <span class="mk mk-slot" style="left:27%;top:61%;width:13%"><i>Your logo</i><b class="mk-n">2</b></span>
-                <span class="mk mk-logo" style="left:50%;top:60%;width:22%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot" style="left:73%;top:61%;width:13%"><i>Your logo</i><b class="mk-n">2</b></span>
+                <span class="mk mk-slot" style="left:27%;top:61%;width:13%"><b class="mk-n">2</b></span>
+                <span class="mk mk-logo" style="left:50%;top:60%;width:22%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot" style="left:73%;top:61%;width:13%"><b class="mk-n">2</b></span>
               </div>
               <figcaption>
                 <h4>Pit table cover</h4>
@@ -667,12 +706,11 @@
                 </ol>
               </figcaption>
             </figure>
-
             <figure class="mock">
               <div class="mock-stage mock-cards">
                 <img src="images/business-cards.webp" alt="Black business cards" width="360" height="240" loading="lazy">
-                <span class="mk mk-logo" style="left:63.6%;top:58%;width:19%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:76%;top:76%;width:13%"><i></i><b class="mk-n">2</b></span>
+                <span class="mk mk-logo" style="left:63.6%;top:58%;width:19%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:76%;top:76%;width:13%"><b class="mk-n">2</b></span>
               </div>
               <figcaption>
                 <h4>Business card</h4>
@@ -682,63 +720,24 @@
                 </ol>
               </figcaption>
             </figure>
-          </div>
-          <p class="mockup-note">These are examples only. The final design is agreed with each sponsor.</p>
-        </div>
-
-        <!-- "Your logo here" strip (idea from React Bits "Logo Loop").
-             The list is written twice so the loop has no gap.
-             When sponsors join, replace the slots with their logos. -->
-        <div class="logo-loop" aria-label="Space for sponsor logos">
-          <p class="eyebrow logo-loop-title">Our future sponsors</p>
-          <div class="logo-track">
-            <ul class="logo-row">
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-            </ul>
-            <ul class="logo-row" aria-hidden="true">
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-              <li class="logo-slot">Your logo here</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="sponsor-cta">
-          <img src="images/mascot-star.webp?v=4" alt="" class="mascot mascot-cta" width="300" height="300" loading="lazy">
-          <a href="#contact" class="btn btn-primary">Become a Sponsor</a>
+          </div></div>
         </div>
       </div>
     </section>
 
     <!-- ===== 7. Contact ===== -->
-    <section id="contact" class="section section-alt">
-      <div class="container narrow center">
-        <header class="section-head">
-          <p class="eyebrow">Get in touch</p>
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div>
           <h2 class="section-title">Contact Us</h2>
-        </header>
-        <p>Want to sponsor us or learn more? Message us on WhatsApp, or follow our journey on Instagram.</p>
-        <div class="contact-buttons">
-          <a href="https://wa.me/218926659462" class="btn btn-whatsapp" target="_blank" rel="noopener">
-            WhatsApp: Team<span>0926659462</span>
-          </a>
-          <a href="https://wa.me/218922534519" class="btn btn-whatsapp" target="_blank" rel="noopener">
-            WhatsApp: Salem, Public Affairs<span>0922534519</span>
-          </a>
-          <a href="https://www.instagram.com/horizon.robots/" class="btn btn-ghost btn-social" target="_blank" rel="noopener">
-            Instagram<span>@horizon.robots</span>
-          </a>
+          <p>For sponsorship and partnerships, message Salem directly. For anything else, message the team.</p>
+          <img src="images/mascot-star.webp?v=4" alt="" class="mascot-cta" width="300" height="300" loading="lazy">
         </div>
-        <p class="placeholder" hidden>[Coming soon: team email]</p>
-        <p class="placeholder" hidden>[Coming soon: Facebook and other social links]</p>
-        <!-- Mascot art by 100HZ (background removed), small in the corner -->
-        <img src="images/cat-rainbow.webp" alt="" class="cat-contact" width="300" height="406" loading="lazy">
+        <ul class="contact-list">
+          <li><a href="https://wa.me/218922534519?text=Hello%20Salem%2C%20I%20would%20like%20to%20know%20how%20I%20can%20support%20Horizon%20Robotics." target="_blank" rel="noopener"><strong>Salem on WhatsApp</strong><span>Sponsorship and partnerships</span><bdi dir="ltr">0922534519</bdi><span class="app wa" aria-hidden="true"></span></a></li>
+          <li><a href="https://wa.me/218926659462" target="_blank" rel="noopener"><strong>Team on WhatsApp</strong><span>General questions</span><bdi dir="ltr">0926659462</bdi><span class="app wa" aria-hidden="true"></span></a></li>
+          <li><a href="https://www.instagram.com/horizon.robots/" target="_blank" rel="noopener"><strong>Instagram</strong><span>Follow our journey</span><bdi dir="ltr">@horizon.robots</bdi><span class="app ig" aria-hidden="true"></span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -753,7 +752,7 @@
     </div>
   </footer>
 
-  <!-- Scroll reveal (small JavaScript, see script.js) -->
-  <script src="script.js?v=2" defer></script>
+  <script type="module" src="robot/robot.js?v=3"></script>
+  <script src="script.js?v=7" defer></script>
 </body>
 </html>

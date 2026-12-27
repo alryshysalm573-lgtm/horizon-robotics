@@ -1,0 +1,132 @@
+/* =========================================
+   Our Journey: the competition table (3D scene in robot/)
+   The scene is drawn by robot/robot.js. Without JavaScript, or without
+   a graphics card, a still picture and the full text show instead.
+   Everything here is scoped to .cut--table.
+   ========================================= */
+.cut--table {
+  --ground: var(--bg-deep);   /* the scene melts into this colour */
+  --mark: #c084fc;            /* dashed lines and boxes */
+  --win: #67e8f9;             /* the second win */
+  --line: rgba(255, 255, 255, 0.14);
+  --view: clamp(260px, 44svh, 420px);
+  --under: 65px;              /* height of the sticky top bar */
+  background: linear-gradient(transparent, var(--ground) 120px, var(--ground) calc(100% - 120px), transparent);
+}
+.cut--table .cut__in { position: relative; display: grid; }
+.cut--table .section-head { margin-bottom: 16px; }
+.cut--table ol { list-style: none; margin: 0; padding: 0; }
+.cut--table p { margin: 0; color: var(--text-muted); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ----- The scene ----- */
+.cut__stage { position: relative; min-width: 0; }
+.cut__view { position: relative; overflow: clip; touch-action: pan-y; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+.cut__view canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.28s; }
+.cut__view.gl canvas { opacity: 1; }
+/* the still picture is as tall as the scene; its sides are cropped */
+.cut__still { position: absolute; inset: 0 -30%; width: 160%; height: 100%; max-width: none; object-fit: contain; pointer-events: none; transition: opacity 0.28s; }
+.cut__view.gl .cut__still { opacity: 0; }
+.js .cut:not(.flat) .cut__still--open,
+.cut.flat .cut__still--shut,
+html:not(.js) .cut__still--shut { display: none; }
+/* edges fade into the page */
+.cut__view::after {
+  --in: var(--ground), transparent var(--side, 0px), transparent calc(100% - var(--side, 0px)), var(--ground);
+  content: ""; position: absolute; inset: 0 0 -1px; z-index: 1; pointer-events: none;
+  background: linear-gradient(to right, var(--in)), linear-gradient(transparent 92%, var(--ground));
+}
+.cut.on .cut__view { cursor: grab; }
+.cut.on.grab .cut__view { cursor: grabbing; }
+
+/* ----- The handle under the scene ----- */
+.cut__bar { display: block; padding-inline: 4px; }
+html:not(.js) .cut__bar, .cut.flat .cut__bar { display: none; }
+.cut__bar input {
+  --k: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2305070d' stroke-width='2.6'%3E%3Cpath d='m8 6-6 6 6 6m8-12 6 6-6 6'/%3E%3C/svg%3E");
+  -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 48px; margin: 0; cursor: ew-resize; touch-action: pan-y; -webkit-tap-highlight-color: transparent;
+  background: repeating-linear-gradient(to right, var(--mark) 0 30px, transparent 30px 36px, var(--mark) 36px 41px, transparent 41px 47px) 50% / 100% 2px no-repeat;
+}
+.cut__bar input::-webkit-slider-thumb { -webkit-appearance: none; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--k) center / 20px no-repeat var(--win); }
+.cut__bar input::-moz-range-thumb { width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--k) center / 20px no-repeat var(--win); }
+.cut--table :focus-visible { outline: 3px solid var(--win); outline-offset: 3px; }
+
+/* ----- The stations, beside the scene ----- */
+.cut__rooms li { --box: 14px; position: relative; padding-block: 12px; padding-inline-start: 34px; border-top: 1px solid var(--line); }
+.cut__rooms li::before { content: ""; position: absolute; inset-inline-start: 1px; top: 19px; width: var(--box); height: var(--box); border: 2px solid var(--mark); border-radius: 3px; }
+.cut__rooms .is-open::before,
+.cut.flat .cut__rooms li::before,
+html:not(.js) .cut__rooms li::before { background: repeating-linear-gradient(135deg, var(--mark) 0 2px, #2c1a66 2px 4px); }
+.cut__rooms .is-lit::before { background: var(--mark); box-shadow: 0 0 10px rgba(192, 132, 252, 0.6); }
+.cut__rooms .is-win::before { border-color: var(--win); }
+.cut__rooms .is-win.is-open::before,
+.cut.flat .cut__rooms .is-win::before,
+html:not(.js) .cut__rooms .is-win::before { background: var(--win); box-shadow: 0 0 12px rgba(103, 232, 249, 0.7); }
+/* the next stop: still ahead, so its box is dashed until it is read */
+.cut__rooms .is-ahead::before { border-style: dashed; border-color: var(--win); background: var(--ground) !important; box-shadow: none !important; }
+.cut__rooms .is-ahead.is-lit::before { outline: 2px solid var(--win); outline-offset: 3px; }
+/* the trip that did not happen: its box stays empty */
+.cut__rooms .is-empty::before { border-style: dashed; border-color: #ff8ad8; background: var(--ground) !important; box-shadow: none !important; }
+.cut__rooms .is-empty.is-lit::before { outline: 2px solid #ff8ad8; outline-offset: 3px; }
+.cut__rooms .is-empty { padding-inline-end: 64px; }
+.cut__rooms time { display: block; font-size: 0.875rem; line-height: 1.6; color: var(--text-muted); }
+.cut__rooms h3,
+.cut__rooms h4 {
+  margin: 0; width: auto; font-size: 1.1rem; line-height: 1.5;
+}
+.cut__rooms .is-win h3 { color: var(--win); }
+.cut__rooms button { display: inline; padding: 0; font: inherit; text-align: start; color: inherit; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.cut__rooms button:disabled { cursor: auto; }
+.cut__rooms button:not(:disabled)::after { content: ""; position: absolute; inset: 0; } /* the whole row can be tapped */
+.cut__rooms button:focus-visible { outline: 0; }
+.cut__rooms li:has(button:focus-visible) { outline: 3px solid var(--win); outline-offset: -3px; }
+.cut__rooms p { font-size: 0.95rem; line-height: 1.6; max-width: 34em; }
+.cut--table .cut__how { max-width: 30em; margin-bottom: 14px; }
+.cut--table .cut__note { margin-top: 16px; font-size: 0.875rem; }
+.cut__cat { position: absolute; top: 12px; inset-inline-end: 0; width: 44px; height: auto; pointer-events: none; }
+
+/* the station the robot is at */
+.cut__rooms [data-stop].is-lit::before { background: var(--win); border-color: var(--win); box-shadow: 0 0 0 4px rgba(103, 232, 249, 0.22); }
+.cut__rooms button { transition: opacity 0.2s; }
+.cut__rooms button:is(:active, .is-down) { opacity: 0.7; }
+
+/* the line from a layer's name to the layer itself */
+.leader { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; overflow: visible; pointer-events: none; opacity: 0; transition: opacity 0.28s; }
+.leader.is-on { opacity: 1; }
+.leader path { fill: none; stroke: var(--mark); stroke-width: 1.5; }
+.leader circle { fill: var(--mark); }
+
+/* ----- The missing piece: dashed like the gap, solid once placed ----- */
+.tb__piece {
+  --e: repeating-linear-gradient(to right, var(--mark) 0 30px, transparent 30px 36px, var(--mark) 36px 41px, transparent 41px 47px);
+  --f: repeating-linear-gradient(var(--mark) 0 30px, transparent 30px 36px, var(--mark) 36px 41px, transparent 41px 47px);
+  position: relative; margin-top: 28px; padding: 20px;
+  background: var(--e) 0 0 / 100% 2px, var(--e) 0 100% / 100% 2px, var(--f) 0 0 / 2px 100%, var(--f) 100% 0 / 2px 100%;
+  background-repeat: no-repeat;
+}
+.tb__piece.is-placed { background: none; box-shadow: inset 0 0 0 2px var(--win); }
+.tb__piece h3 { margin-bottom: 8px; font-size: 1.5rem; }
+.tb__go { margin-top: 18px; }
+.tb__go button[aria-pressed="true"] { color: var(--win); box-shadow: inset 0 0 0 1px var(--win); }
+.tb__go button[aria-pressed="true"]:not(:disabled) .ln { --p: 50%; --g1: 100%; --g2: 100%; --a: var(--ok-a); --b: var(--ok-b); }
+.cut--table .tb__sub { margin: 32px 0 10px; }
+/* no scene: nothing to drag or place */
+html:not(.js) .cut__how, .cut.flat .cut__how,
+html:not(.js) .tb__go button, .cut.flat .tb__go button { display: none; }
+
+@media (max-width: 899px) {
+  /* the scene stays at the top and the rows pass under it */
+  .cut__stage { position: sticky; z-index: 3; top: var(--under); margin: 0 -16px; padding-inline: 16px; background: var(--ground); }
+  .cut__view { height: var(--view); margin-inline: -16px; }
+  .cut--table .cut__how { display: none; }
+  .cut__rooms li:first-child { border-top-color: transparent; }
+  .cut__rooms li, .tb__piece { scroll-margin-top: calc(var(--view) + 50px); } /* html already adds the top bar */
+}
+@media (min-width: 900px) {
+  .cut--table .cut__in { grid-template-columns: 5fr 7fr; grid-template-rows: auto 1fr; column-gap: 72px; align-items: start; }
+  .cut--table .section-head { grid-area: 1 / 1; }
+  .cut__tx { grid-area: 2 / 1; }
+  .cut__stage { grid-area: 1 / 2 / 3 / 3; position: sticky; top: calc(var(--under) + 16px); }
+  .cut__view { --side: 64px; height: clamp(420px, calc(100svh - var(--under) - 100px), 780px); }
+}
+@media (min-width: 900px) and (max-width: 1199px) { .cut--table .cut__in { column-gap: 40px; } }

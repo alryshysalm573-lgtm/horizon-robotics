@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Horizon Robotics | فريق روبوتات من بنغازي، ليبيا</title>
-  <meta name="description" content="Horizon Robotics فريق روبوتات طلابي من بنغازي، ليبيا. تأهّلنا لأولمبياد MRC العالمي ونبحث عن رعاة.">
+  <meta name="description" content="Horizon Robotics فريق روبوتات طلابي من بنغازي، ليبيا. المركز الأول في تصفيات MRC ليبيا في ديسمبر 2026، وهو فوزنا الثاني. تأهّلنا لأولمبياد MRC العالمي ونبحث عن رعاة للسفر.">
   <!-- Site icon (browser tab and phone home screen) -->
-  <link rel="icon" type="image/png" href="images/icon.png">
-  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="icon" type="image/png" href="images/icon-2026.png">
+  <link rel="apple-touch-icon" href="images/icon-2026.png">
   <meta name="theme-color" content="#05070d">
 
   <!-- Link preview card (WhatsApp, Facebook, X, LinkedIn...) -->
@@ -15,12 +15,12 @@
   <meta property="og:locale" content="ar_LY">
   <meta property="og:site_name" content="Horizon Robotics">
   <meta property="og:title" content="Horizon Robotics | بنغازي، ليبيا">
-  <meta property="og:description" content="فريق روبوتات طلابي من بنغازي. تأهّلنا لأولمبياد MRC العالمي. ساعدونا نوصل.">
+  <meta property="og:description" content="المركز الأول من جديد في MRC ليبيا، ديسمبر 2026. فريق طلابي من بنغازي تأهّل لأولمبياد MRC العالمي. ساعدونا على السفر.">
   <meta property="og:url" content="https://alryshysalm573-lgtm.github.io/horizon-robotics/ar.html">
-  <meta property="og:image" content="https://alryshysalm573-lgtm.github.io/horizon-robotics/images/og-image.jpg?v=2">
+  <meta property="og:image" content="https://alryshysalm573-lgtm.github.io/horizon-robotics/images/og-2026-ar.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="شعار Horizon Robotics على خلفية ليلية فيها نجوم">
+  <meta property="og:image:alt" content="فريق Horizon Robotics مع الكأس والميداليات، وبجانبه الشعار وعبارة: المركز الأول من جديد">
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Help Google: this is the Arabic version of the English page -->
@@ -31,217 +31,227 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Doto:wght@600;800;900&family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=40">
+  <link rel="stylesheet" href="style.css?v=48">
+  <link rel="stylesheet" href="robot/table.css?v=5">
+  <link rel="preload" as="image" href="images/raouf-eyes.webp" fetchpriority="high">
+  <!-- keeps the first screen unseen until the logo starts to move (at most 1.2 s, see .wait in style.css) -->
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches && /^(#top)?$/.test(location.hash)) document.documentElement.classList.add("wait")</script>
 </head>
 <body>
 
   <!-- ===== Navigation ===== -->
   <header class="site-header">
     <nav class="nav container">
-      <a href="#top" class="nav-brand" lang="en" dir="ltr">Horizon<span>Robotics</span></a>
-      <a href="#menu" class="nav-burger" aria-label="فتح القائمة">&#9776;</a>
-      <ul class="nav-links" id="menu">
-        <li class="nav-close-item"><a href="#close-menu" class="nav-close" aria-label="إغلاق القائمة">&#10005;</a></li>
+      <a href="#top" class="nav-brand" aria-label="Horizon Robotics">
+        <svg class="nav-sign" viewBox="71 8 520 400" aria-hidden="true"><path d="M190.79 375.27A171.10 84.88 -41.79 1 1 411.06 177.96A217.08 107.56 -41.81 1 0 190.79 375.27ZM451.81 26.67A171.13 85.02 -48.19 1 1 254.64 247.74A217.08 107.63 -48.21 1 0 451.81 26.67ZM257.42 206.50C265.12 207.03 303.63 207.87 306.86 208.67C314.47 210.57 324.30 220.89 325.80 228.68C326.24 231.01 326.19 236.74 326.32 239.47C326.84 251.12 326.99 262.57 327.50 274.16C327.54 273.94 328.12 272.46 328.22 271.66C328.29 271.13 328.39 270.60 328.46 270.07C329.51 262.61 329.24 244.55 329.68 235.48C329.80 233.07 329.77 228.96 330.29 226.76C332.02 219.49 342.26 209.71 349.76 208.39C352.64 207.89 363.74 207.98 367.50 207.87C377.66 207.59 388.45 207.19 398.56 206.50C389.30 205.81 378.80 205.28 369.50 205.06C365.02 204.95 355.69 205.18 351.77 204.58C343.11 203.25 332.16 193.57 330.25 185.28C328.46 177.47 329.67 153.30 328.57 143.63C328.33 141.52 327.87 140.43 327.56 138.50C326.93 150.20 326.85 162.50 326.32 174.50C326.23 176.73 326.19 182.58 325.84 184.36C324.30 192.35 314.53 202.07 306.61 204.13C302.78 205.12 265.63 205.90 257.42 206.50Z"/></svg>
+        <img src="images/wordmark-horizon.svg" alt="" class="nav-word" width="851" height="209">
+      </a>
+      <a href="#menu" class="nav-burger" aria-label="فتح القائمة"><span class="ln ic" aria-hidden="true"><i></i></span></a>
+      <ul class="nav-links" id="menu" data-label="القائمة">
+        <li class="nav-close-item"><a href="#close-menu" class="nav-close" aria-label="إغلاق القائمة"><span class="ln ic" aria-hidden="true"><i></i></span></a></li>
         <li><a href="#about">من نحن</a></li>
         <li><a href="#achievements">الإنجازات</a></li>
+        <li><a href="#robots">الروبوت</a></li>
         <li><a href="#journey">رحلتنا</a></li>
-        <li hidden><a href="#robots">الروبوتات</a></li> <!-- hidden until robot photos and details arrive -->
         <li><a href="#team">الفريق</a></li>
         <li><a href="#contact">تواصل</a></li>
-        <li><a href="index.html" class="lang-switch" lang="en" hreflang="en">EN</a></li>
-        <li><a href="#support" class="nav-cta">ادعمنا</a></li>
+        <li class="lang"><span lang="ar" aria-current="true">عربي</span><a href="index.html" lang="en" hreflang="en">English</a></li>
+        <li class="menu-phone"><a href="#support" class="btn btn-give"><span class="btn-t">ادعمنا</span><span class="btn-h"><span class="go" aria-hidden="true"><i></i></span></span></a></li>
+        <li class="rail" role="presentation" aria-hidden="true"><b></b><i></i></li>
       </ul>
+      <span class="rail nav-rail" aria-hidden="true"><b></b><i></i></span>
     </nav>
   </header>
 
   <main id="top">
 
-    <!-- ===== 1. Hero ===== -->
-    <section class="hero">
-      <div class="sky" aria-hidden="true">
-        <div class="stars stars-small"></div>
-        <div class="stars stars-medium"></div>
-        <div class="stars stars-big"></div>
-        <div class="shooting-star"></div>
-      </div>
-      <div class="hero-content container">
-        <div class="hero-logo" role="img" aria-label="شعار Horizon Robotics">
-          <img src="images/logo-base.webp?v=2" alt="" class="logo-base" width="648" height="602">
-          <img src="images/logo-star.webp?v=2" alt="" class="logo-star" width="648" height="602">
+    <div class="sky" aria-hidden="true">
+      <div class="stars stars-small"></div>
+      <div class="stars stars-medium"></div>
+      <div class="stars stars-big"></div>
+    </div>
+
+    <!-- ===== 1. The gate: the headline stands inside the logo. hero.js plays the entrance; without it the screen is complete ===== -->
+    <section class="gate">
+      <div class="gate-view">
+        <img src="images/raouf-eyes.webp" alt="عينا رؤوف، روبوت الفريق، من داخل الشعار" class="gate-eyes" width="728" height="728" fetchpriority="high">
+        <div class="gate-plate">
+          <div class="sign" role="img" aria-label="شعار Horizon Robotics">
+            <span class="sign-ring">
+              <svg class="sign-a" viewBox="71 8 520 400" aria-hidden="true"><path d="M190.79 375.27A171.10 84.88 -41.79 1 1 411.06 177.96A217.08 107.56 -41.81 1 0 190.79 375.27Z"/></svg>
+              <svg class="sign-b" viewBox="71 8 520 400" aria-hidden="true"><path d="M451.81 26.67A171.13 85.02 -48.19 1 1 254.64 247.74A217.08 107.63 -48.21 1 0 451.81 26.67Z"/></svg>
+            </span>
+            <svg class="sign-star" viewBox="71 8 520 400" aria-hidden="true"><path d="M257.42 206.50C265.12 207.03 303.63 207.87 306.86 208.67C314.47 210.57 324.30 220.89 325.80 228.68C326.24 231.01 326.19 236.74 326.32 239.47C326.84 251.12 326.99 262.57 327.50 274.16C327.54 273.94 328.12 272.46 328.22 271.66C328.29 271.13 328.39 270.60 328.46 270.07C329.51 262.61 329.24 244.55 329.68 235.48C329.80 233.07 329.77 228.96 330.29 226.76C332.02 219.49 342.26 209.71 349.76 208.39C352.64 207.89 363.74 207.98 367.50 207.87C377.66 207.59 388.45 207.19 398.56 206.50C389.30 205.81 378.80 205.28 369.50 205.06C365.02 204.95 355.69 205.18 351.77 204.58C343.11 203.25 332.16 193.57 330.25 185.28C328.46 177.47 329.67 153.30 328.57 143.63C328.33 141.52 327.87 140.43 327.56 138.50C326.93 150.20 326.85 162.50 326.32 174.50C326.23 176.73 326.19 182.58 325.84 184.36C324.30 192.35 314.53 202.07 306.61 204.13C302.78 205.12 265.63 205.90 257.42 206.50Z"/></svg>
+          </div>
+          <h1>المركز الأول <br>من جديد</h1>
         </div>
-        <p class="tagline">الأفق يتحرك، ونحن معه.</p>
-        <p class="hero-sub">فريق روبوتات طلابي من بنغازي، ليبيا. تأهّلنا لأولمبياد MRC العالمي.</p>
-        <div class="hero-buttons">
-          <a href="#support" class="btn btn-primary">ادعمنا</a>
-          <a href="#achievements" class="btn btn-ghost">قصتنا</a>
+      </div>
+      <div class="gate-foot">
+        <p class="container">فزنا بتصفيات MRC ليبيا يومي 25 و26 ديسمبر 2026، وتأهّلنا للأولمبياد العالمي في أبريل 2027. نحن فريق روبوتات طلابي من بنغازي.</p>
+        <div class="gate-links">
+          <a href="#achievements" class="on"><span>إنجازاتنا</span><span class="cup" aria-hidden="true"></span></a>
+          <a href="#robots"><span>روبوتنا رؤوف</span><span class="bot" aria-hidden="true"></span></a>
         </div>
       </div>
     </section>
+    <script src="hero.js?v=1"></script>
 
     <!-- ===== 2. Who We Are ===== -->
     <section id="about" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">نبذة</p>
           <h2 class="section-title">من نحن</h2>
         </header>
         <div class="about-layout">
+        <figure class="about-photo">
+          <img src="images/team-win-2026.webp" srcset="images/team-win-2026-560.webp 560w, images/team-win-2026.webp 834w" sizes="(min-width: 1000px) 640px, 100vw" alt="صورة جماعية لفريق Horizon Robotics ومن معه، مع كأس وميداليات ذهبية" width="834" height="536" loading="lazy">
+          <figcaption>الفريق مع الكأس والميداليات</figcaption>
+        </figure>
         <div class="about-text">
-        <p>نحن Horizon، مجموعة من الطلبة الشغوفين من بنغازي، نجمع بين الهندسة والبرمجة والعمل الجماعي لنبني روبوتات تنافس في المسابقات المحلية والدولية.</p>
-        <p>نلتزم بتطوير مهاراتنا في الابتكار وحل المشكلات، ونشر ثقافة العلوم والتقنية (STEM) بين الشباب، وإلهام جيل جديد يؤمن أنه قادر على التميّز في الروبوتات.</p>
-        <p>وفي كل ما نقوم به، نسعى لتمثيل بنغازي وليبيا بكل فخر.</p>
-        <p class="founded">تأسّس الفريق في 5 نوفمبر 2025 في بنغازي.</p>
-        <p class="highlight">الأفق يتحرك، ونحن معه.</p>
+          <p class="about-lead">نحن عشرة أعضاء من بنغازي، نجمع بين الهندسة والبرمجة والإعلام لنبني روبوتًا ينافس. تأسّس الفريق في 5 نوفمبر 2025، وفاز بتصفيات MRC ليبيا مرتين.</p>
+          <p>نريد أن نمثّل بنغازي وليبيا في المنافسات العالمية، وأن نقرّب العلوم والتقنية (STEM) من الشباب.</p>
+          <div class="about-end">
+            <p class="highlight">الأفق يتحرك، ونحن معه.</p>
+            <img src="images/mascot-orbit.webp?v=4" alt="تميمة Horizon، قطة نيون تطفو في المدار" class="mascot-about" width="420" height="420" loading="lazy">
+          </div>
         </div>
-        <img src="images/mascot-orbit.webp?v=4" alt="تميمة Horizon، قطة نيون تطفو في المدار" class="mascot mascot-about" width="420" height="420" loading="lazy">
         </div>
       </div>
     </section>
 
-    <!-- ===== 3. Achievements ===== -->
-    <section id="achievements" class="section section-alt">
+    <!-- ===== 3. Achievements: a scoreboard, newest win first ===== -->
+    <section id="achievements" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">المسابقات</p>
           <h2 class="section-title">إنجازاتنا</h2>
         </header>
-
-        <ul class="stats">
-          <li class="stat">
-            <span class="stat-num" data-count="1">1</span>
-            <span class="stat-label">المركز الأول، MRC ليبيا 2025</span>
+        <ol class="wins">
+          <li class="win win-new">
+            <p class="win-year" lang="en" dir="ltr">2026</p>
+            <div class="win-text">
+              <h3>المركز الأول، وتأهّلنا</h3>
+              <p class="win-meta">تصفيات MRC ليبيا · 25 و26 ديسمبر 2026 · موسم <bdi class="nowrap">2026-2027</bdi></p>
+              <p>هذا فوزنا الثاني. تأهّلنا لأولمبياد MRC العالمي في أبريل 2027، والتحضير له جارٍ الآن. يجمع الأولمبياد أكثر من 4,000 متسابق من أكثر من 40 دولة.</p>
+            </div>
           </li>
-          <li class="stat">
-            <span class="stat-num" data-count="7">7</span>
-            <span class="stat-label">أعضاء الفريق</span>
-          </li>
-          <li class="stat">
-            <span class="stat-num" data-count="4000" data-suffix="+">4,000+</span>
-            <span class="stat-label">متسابق في الأولمبياد العالمي</span>
-          </li>
-          <li class="stat">
-            <span class="stat-num" data-count="40" data-suffix="+">40+</span>
-            <span class="stat-label">دولة في الأولمبياد العالمي</span>
-          </li>
-        </ul>
-
-        <article class="achievement card">
-          <div class="achievement-text">
-            <span class="badge badge-rotate" role="text" aria-label="MRC ليبيا 2025، المركز الأول، متأهلون">
-              <span class="badge-lead" aria-hidden="true">MRC</span>
-              <span class="rot-window" aria-hidden="true">
-                <span class="rot-list">
-                  <span>ليبيا 2025</span>
-                  <span>المركز الأول</span>
-                  <span>متأهلون</span>
-                  <span>ليبيا 2025</span>
-                </span>
-              </span>
-            </span>
-            <h3>تأهّلنا لأولمبياد MRC العالمي</h3>
-            <p>فزنا في التصفيات الليبية لمسابقة Minoan Robotsports (MRC) التي استضافتها مدرسة النابغة الصغير الدولية، وتلقّينا دعوة رسمية من المنظمة اليونانية للروبوتات التعليمية (HERO) للمشاركة في أولمبياد MRC العالمي في هيراكليون بجزيرة كريت (أبريل 2026).</p>
-            <p class="story">لم نتمكّن من السفر بسبب نقص التمويل. <strong>بدعمكم، لن تفوتنا الفرصة مرة أخرى.</strong></p>
-          </div>
-          <div class="achievement-images">
-            <figure>
-              <img src="images/mrc-libya-certificate.webp" alt="شهادة MRC ليبيا وميدالية المركز الأول" loading="lazy" width="600" height="800">
-              <figcaption>شهادة وميدالية MRC ليبيا</figcaption>
-            </figure>
-            <figure>
-              <img src="images/mrc-invitation-redacted.webp" alt="خطاب الدعوة الرسمية لأولمبياد MRC العالمي 2026 (البيانات الشخصية مخفية)" loading="lazy" width="600" height="785">
-              <figcaption>الدعوة الرسمية للأولمبياد العالمي</figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <article class="achievement card">
-          <div class="achievement-text">
-            <span class="badge">FTC</span>
-            <h3>شاركنا في تصفيات FIRST Tech Challenge</h3>
-            <p>نافسنا في تصفيات FTC ضمن برنامج FIRST العالمي للروبوتات. أما تأهّلنا للمستوى العالمي فكان عبر MRC.</p>
-            <p class="placeholder" hidden>[قريباً: سنة FTC والنتيجة والصور]</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===== 3b. Our Journey (timeline) ===== -->
-    <section id="journey" class="section">
-      <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">الحكاية حتى الآن</p>
-          <h2 class="section-title">رحلتنا</h2>
-        </header>
-
-        <ol class="timeline">
-          <li class="tl-item tl-done">
-            <span class="tl-date">5 نوفمبر 2025</span>
-            <h3>تأسيس الفريق</h3>
-            <p>تأسّس فريق Horizon Robotics في بنغازي.</p>
-          </li>
-          <li class="tl-item tl-done">
-            <span class="tl-date">2025</span>
-            <h3>فزنا في MRC ليبيا</h3>
-            <p>المركز الأول في التصفيات الليبية لمسابقة Minoan Robotsports.</p>
-          </li>
-          <li class="tl-item tl-done">
-            <span class="tl-date">ديسمبر 2025</span>
-            <h3>دعوة إلى كريت</h3>
-            <p>دعوة رسمية من HERO لأولمبياد MRC العالمي في هيراكليون، اليونان.</p>
-          </li>
-          <li class="tl-item tl-missed">
-            <img src="images/cat-missed.webp" alt="" class="tl-cat" width="200" height="372" loading="lazy">
-            <span class="tl-date">أبريل 2026</span>
-            <h3>لم نتمكّن من السفر</h3>
-            <p>أُقيم الأولمبياد العالمي من 3 إلى 6 أبريل. ومن دون تمويل للسفر، بقي مكاننا فارغًا.</p>
-          </li>
-          <li class="tl-item tl-now">
-            <span class="tl-date">2026</span>
-            <h3>نتأهّل من جديد</h3>
-            <p>نستعد لتصفيات MRC ليبيا القادمة لنستعيد مكاننا.</p>
-          </li>
-          <li class="tl-item tl-next">
-            <img src="images/cat-next.webp" alt="" class="tl-cat" width="220" height="231" loading="lazy">
-            <span class="tl-date">القادم</span>
-            <h3>الأولمبياد العالمي</h3>
-            <p>هذه المرة، وبدعمكم، سنصل. <a href="#support">اعرف كيف تساعدنا</a>.</p>
+          <li class="win win-old">
+            <p class="win-year" lang="en" dir="ltr">2025</p>
+            <div class="win-text">
+              <h3>المركز الأول، ودعوة إلى كريت</h3>
+              <p class="win-meta">تصفيات MRC ليبيا · أول فوز لنا</p>
+              <p>فزنا في التصفيات الليبية لمسابقة Minoan Robotsports (MRC) التي استضافتها مدرسة النابغة الصغير الدولية. ثم تلقّينا دعوة رسمية من المنظمة اليونانية للروبوتات التعليمية (HERO) إلى الأولمبياد العالمي في هيراكليون بجزيرة كريت، في أبريل 2026، ولم نتمكّن من السفر بسبب نقص التمويل.</p>
+            </div>
+            <div class="achievement-images">
+              <figure>
+                <img src="images/mrc-libya-certificate.webp" alt="شهادة MRC ليبيا وميدالية المركز الأول" loading="lazy" width="600" height="800">
+                <figcaption>شهادة وميدالية MRC ليبيا</figcaption>
+              </figure>
+              <figure>
+                <img src="images/mrc-invitation-redacted.webp" alt="خطاب الدعوة الرسمية لأولمبياد MRC العالمي 2026 (البيانات الشخصية مخفية)" loading="lazy" width="600" height="785">
+                <figcaption>الدعوة الرسمية للأولمبياد العالمي</figcaption>
+              </figure>
+            </div>
           </li>
         </ol>
+        <p class="also">شاركنا أيضًا في تصفيات <bdi>FIRST Tech Challenge</bdi> (FTC)، ضمن برنامج FIRST العالمي للروبوتات.</p>
       </div>
     </section>
 
     <!-- ===== 4. Our Robots ===== -->
-    <!-- Hidden until robot photos and details arrive: remove "hidden" to show it -->
-    <section id="robots" class="section" hidden>
+    <section id="robots" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">من صنع الفريق</p>
-          <h2 class="section-title">روبوتاتنا</h2>
+          <h2 class="section-title">روبوتنا</h2>
         </header>
-        <div class="grid grid-2">
-          <article class="card robot">
-            <div class="photo-placeholder">الصورة قريباً</div>
-            <span class="badge">MRC</span>
-            <h3 class="placeholder-text">[اسم الروبوت]</h3>
-            <p class="placeholder">[قريباً: ماذا يفعل الروبوت، في جملة واحدة]</p>
-            <p class="placeholder">[قريباً: التقنيات: المتحكم، لغة البرمجة، الحساسات، المحركات]</p>
-          </article>
-          <article class="card robot">
-            <div class="photo-placeholder">الصورة قريباً</div>
-            <span class="badge">FTC</span>
-            <h3 class="placeholder-text">[اسم الروبوت]</h3>
-            <p class="placeholder">[قريباً: ماذا يفعل الروبوت، في جملة واحدة]</p>
-            <p class="placeholder">[قريباً: التقنيات: المتحكم، لغة البرمجة، الحساسات، المحركات]</p>
-          </article>
+        <div class="raouf">
+          <div class="raouf-photo">
+            <img src="images/robot-raouf.webp" srcset="images/robot-raouf-600.webp 600w, images/robot-raouf.webp 1000w" sizes="(min-width: 900px) 520px, 92vw" alt="رؤوف، روبوت الفريق: سيارة بأربع عجلات وهيكل شفاف، فوقها أسلاك وفي مقدمتها حساسات. وخلفها أحد أعضاء الفريق بصدرية هورايزون" width="1000" height="1333" loading="lazy">
+            <b class="raouf-pin" style="left:38%;top:31%" aria-hidden="true">1</b>
+            <b class="raouf-pin" style="left:17%;top:52%" aria-hidden="true">2</b>
+            <b class="raouf-pin" style="left:43%;top:81%" aria-hidden="true">3</b>
+            <b class="raouf-pin" style="left:80%;top:73%" aria-hidden="true">4</b>
+          </div>
+          <div class="raouf-text">
+            <h3>رؤوف</h3>
+            <p>رؤوف هو روبوت الفريق. هذه أجزاؤه الظاهرة في الصورة:</p>
+            <ol><li>حساس مسافة في المقدمة</li><li>محرك سيرفو MG90S يحمل الحساس</li><li>صف حساسات قريب من الأرض</li><li>أربع عجلات</li></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3b. Our Journey (timeline) ===== -->
+    <section id="journey" class="section cut cut--table">
+      <div class="container cut__in">
+        <header class="section-head">
+          <h2 class="section-title">رحلتنا</h2>
+        </header>
+        <div class="cut__stage">
+          <div class="cut__view" data-marks="[[&quot;بنغازي&quot;, &quot;نوفمبر 2025&quot;], [&quot;المركز الأول&quot;, &quot;ليبيا 2025&quot;], [&quot;دعوة&quot;, &quot;ديسمبر 2025&quot;], [&quot;كريت&quot;, &quot;أبريل 2026&quot;], [&quot;المركز الأول&quot;, &quot;ديسمبر 2026&quot;]]" data-next="[&quot;الأولمبياد&quot;, &quot;العالمي&quot;, &quot;أبريل 2027&quot;]" data-layers="[&quot;تذاكر الطيران&quot;, &quot;رسوم التأشيرة&quot;, &quot;تأمين السفر&quot;, &quot;الإقامة والمواصلات والوجبات&quot;]">
+            <img class="cut__still cut__still--open" src="robot/img/table-ar-open.webp" alt="رسم توضيحي: طاولة منافسة سوداء عليها خط أبيض. روبوت صغير يقف على محطة مكتوب عندها المركز الأول، ديسمبر 2026. وبعد فراغ في الطاولة كرسي فارغ تحت مصباح" width="1600" height="1000" loading="lazy" decoding="async" draggable="false">
+            <img class="cut__still cut__still--shut" src="robot/img/table-ar-shut.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async" draggable="false">
+          </div>
+          <label class="cut__bar"><span class="vh">مكان الروبوت على الخط</span><input type="range" min="0" max="100" step="1" value="0" disabled></label>
+        </div>
+        <div class="cut__tx">
+          <p class="cut__how">هذه طاولة منافسة، وخطها رحلتنا. اسحب الروبوت عليها.</p>
+          <ol class="cut__rooms">
+            <li data-stop>
+              <time>5 نوفمبر 2025</time>
+              <h3><button type="button" disabled>تأسيس الفريق</button></h3>
+              <p>تأسّس فريق Horizon Robotics في بنغازي.</p>
+            </li>
+            <li data-stop>
+              <time>2025</time>
+              <h3><button type="button" disabled>فزنا في MRC ليبيا</button></h3>
+              <p>المركز الأول في التصفيات الليبية لمسابقة <bdi>Minoan Robotsports</bdi>.</p>
+            </li>
+            <li data-stop>
+              <time>ديسمبر 2025</time>
+              <h3><button type="button" disabled>دعوة إلى كريت</button></h3>
+              <p>دعوة رسمية من HERO لأولمبياد MRC العالمي في هيراكليون، اليونان.</p>
+            </li>
+            <li data-stop class="is-empty">
+              <img src="images/cat-missed.webp" alt="" class="cut__cat" width="200" height="372" loading="lazy">
+              <time>أبريل 2026</time>
+              <h3><button type="button" disabled>لم نتمكّن من السفر</button></h3>
+              <p>أُقيم الأولمبياد العالمي من 3 إلى 6 أبريل. ومن دون تمويل للسفر، بقي مكاننا فارغًا.</p>
+            </li>
+            <li data-stop class="is-win">
+              <time>25 و26 ديسمبر 2026</time>
+              <h3><button type="button" disabled>المركز الأول من جديد</button></h3>
+              <p>فزنا بتصفيات MRC ليبيا لموسم <bdi class="nowrap">2026-2027</bdi>، وتأهّلنا للأولمبياد العالمي.</p>
+            </li>
+            <li data-ahead class="is-ahead">
+              <time>أبريل 2027</time>
+              <h3><button type="button" disabled>الأولمبياد العالمي</button></h3>
+              <p>هذه محطتنا القادمة، والتحضير لها جارٍ الآن.</p>
+            </li>
+          </ol>
+          <div class="tb__piece">
+            <h3>القطعة الناقصة</h3>
+            <p>كسبنا مكاننا مرتين. ما نقصنا في المرة الأولى هو تمويل السفر. هذه المرة، وبدعمكم، سنصل.</p>
+            <div class="btn-row tb__go">
+              <a class="btn btn-give" href="#support"><span class="btn-t">ادعمنا</span><span class="btn-h"><span class="go" aria-hidden="true"><i></i></span></span></a>
+              <button class="btn btn-ghost" type="button" aria-pressed="false" data-lift="ارفع القطعة" disabled><span class="btn-t">ضع القطعة</span><span class="ln" aria-hidden="true"><b></b><b></b><i></i></span></button>
+            </div>
+          </div>
+          <h3 class="tb__sub">ما ينقصنا للسفر</h3>
+          <ol class="cut__rooms">
+            <li data-role><h4><button type="button" disabled>تذاكر الطيران</button></h4></li>
+            <li data-role><h4><button type="button" disabled>رسوم التأشيرة</button></h4></li>
+            <li data-role><h4><button type="button" disabled>تأمين السفر</button></h4></li>
+            <li data-role><h4><button type="button" disabled>الإقامة والمواصلات والوجبات</button></h4></li>
+          </ol>
+          <p class="cut__note">الطاولة والروبوت رسم توضيحي، وليسا صورة لروبوت الفريق. <a href="#robots">تعرّف على روبوتنا الحقيقي، رؤوف</a></p>
         </div>
       </div>
     </section>
 
     <!-- ===== 5. Team ===== -->
-    <section id="team" class="section section-alt">
+    <section id="team" class="section">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow">سبعة أعضاء</p>
           <h2 class="section-title">تعرّف على الفريق</h2>
         </header>
         <ul class="team-grid">
@@ -250,7 +260,7 @@
               <img src="images/member-yousef.webp" alt="يوسف دخيل" loading="lazy" width="240" height="240">
               <h3>يوسف دخيل</h3>
               <p>قائد الفريق</p>
-              <span class="member-more">عرض الملف</span>
+              <span class="member-more">عرض الملف<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -258,7 +268,7 @@
               <img src="images/member-salem.webp" alt="سالم" loading="lazy" width="240" height="240">
               <h3>سالم</h3>
               <p>نائب القائد ومسؤول الشؤون العامة</p>
-              <span class="member-more">عرض الملف</span>
+              <span class="member-more">عرض الملف<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -266,7 +276,7 @@
               <img src="images/member-faraj.webp" alt="فرج" loading="lazy" width="240" height="240">
               <h3>فرج</h3>
               <p>مبرمج</p>
-              <span class="member-more">عرض الملف</span>
+              <span class="member-more">عرض الملف<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -274,7 +284,7 @@
               <img src="images/member-abdulaziz.webp" alt="عبد العزيز" loading="lazy" width="240" height="240">
               <h3>عبد العزيز</h3>
               <p>مسؤول بناء الروبوت</p>
-              <span class="member-more">عرض الملف</span>
+              <span class="member-more">عرض الملف<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
@@ -287,25 +297,43 @@
               <img src="images/member-shahad.webp" alt="شهد" loading="lazy" width="240" height="240">
               <h3>شهد</h3>
               <p>مسؤولة الإعلام</p>
-              <span class="member-more">عرض الملف</span>
+              <span class="member-more">عرض الملف<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
           </li>
           <li class="member">
             <a href="#p-musa" class="member-link">
               <img src="images/member-musa.webp" alt="موسى" loading="lazy" width="240" height="240">
               <h3>موسى</h3>
-              <p>مونتير (محرر فيديو)</p>
-              <span class="member-more">عرض الملف</span>
+              <p>محرّر فيديو</p>
+              <span class="member-more">عرض الملف<span class="go" aria-hidden="true"><i></i></span></span>
             </a>
+          </li>
+          <li class="member">
+            <a href="#p-muetaz" class="member-link">
+              <img src="images/member-muetaz.webp" alt="معتز" loading="lazy" width="240" height="240">
+              <h3>معتز</h3>
+              <p>الوجه الإعلامي والعلاقات العامة</p>
+              <span class="member-more">عرض الملف<span class="go" aria-hidden="true"><i></i></span></span>
+            </a>
+          </li>
+          <li class="member">
+            <img src="images/member-mohammed.webp" alt="محمد" loading="lazy" width="240" height="240">
+            <h3>محمد</h3>
+            <p>مصوّر</p>
+          </li>
+          <li class="member">
+            <div class="avatar-placeholder avatar-star" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 14 56 44 86 50 56 56 50 86 44 56 14 50 44 44Z"/></svg></div>
+            <h3>بلقيس</h3>
+            <p>عضوة الفريق</p>
           </li>
         </ul>
 
         <!-- Profile pop-ups: each opens when its #p-name is the page's :target (no JavaScript).
-             The ✕ and the dark backdrop link to #team-close, which does not exist, so the page stays put. -->
+             The close button and the dark backdrop link to #team-close, which does not exist, so the page stays put. -->
       <div class="profile" id="p-yousef" role="dialog" aria-label="يوسف دخيل">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-yousef.webp" alt="" width="240" height="240">
             <div>
@@ -332,7 +360,7 @@
       <div class="profile" id="p-salem" role="dialog" aria-label="سالم">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-salem.webp" alt="" width="240" height="240">
             <div>
@@ -361,7 +389,7 @@
       <div class="profile" id="p-faraj" role="dialog" aria-label="فرج">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-faraj.webp" alt="" width="240" height="240">
             <div>
@@ -386,7 +414,7 @@
       <div class="profile" id="p-abdulaziz" role="dialog" aria-label="عبد العزيز">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-abdulaziz.webp" alt="" width="240" height="240">
             <div>
@@ -410,7 +438,7 @@
       <div class="profile" id="p-shahad" role="dialog" aria-label="شهد">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-shahad.webp" alt="" width="240" height="240">
             <div>
@@ -434,19 +462,19 @@
       <div class="profile" id="p-musa" role="dialog" aria-label="موسى">
         <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
         <article class="profile-card">
-          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف">&#10005;</a>
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف"><span class="ln ic" aria-hidden="true"><i></i></span></a>
           <header class="profile-head">
             <img src="images/member-musa.webp" alt="" width="240" height="240">
             <div>
               <h3>موسى</h3>
-              <p class="profile-role">مونتير (محرر فيديو)</p>
-              <p class="profile-study">مونتير لدى شركة النخبة</p>
+              <p class="profile-role">محرّر فيديو</p>
+              <p class="profile-study">محرّر فيديو لدى شركة النخبة</p>
             </div>
           </header>
-          <p class="profile-bio">مونتير الفريق وصانع محتوى على يوتيوب وتيك توك.</p>
+          <p class="profile-bio">محرّر الفيديو في الفريق وصانع محتوى على يوتيوب وتيك توك.</p>
           <h4>الخبرات</h4>
           <ul class="list">
-            <li>مونتير لدى شركة النخبة</li>
+            <li>محرّر فيديو لدى شركة النخبة</li>
             <li>خبرة 4 سنوات في المونتاج والتصميم على تطبيقات أدوبي</li>
             <li>صانع محتوى على يوتيوب وتيك توك</li>
           </ul>
@@ -454,45 +482,48 @@
           <ul class="chips"><li>المونتاج</li><li>التصميم</li><li>تطبيقات أدوبي</li><li>صناعة المحتوى</li></ul>
         </article>
       </div>
+      <div class="profile" id="p-muetaz" role="dialog" aria-label="معتز">
+        <a href="#team-close" class="profile-backdrop" aria-hidden="true" tabindex="-1"></a>
+        <article class="profile-card">
+          <a href="#team-close" class="profile-close" aria-label="إغلاق الملف"><span class="ln ic" aria-hidden="true"><i></i></span></a>
+          <header class="profile-head">
+            <img src="images/member-muetaz.webp" alt="" width="240" height="240">
+            <div>
+              <h3>معتز</h3>
+              <p class="profile-role">الوجه الإعلامي والعلاقات العامة</p>
+              <p class="profile-study">طالب علوم سياسية، جامعة الأفضل الدولية</p>
+            </div>
+          </header>
+          <p class="profile-bio">ناشط شبابي ومدرّب وصحفي مستقل وصانع محتوى، يتطوّع في العمل المجتمعي والبيئي والإغاثي.</p>
+          <h4>الخبرات</h4>
+          <ul class="list">
+            <li>مسؤول شؤون العضوية، جمعية بيوت الشباب الليبية، بنغازي (منذ فبراير 2021)</li>
+            <li>جائزة الشاب المتميّز 2023، وزارة الشباب</li>
+            <li>شهادتا إعداد المدرّبين TOT وTOMT</li>
+            <li>قائد ومنظّم في معسكرات «طموح» الشبابية منذ 2022، ومدرّب فيها عام 2026</li>
+            <li>واحد من 50 شابًا وشابة في المؤتمر المحلي للشباب حول المناخ، LCOY ليبيا 2025</li>
+            <li>متطوّع في إغاثة درنة بعد الفيضان، نحو شهر</li>
+            <li>مسؤول العلاقات العامة، منظمة بنغازي للعمل التطوعي</li>
+            <li>برنامج تبادل ثقافي في ألمانيا</li>
+          </ul>
+          <h4>المهارات</h4>
+          <ul class="chips"><li>التدريب</li><li>الخطابة</li><li>تنظيم الفعاليات</li><li>الصحافة</li><li>صناعة المحتوى</li><li>العربية والإنجليزية (B2)</li></ul>
+        </article>
+      </div>
       </div>
     </section>
 
-    <!-- ===== 6. Support Us ===== -->
-    <section id="support" class="section support">
+    <!-- ===== 6. Support Us: the ask, then what a sponsor gets ===== -->
+    <section id="support" class="section">
       <div class="container">
-        <header class="section-head">
-          <p class="eyebrow">الرعاية</p>
-          <h2 class="section-title">ادعمنا</h2>
-        </header>
-        <p class="lead">ساعدنا نتأهّل من جديد في MRC ليبيا 2026، ونصل أخيرًا إلى الأولمبياد العالمي.</p>
-
-        <div class="grid">
-          <article class="card">
-            <span class="badge">MRC</span>
-            <h3>مسابقة Minoan Robotsports</h3>
-            <ol class="phases">
-              <li class="phase">
-                <h4>المرحلة 1 &middot; التصفيات</h4>
-                <p>قطع الروبوت: <strong>1,000 د.ل</strong></p>
-              </li>
-              <li class="phase phase-next">
-                <h4>المرحلة 2 &middot; إذا تأهّلنا</h4>
-                <ul class="list">
-                  <li>تذاكر الطيران</li>
-                  <li>رسوم التأشيرة</li>
-                  <li>تأمين السفر</li>
-                  <li>الإقامة</li>
-                  <li>المواصلات المحلية</li>
-                  <li>الوجبات</li>
-                </ul>
-                <p class="note">يتحمّل الفريق كل تكاليف الرحلة بنفسه، لذلك كل دعم يصنع فرقًا.</p>
-              </li>
-            </ol>
-          </article>
-        </div>
-
-        <div class="grid grid-2 support-extra">
-          <article class="card">
+        <div class="ask">
+          <div class="ask-main">
+            <h2 class="section-title">ادعمنا</h2>
+            <p class="ask-lead">كسبنا مكاننا في الأولمبياد العالمي، أبريل 2027. السفر غير مموّل حتى الآن، من التذاكر والتأشيرات والتأمين إلى الإقامة والمواصلات والوجبات. كل دعم يصنع فرقًا.</p>
+            <a href="https://wa.me/218922534519?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B3%D8%A7%D9%84%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A3%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%83%D9%8A%D9%81%20%D8%A3%D8%AF%D8%B9%D9%85%20%D9%81%D8%B1%D9%8A%D9%82%20Horizon%20Robotics." class="btn btn-give btn-dark" data-done="فتحنا واتساب لك" target="_blank" rel="noopener"><span class="btn-t">راسل سالم على واتساب</span><span class="btn-h"><span class="go out" aria-hidden="true"><i></i></span></span></a>
+            <p class="ask-who">سالم، نائب القائد ومسؤول الشؤون العامة</p>
+          </div>
+          <div class="ask-get">
             <h3>ما يحصل عليه الراعي</h3>
             <ul class="list">
               <li>شعارك على زيّ الفريق والروبوت ومواد المسابقة</li>
@@ -500,31 +531,52 @@
               <li>شهادة شكر وتقدير رسمية</li>
               <li>مساهمة حقيقية في دعم الشباب الليبي في العلوم والتقنية</li>
             </ul>
-          </article>
-          <article class="card">
-            <h3>طرق الدعم</h3>
-            <ul class="list">
-              <li>دعم مالي</li>
-              <li>دعم عيني: معدات وقطع غيار وأدوات</li>
-              <li>دعم لوجستي أو إداري</li>
-              <li>رعاية بند واحد من الميزانية</li>
+            <a href="#logo-places" class="ask-link">أين يظهر شعارك؟<span class="go" aria-hidden="true"><i></i></span></a>
+          </div>
+        </div>
+
+        <div class="ways">
+          <h3>طرق الدعم</h3>
+        <ul>
+          <li>دعم مالي</li>
+          <li>دعم عيني: معدات وقطع غيار وأدوات</li>
+          <li>دعم لوجستي أو إداري</li>
+          <li>رعاية بند واحد من الميزانية</li>
+        </ul>
+        </div>
+
+        <!-- Supporters: a slow loop of the two logos, in white on the night background -->
+        <div class="supporters">
+          <h3>داعمونا</h3>
+          <p>شكرًا لداعمَينا، فقد تكفّلا بقطع الروبوت والمواد الإعلانية ورسوم المشاركة ومصاريف أخرى.</p>
+          <div class="sp-loop" data-pause="أوقف الحركة" data-play="شغّل الحركة"><div class="sp-track">
+            <ul>
+              <li><img src="images/supporter-international-group.webp" alt="العالمية للحلول الصناعية والكهربائية" class="sp-ig" width="720" height="377"></li>
+              <li><img src="images/supporter-hd.svg" alt="HD للدعاية والإعلان" class="sp-hd" width="800" height="338"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-international-group.webp" alt="" class="sp-ig" width="720" height="377"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-hd.svg" alt="" class="sp-hd" width="800" height="338"></li>
             </ul>
-          </article>
+            <ul aria-hidden="true">
+              <li><img src="images/supporter-international-group.webp" alt="" class="sp-ig" width="720" height="377"></li>
+              <li><img src="images/supporter-hd.svg" alt="" class="sp-hd" width="800" height="338"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-international-group.webp" alt="" class="sp-ig" width="720" height="377"></li>
+              <li class="copy" aria-hidden="true"><img src="images/supporter-hd.svg" alt="" class="sp-hd" width="800" height="338"></li>
+            </ul>
+          </div></div>
         </div>
 
         <!-- Where a sponsor's logo goes (flat mockups). Mascot art by 100HZ. -->
-        <div class="mockup">
-          <p class="eyebrow">وين بيكون شعارك</p>
-          <h3>شوف شعارك على لبس فريقنا</h3>
-          <p class="mockup-group">الملابس</p>
-          <div class="mockup-grid">
+        <div class="mockup" id="logo-places">
+          <h3>أين يظهر شعارك</h3>
+          <p class="mockup-note">أمثلة توضيحية، والتصميم النهائي نتفق عليه مع كل راعٍ. الأماكن المتقطّعة هي أماكن الرعاة.</p>
+          <div class="gallery" data-prev="المثال السابق" data-next="المثال التالي"><div class="gallery-row" role="region" aria-label="أمثلة أماكن الشعار" tabindex="0">
             <figure class="mock">
               <div class="mock-stage mock-vest">
                 <img src="images/vest-sketch.webp" alt="رسم لجاكيت الفريق من الأمام والخلف" width="900" height="575" loading="lazy">
                 <span class="mk mk-mascot" style="left:35%;top:45%;width:10%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
-                <span class="mk mk-slot" style="left:12.4%;top:45%;width:10%"><i>شعارك</i><b class="mk-n">4</b></span>
-                <span class="mk mk-logo" style="left:77%;top:30%;width:23%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:77%;top:55%;width:20%"><i>شعارك</i><b class="mk-n">2</b></span>
+                <span class="mk mk-slot" style="left:12.4%;top:45%;width:10%"><b class="mk-n">4</b></span>
+                <span class="mk mk-logo" style="left:77%;top:30%;width:23%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:77%;top:55%;width:20%"><b class="mk-n">2</b></span>
                 <span class="mk-side mk-side-front">أمام</span>
                 <span class="mk-side mk-side-back">خلف</span>
               </div>
@@ -538,14 +590,33 @@
                 </ol>
               </figcaption>
             </figure>
-
+            <figure class="mock">
+              <div class="mock-stage mock-banner">
+                <img src="images/banner-stand.webp" alt="بانر عمودي" width="235" height="505" loading="lazy">
+                <div class="banner-art">
+                  <span class="mk mk-logo"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                  <span class="mk mk-mascot"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">2</b></span>
+                  <span class="mk mk-slot banner-main"><i>شعارك</i><b class="mk-n">3</b></span>
+                  <span class="mk banner-small"><span class="mk-slot"></span><span class="mk-slot"></span><span class="mk-slot"></span><b class="mk-n">4</b></span>
+                </div>
+              </div>
+              <figcaption>
+                <h4>بانر عمودي</h4>
+                <ol>
+                  <li>شعار Horizon في الأعلى</li>
+                  <li>تميمتنا في الوسط</li>
+                  <li>الراعي الرئيسي، أكبر مكان تحتها</li>
+                  <li>باقي الرعاة، صف صغير في الأسفل</li>
+                </ol>
+              </figcaption>
+            </figure>
             <figure class="mock">
               <div class="mock-stage mock-vest">
                 <img src="images/polo-sketch.webp" alt="رسم لقميص بولو الفريق من الأمام والخلف" width="900" height="444" loading="lazy">
                 <span class="mk mk-mascot" style="left:35%;top:45.6%;width:9.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
-                <span class="mk mk-slot" style="left:17.5%;top:45.6%;width:9.5%"><i>شعارك</i><b class="mk-n">4</b></span>
-                <span class="mk mk-logo" style="left:74.2%;top:50.7%;width:19%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:74.2%;top:74.3%;width:17%"><i>شعارك</i><b class="mk-n">2</b></span>
+                <span class="mk mk-slot" style="left:17.5%;top:45.6%;width:9.5%"><b class="mk-n">4</b></span>
+                <span class="mk mk-logo" style="left:74.2%;top:50.7%;width:19%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:74.2%;top:74.3%;width:17%"><b class="mk-n">2</b></span>
                 <span class="mk-side" style="left:26%">أمام</span>
                 <span class="mk-side" style="left:74%">خلف</span>
               </div>
@@ -559,14 +630,13 @@
                 </ol>
               </figcaption>
             </figure>
-
             <figure class="mock">
               <div class="mock-stage mock-vest">
                 <img src="images/hoodie-sketch.webp" alt="رسم لهودي الفريق من الأمام والخلف" width="800" height="470" loading="lazy">
                 <span class="mk mk-mascot" style="left:31.5%;top:46%;width:8.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
-                <span class="mk mk-slot" style="left:19.5%;top:46%;width:8.5%"><i>شعارك</i><b class="mk-n">4</b></span>
-                <span class="mk mk-logo" style="left:74.4%;top:44%;width:16%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:74.4%;top:64.8%;width:14%"><i>شعارك</i><b class="mk-n">2</b></span>
+                <span class="mk mk-slot" style="left:19.5%;top:46%;width:8.5%"><b class="mk-n">4</b></span>
+                <span class="mk mk-logo" style="left:74.4%;top:44%;width:16%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:74.4%;top:64.8%;width:14%"><b class="mk-n">2</b></span>
                 <span class="mk-side" style="left:25.5%">أمام</span>
                 <span class="mk-side" style="left:74.4%">خلف</span>
               </div>
@@ -580,16 +650,15 @@
                 </ol>
               </figcaption>
             </figure>
-
             <figure class="mock">
               <div class="mock-stage mock-vest">
-                <img src="images/cap-sketch.webp" alt="رسم لكاب الفريق من الجانب والأمام والخلف" width="800" height="523" loading="lazy">
-                <span class="mk mk-logo" style="left:30.4%;top:60%;width:12.5%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot" style="left:31.7%;top:17.9%;width:7.5%"><i>شعارك</i><b class="mk-n">2</b></span>
+                <img src="images/cap-sketch.webp" alt="رسم لقبعة الفريق من الجانب والأمام والخلف" width="800" height="523" loading="lazy">
+                <span class="mk mk-logo" style="left:30.4%;top:60%;width:12.5%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot" style="left:31.7%;top:17.9%;width:7.5%"><b class="mk-n">2</b></span>
                 <span class="mk mk-mascot" style="left:67.5%;top:56%;width:7.5%"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">3</b></span>
               </div>
               <figcaption>
-                <h4>كاب</h4>
+                <h4>قبعة</h4>
                 <ol>
                   <li>شعار Horizon في الأمام</li>
                   <li>راعٍ، على الجانب</li>
@@ -597,37 +666,12 @@
                 </ol>
               </figcaption>
             </figure>
-          </div>
-
-          <p class="mockup-group">في المسابقة وفي المطبوعات</p>
-          <div class="mockup-grid mockup-grid-3">
-            <figure class="mock">
-              <div class="mock-stage mock-banner">
-                <img src="images/banner-stand.webp" alt="بانر رول أب" width="235" height="505" loading="lazy">
-                <div class="banner-art">
-                  <span class="mk mk-logo"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                  <span class="mk mk-mascot"><img src="images/cat-neon.webp" alt="" width="240" height="260" loading="lazy"><b class="mk-n">2</b></span>
-                  <span class="mk mk-slot banner-main"><i>شعارك</i><b class="mk-n">3</b></span>
-                  <span class="mk banner-small"><span class="mk-slot"></span><span class="mk-slot"></span><span class="mk-slot"></span><b class="mk-n">4</b></span>
-                </div>
-              </div>
-              <figcaption>
-                <h4>بانر رول أب</h4>
-                <ol>
-                  <li>شعار Horizon في الأعلى</li>
-                  <li>تميمتنا في الوسط</li>
-                  <li>الراعي الرئيسي، أكبر مكان تحتها</li>
-                  <li>باقي الرعاة، صف صغير في الأسفل</li>
-                </ol>
-              </figcaption>
-            </figure>
-
             <figure class="mock">
               <div class="mock-stage mock-table">
                 <img src="images/table-cover.webp" alt="غطاء داكن لطاولة الـ pit" width="640" height="359" loading="lazy">
-                <span class="mk mk-slot" style="left:27%;top:61%;width:13%"><i>شعارك</i><b class="mk-n">2</b></span>
-                <span class="mk mk-logo" style="left:50%;top:60%;width:22%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot" style="left:73%;top:61%;width:13%"><i>شعارك</i><b class="mk-n">2</b></span>
+                <span class="mk mk-slot" style="left:27%;top:61%;width:13%"><b class="mk-n">2</b></span>
+                <span class="mk mk-logo" style="left:50%;top:60%;width:22%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot" style="left:73%;top:61%;width:13%"><b class="mk-n">2</b></span>
               </div>
               <figcaption>
                 <h4>غطاء طاولة الـ pit</h4>
@@ -637,12 +681,11 @@
                 </ol>
               </figcaption>
             </figure>
-
             <figure class="mock">
               <div class="mock-stage mock-cards">
                 <img src="images/business-cards.webp" alt="بطاقات عمل سوداء" width="360" height="240" loading="lazy">
-                <span class="mk mk-logo" style="left:63.6%;top:58%;width:19%"><img src="images/logo-horizon.webp" alt="" width="260" height="217" loading="lazy"><b class="mk-n">1</b></span>
-                <span class="mk mk-slot mk-strip" style="left:76%;top:76%;width:13%"><i></i><b class="mk-n">2</b></span>
+                <span class="mk mk-logo" style="left:63.6%;top:58%;width:19%"><img src="images/logo-lockup-2026.webp" alt="" width="550" height="397" loading="lazy"><b class="mk-n">1</b></span>
+                <span class="mk mk-slot mk-strip" style="left:76%;top:76%;width:13%"><b class="mk-n">2</b></span>
               </div>
               <figcaption>
                 <h4>بطاقة عمل</h4>
@@ -652,60 +695,24 @@
                 </ol>
               </figcaption>
             </figure>
-          </div>
-          <p class="mockup-note">هذي أمثلة فقط. التصميم النهائي نتفق عليه مع كل راعٍ.</p>
-        </div>
-
-        <div class="logo-loop" aria-label="مساحة لشعارات الرعاة">
-          <p class="eyebrow logo-loop-title">رعاتنا القادمون</p>
-          <div class="logo-track">
-            <ul class="logo-row">
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-            </ul>
-            <ul class="logo-row" aria-hidden="true">
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-              <li class="logo-slot">شعارك هنا</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="sponsor-cta">
-          <img src="images/mascot-star.webp?v=4" alt="" class="mascot mascot-cta" width="300" height="300" loading="lazy">
-          <a href="#contact" class="btn btn-primary">كن راعيًا لنا</a>
+          </div></div>
         </div>
       </div>
     </section>
 
     <!-- ===== 7. Contact ===== -->
-    <section id="contact" class="section section-alt">
-      <div class="container narrow center">
-        <header class="section-head">
-          <p class="eyebrow">راسلنا</p>
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div>
           <h2 class="section-title">تواصل معنا</h2>
-        </header>
-        <p>تريد رعايتنا أو معرفة المزيد؟ راسلنا على واتساب، أو تابع رحلتنا على إنستغرام.</p>
-        <div class="contact-buttons">
-          <a href="https://wa.me/218926659462" class="btn btn-whatsapp" target="_blank" rel="noopener">
-            واتساب: الفريق<span dir="ltr">0926659462</span>
-          </a>
-          <a href="https://wa.me/218922534519" class="btn btn-whatsapp" target="_blank" rel="noopener">
-            واتساب: سالم، الشؤون العامة<span dir="ltr">0922534519</span>
-          </a>
-          <a href="https://www.instagram.com/horizon.robots/" class="btn btn-ghost btn-social" target="_blank" rel="noopener">
-            إنستغرام<span dir="ltr">@horizon.robots</span>
-          </a>
+          <p>للرعاية والشراكات، راسل سالم مباشرة. ولأي سؤال آخر، راسل الفريق.</p>
+          <img src="images/mascot-star.webp?v=4" alt="" class="mascot-cta" width="300" height="300" loading="lazy">
         </div>
-        <p class="placeholder" hidden>[قريباً: إيميل الفريق]</p>
-        <p class="placeholder" hidden>[قريباً: فيسبوك وباقي حسابات التواصل]</p>
-        <!-- Mascot art by 100HZ (background removed), small in the corner -->
-        <img src="images/cat-rainbow.webp" alt="" class="cat-contact" width="300" height="406" loading="lazy">
+        <ul class="contact-list">
+          <li><a href="https://wa.me/218922534519?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%B3%D8%A7%D9%84%D9%85%D8%8C%20%D8%A3%D9%88%D8%AF%D9%91%20%D8%A3%D9%86%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%83%D9%8A%D9%81%20%D8%A3%D8%AF%D8%B9%D9%85%20%D9%81%D8%B1%D9%8A%D9%82%20Horizon%20Robotics." target="_blank" rel="noopener"><strong>واتساب سالم</strong><span>للرعاية والشراكات</span><bdi dir="ltr">0922534519</bdi><span class="app wa" aria-hidden="true"></span></a></li>
+          <li><a href="https://wa.me/218926659462" target="_blank" rel="noopener"><strong>واتساب الفريق</strong><span>للأسئلة العامة</span><bdi dir="ltr">0926659462</bdi><span class="app wa" aria-hidden="true"></span></a></li>
+          <li><a href="https://www.instagram.com/horizon.robots/" target="_blank" rel="noopener"><strong>إنستغرام</strong><span>تابع رحلتنا</span><bdi dir="ltr">@horizon.robots</bdi><span class="app ig" aria-hidden="true"></span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -720,6 +727,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2" defer></script>
+  <script type="module" src="robot/robot.js?v=3"></script>
+  <script src="script.js?v=7" defer></script>
 </body>
 </html>
