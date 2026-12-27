@@ -1,0 +1,31 @@
+# Unpacks horizon.zip into the site, only if it is exactly the approved file.
+name: Unpack horizon.zip
+on:
+  push:
+    branches: [build-site]
+    paths: ['*.zip']
+permissions:
+  contents: write
+  pages: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack
+        run: |
+          set -e
+          f=$(ls *.zip | head -1)
+          echo "4d8ef5d7f0b6716cd45dafc3d202de3893ac88a9652ad08c2159fad31836e982  $f" | sha256sum -c -
+          unzip -oq "$f"
+          git rm -q --cached "$f"
+          rm "$f"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Second win, new first screen, robot table and button signs"
+          git push
+      - name: Rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
